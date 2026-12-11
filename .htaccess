@@ -1,0 +1,19 @@
+RewriteEngine On
+
+# http → https
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://revivomac.com%{REQUEST_URI} [L,R=301]
+
+# www → revivomac.com
+RewriteCond %{HTTP_HOST} ^www\.revivomac\.com$ [NC]
+RewriteRule ^ https://revivomac.com%{REQUEST_URI} [L,R=301]
+
+ErrorDocument 404 /404.html
+
+AddType application/x-apple-diskimage .dmg
+
+<IfModule mod_headers.c>
+  <Files "update.json">
+    Header set Cache-Control "max-age=300"
+  </Files>
+</IfModule>

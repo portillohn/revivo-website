@@ -1,0 +1,47 @@
+// Común a todas las páginas: botones de compra, año del pie, correo de soporte.
+document.addEventListener('click', e => {
+  if (!e.target.closest('[data-buy]')) return;
+  e.preventDefault();
+  if (!REVIVO.checkoutUrl) {
+    const t = document.createElement('div'); t.className = 'toast'; t.textContent = i18n.t('soon');
+    document.body.append(t); setTimeout(() => t.remove(), 2500); return;
+  }
+  location.href = REVIVO.checkoutUrl;
+});
+document.querySelectorAll('[data-mail]').forEach(a => a.href = 'mailto:' + REVIVO.supportEmail);
+const yr = document.getElementById('year'); if (yr) yr.textContent = new Date().getFullYear();
+
+// Quien entra desde Windows, iPhone o Android no puede instalar Revivo: en vez de bajar un .dmg
+// que no le sirve, le ofrecemos mandarse el enlace para abrirlo en su Mac.
+const isMac = /Macintosh/.test(navigator.userAgent) && !(navigator.maxTouchPoints > 1);   // el iPad también dice «Macintosh», pero es táctil
+document.addEventListener('click', e => {
+  const a = e.target.closest('[data-dl]');
+  if (!a || isMac || e.metaKey || e.ctrlKey) return;
+  e.preventDefault();
+  const home = new URL(i18n.home(i18n.lang), location.href).href.replace(/index\.html$/, '');
+  const link = (document.querySelector('link[rel=canonical]') || {}).href || home;
+  const box = document.createElement('div');
+  box.className = 'nomac';
+  box.innerHTML = `<div class="nmbox" role="dialog" aria-modal="true" aria-labelledby="nmt">
+    <button class="nmx" aria-label="✕">✕</button>
+    <div class="mark"><svg viewBox="0 0 64 64"><path d="M6 34h13l5-11 7 19 6-24 5 16h16" fill="none" stroke="#141210" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <h2 id="nmt"></h2><p></p>
+    <a class="btn nmmail"></a>
+    <button class="btn ink nmcopy"></button>
+    <a class="nmany"></a></div>`;
+  box.querySelector('h2').textContent = i18n.t('nm_t');
+  box.querySelector('p').textContent = i18n.t('nm_x');
+  const mail = box.querySelector('.nmmail');
+  mail.textContent = i18n.t('nm_mail');
+  mail.href = `mailto:?subject=${encodeURIComponent(i18n.t('nm_subj'))}&body=${encodeURIComponent(link)}`;
+  const copy = box.querySelector('.nmcopy');
+  copy.textContent = i18n.t('nm_copy');
+  copy.onclick = () => (navigator.clipboard ? navigator.clipboard.writeText(link) : Promise.reject()).then(() => copy.textContent = i18n.t('nm_ok'), () => prompt('', link));
+  const any = box.querySelector('.nmany');
+  any.textContent = i18n.t('nm_any'); any.href = a.href;
+  const close = () => box.remove();
+  box.onclick = ev => { if (ev.target === box || ev.target.closest('.nmx')) close(); };
+  document.addEventListener('keydown', function k(ev) { if (ev.key === 'Escape') { close(); document.removeEventListener('keydown', k); } });
+  document.body.append(box);
+  mail.focus();
+});

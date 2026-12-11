@@ -1,0 +1,27 @@
+# Revivo
+
+> Your Mac isn’t old, it’s full. Revivo finds caches, leftover app files, huge files, duplicates and “System Data” and clears them safely. Free scan, one-time payment.
+
+- Price: $19.99 one-time payment. No subscription. One license key works on 2 Macs.
+- Free version: scans the whole Mac and cleans up to 500 MB, with no time limit and no account.
+- Requirements: macOS 12 or later, Apple Silicon and Intel.
+- Privacy: everything runs on the Mac; files are never uploaded.
+- Refunds: 30-day money-back guarantee.
+- Support: hello@revivomac.com
+
+## Pages
+- [Home](https://revivomac.com/): what Revivo does, pricing and FAQ (also in Español, Português, Français, Deutsch, Italiano)
+- [Download](https://revivomac.com/download.html)
+
+## Guides
+- [How to free up space on your Mac: 12 safe ways](https://revivomac.com/guides/free-up-space-mac/): “Your disk is almost full”? These 12 steps, from the quickest to the deepest, get gigabytes back on any MacBook, iMac or Mac mini without deleting anything you need.
+- [How to clear System Data on Mac (and why it’s so big)](https://revivomac.com/guides/clear-system-data-mac/): The gray “System Data” bar in Storage can eat 50, 100 or even 200 GB. Here’s what it really is, what’s safe to delete, and how to shrink it step by step.
+- [How to completely uninstall apps on Mac (no leftovers)](https://revivomac.com/guides/uninstall-apps-mac/): Dragging an app to the Trash leaves its caches, settings and support files behind, sometimes gigabytes. Here’s how to remove an app and everything it left on your Mac.
+- [Cómo liberar espacio en tu Mac: 12 formas seguras](https://revivomac.com/es/guias/liberar-espacio-mac/): ¿«El disco está casi lleno»? Estos 12 pasos, del más rápido al más a fondo, recuperan gigas en cualquier MacBook, iMac o Mac mini sin borrar nada que necesites.
+- [Cómo borrar los «Datos del sistema» en Mac (y por qué ocupan tanto)](https://revivomac.com/es/guias/borrar-datos-del-sistema-mac/): La barra gris de «Datos del sistema» puede ocupar 50, 100 o hasta 200 GB. Qué es de verdad, qué se puede borrar sin riesgo y cómo reducirla paso a paso.
+- [Cómo desinstalar apps en Mac por completo (sin dejar restos)](https://revivomac.com/es/guias/desinstalar-apps-mac/): Arrastrar una app a la Papelera deja atrás sus cachés, ajustes y archivos de soporte, a veces varios gigas. Así se quita una app y todo lo que dejó en tu Mac.
+
+## Legal
+- [Privacy Policy](https://revivomac.com/privacy/)
+- [Refund Policy](https://revivomac.com/refunds/)
+- [Terms of Sale and License](https://revivomac.com/terms/)

@@ -1,0 +1,273 @@
+window.LANGS = {"en": "English", "es": "Español", "pt": "Português", "fr": "Français", "de": "Deutsch", "it": "Italiano"};
+window.T = {
+"pt": {
+"nav_how": "O que faz",
+"nav_safe": "Segurança",
+"nav_price": "Preço",
+"nav_faq": "Dúvidas",
+"buy": "Comprar Revivo",
+"badge_launch": "Preço de lançamento até {date}",
+"badge": "Pague uma vez, é seu",
+"h1a": "Seu Mac não está velho.",
+"h1b": "Está cheio.",
+"lead": "A maioria dos Macs lentos está apenas cheia: caches, apps esquecidos, arquivos enormes e uma barra de “Dados do Sistema” que não para de crescer. O Revivo encontra tudo e limpa com um clique.",
+"cta": "Garanta o Revivo por {price}",
+"was": "Preço normal {regular}",
+"cta_note": "Análise grátis · Sem conta · macOS {macos}+ · Intel e Apple Silicon",
+"sticker": "uma vez, não todo ano",
+"ticker": "Caches do navegador · Restos do Xcode · Backups antigos do iPhone · Instaladores esquecidos · Simuladores de iOS · Emuladores Android · Disco do Docker · Logs de apps · Arquivos duplicados · Restos de apps apagados · Instantâneos locais do Time Machine · node_modules · O Lixo",
+"sd_k": "A barra cinza",
+"sd_t": "Para onde foi todo o meu espaço?",
+"sd_x": "O macOS coloca em “Dados do Sistema” tudo o que não sabe nomear. Cresce em silêncio e não existe botão para limpar. O Revivo abre essa barra e mostra, item por item, o que tem dentro e o que pode sair com segurança.",
+"bar_before": "Antes",
+"bar_after": "Depois do Revivo",
+"lg_apps": "Apps",
+"lg_docs": "Documentos",
+"lg_sys": "Dados do Sistema",
+"lg_free": "Livre",
+"bar_note": "Ilustração. Cada Mac é diferente.",
+"how_k": "O que faz",
+"how_t": "Um botão. Depois você decide.",
+"r1t": "Verifique o Mac inteiro de uma vez.",
+"r1x": "Clique em “Analisar tudo” e o Revivo verifica caches, apps, arquivos grandes, duplicados e Dados do Sistema ao mesmo tempo. Você recebe uma lista clara com tamanhos, e o que é seguro já vem marcado.",
+"r2t": "Apps deixam rastros. O Revivo não.",
+"r2x": "Arrastar um app para o Lixo deixa para trás caches, preferências e arquivos de suporte. O Revivo remove o app e tudo o que ele deixou, e mostra quando você o abriu pela última vez.",
+"r3t": "Encontre o que você esqueceu.",
+"r3x": "Gravações de tela antigas, instaladores, vídeos exportados, imagens de disco. O Revivo lista os maiores arquivos do seu Mac para você decidir o que fica.",
+"r4t": "Veja o que enche seu disco.",
+"r4x": "Um mapa do seu disco, pasta por pasta, até dentro da Biblioteca oculta. Se algo for enorme, você vai saber exatamente onde está.",
+"also_t": "Também inclui",
+"al1": "Lixo do sistema",
+"al1x": "Caches de apps e navegadores, logs e arquivos temporários.",
+"al2": "Duplicados",
+"al2x": "Arquivos idênticos, comparados byte a byte. Uma cópia sempre fica.",
+"al3": "Arquivos de desenvolvimento",
+"al3x": "Dados do Xcode, simuladores, emuladores Android, Docker e pastas de build antigas.",
+"al4": "Backups de aparelhos",
+"al4x": "Backups de iPhone e iPad de que você não precisa mais.",
+"al5": "Instaladores do macOS",
+"al5x": "Apps “Instalar macOS” esquecidos, de vários gigas cada.",
+"al6": "Instantâneos do Time Machine",
+"al6x": "Instantâneos locais que contam como Dados do Sistema sem você perceber.",
+"safe_k": "Cuidadoso por padrão",
+"safe_t": "Ele pergunta antes de apagar.",
+"safe_s": "Um limpador em que você não confia é pior que um disco cheio. O Revivo foi feito para ser cauteloso.",
+"k1": "Você vê tudo antes",
+"k1x": "Nada é removido até você revisar a lista e clicar em limpar.",
+"k2": "Suas coisas ficam intactas",
+"k2x": "Fotos, documentos e pastas pessoais nunca são limpos automaticamente.",
+"k3": "Quase tudo tem volta",
+"k3x": "Apps, arquivos grandes e duplicados vão para o Lixo. Recupere quando quiser.",
+"k4": "Nada sai do seu Mac",
+"k4x": "O Revivo roda localmente. Sem conta, sem uploads, sem rastreamento.",
+"fd_k": "Por que o Revivo existe",
+"fd_t": "Fiz primeiro para o meu próprio Mac.",
+"fd_p1": "Meu Mac vivia sem espaço, e os Ajustes culpavam algo chamado “Dados do Sistema”: uma barra cinza que só crescia, sem nenhum jeito de ver o que tinha dentro. Os limpadores que testei queriam uma assinatura anual só para me dizer o que era.",
+"fd_p2": "Então escrevi minha própria ferramenta para abrir essa barra: caches antigos, arquivos de simuladores, instaladores esquecidos, restos de apps que eu já tinha apagado. Passei de {before} GB livres para {after} GB livres. Essa ferramenta virou o Revivo.",
+"fd_sign": "— {founder}, criador do Revivo",
+"fd_from": "livres no meu Mac, antes",
+"fd_to": "livres depois do Revivo",
+"fd_tiny": "É o meu resultado, não uma promessa. Quanto você recupera depende de como usa seu Mac.",
+"rv_k": "De quem já usa",
+"rv_t": "O que eles recuperaram.",
+"early_t": "Você chegou cedo.",
+"early_x": "O Revivo acabou de ser lançado, então ainda não há avaliações nesta página, e não vamos inventar nenhuma. Se você testar, conte quantos gigas recuperou. As melhores histórias vão aparecer aqui, com sua permissão.",
+"early_btn": "Dúvidas? Fale com a gente",
+"g_t": "Recupere seu espaço, passo a passo.",
+"g_x": "Se o Revivo não ajudar seu Mac, escreva para nós em até {days} dias após a compra e devolvemos tudo. Um e-mail, sem formulários.",
+"g_short": "{days} dias para mudar de ideia. Reembolso total.",
+"price_k": "Preço",
+"price_t": "Experimente grátis. Pague uma vez.",
+"price_s": "Analise seu Mac grátis. Se gostar do que vir, desbloqueie tudo com um único pagamento. Quase todos os limpadores para Mac são uma assinatura anual. O Revivo não.",
+"p_once_l": "Pagamento único. Sem criar conta.",
+"p1": "Limpe tudo, sem limites",
+"p2": "Todas as atualizações 1.x",
+"p3": "Use em {macs} Macs",
+"p4": "macOS {macos} ou posterior",
+"p5": "Em 6 idiomas",
+"p6": "Suporte por e-mail feito por uma pessoa",
+"p_other": "Limpadores comuns",
+"p_other_v": "Assinatura anual",
+"p_once": "Um só pagamento",
+"forever": "Sem assinatura. Nunca.",
+"faq_k": "Dúvidas",
+"faq_t": "Antes de baixar",
+"q1": "Meu Mac vai ficar mais rápido?",
+"a1": "Quando o disco está quase cheio, o macOS fica lento: sobra pouco espaço para memória virtual, atualizações e caches. Nesse caso, liberar espaço faz diferença de verdade. O Revivo não promete milagres: mostra os gigas exatos que você recuperou.",
+"q2": "É um app de Mac de verdade?",
+"a2": "Sim. Um app nativo para Apple Silicon e Intel, assinado e notarizado pela Apple, então abre como qualquer outro app. Tudo roda no seu Mac. Nada é enviado para a internet.",
+"q3": "Funciona em quais Macs?",
+"a3": "Em qualquer Mac com macOS {macos} ou posterior, com chip Intel ou Apple Silicon (M1 a M4).",
+"q4": "É grátis mesmo?",
+"a4": "Baixar e analisar são grátis, e a versão grátis limpa até {free} para você ver que funciona. Para limpar tudo, você paga {price} uma única vez. Nunca é assinatura.",
+"q5": "Posso desfazer algo?",
+"a5": "Apps, arquivos grandes e duplicados vão para o Lixo, então dá para recuperá-los. Caches e temporários são apagados de vez, porque os apps os recriam sozinhos.",
+"q6": "E se não ajudar?",
+"a6": "Escreva para nós em até {days} dias após a compra e devolvemos o dinheiro. Basta um e-mail.",
+"final_a": "Seu Mac não está velho.",
+"final_b": "Dê espaço a ele.",
+"foot": "Sem afiliação com a Apple Inc. Mac e macOS são marcas da Apple Inc.",
+"support": "Suporte",
+"soon": "O pagamento ainda não foi configurado.",
+"ty_t": "Obrigado! O Revivo é seu.",
+"ty_s": "Sua chave de licença está a caminho do seu e-mail, com o recibo.",
+"ty_dl": "Baixar o Revivo",
+"ty_mail": "Procure o link de download no seu e-mail (veja também o spam).",
+"ty_steps": "Desbloqueie em três passos",
+"t1": "Baixe o arquivo",
+"t1x": "Use o botão acima ou o link do e-mail. Você vai receber “Revivo.dmg”.",
+"t2": "Mova para Aplicativos",
+"t2x": "Abra o arquivo e arraste o Revivo para a pasta Aplicativos.",
+"t3": "Abra o Revivo",
+"t3x": "Clique duas vezes. O Revivo é notarizado pela Apple: na primeira vez, o macOS só pede para confirmar. Clique em “Abrir”.",
+"t4": "Analise tudo",
+"t4x": "O Revivo dá as boas-vindas no seu idioma. Clique em “Analisar tudo” e revise o que ele encontrou.",
+"ty_perm": "Duas permissões que valem a pena",
+"ty_perm_s": "O macOS protege algumas pastas. Com estas, o Revivo limpa mais a fundo.",
+"pm1": "Acesso Total ao Disco",
+"pm1x": "O Revivo guia você na primeira abertura: Ajustes do Sistema › Privacidade e Segurança › Acesso Total ao Disco › ative o Revivo. Assim ele vê o Lixo e os caches protegidos.",
+"pm2": "Controlar o Finder",
+"pm2x": "Na primeira vez que você mandar algo para o Lixo, o macOS pergunta se o Revivo pode controlar o Finder. Clique em “OK” para poder usar “Devolver”.",
+"fb_t": "Um pequeno favor",
+"fb_x": "Depois da primeira limpeza, conte quantos GB você recuperou. Resultados reais de Macs reais são como o Revivo vai conquistar suas avaliações. Nunca escrevemos nenhuma.",
+"fb_btn": "Enviar meu resultado",
+"fb_subj": "Meu resultado com o Revivo: __ GB liberados",
+"ty_help": "Precisa de ajuda? Escreva para {email}",
+"back": "Voltar ao início",
+"dl": "Baixar grátis",
+"then_buy": "Depois, {price} uma única vez para limpar tudo",
+"st_k": "Como funciona",
+"st_t": "Experimente primeiro no seu próprio Mac.",
+"s1t": "Baixe grátis",
+"s1x": "Sem conta nem cartão. Instale como qualquer app de Mac.",
+"s2t": "Veja o seu número",
+"s2x": "Um clique analisa tudo e mostra exatamente quantos gigas você pode recuperar.",
+"s3t": "Desbloqueie uma vez, limpe sempre",
+"s3x": "Gostou do que viu? Pague {price} uma única vez e limpe tudo. A versão grátis limpa até {free}.",
+"fr_name": "Grátis",
+"fr_l": "Experimente no seu Mac",
+"fr1": "Análise completa de todo o seu Mac",
+"fr2": "Cada arquivo, com o tamanho",
+"fr3": "Limpe até {free}",
+"fr4": "Todas as ferramentas para testar",
+"q7": "Como desbloqueio depois de pagar?",
+"a7": "Você recebe uma chave de licença por e-mail. Abra o Revivo, clique em “Desbloquear” e depois em “Já comprou? Digite sua chave”, cole e pronto. Uma chave vale para {macs} Macs.",
+"or_buy": "ou compre agora por {price}",
+"dp_t": "Seu download está começando…",
+"dp_s": "É grátis: analise seu Mac e veja quanto espaço pode recuperar.",
+"dp_again": "Não começou? Baixe de novo",
+"dp_steps": "Instale em três passos",
+"d1": "Abra o arquivo",
+"d1x": "Abra “Revivo.dmg” na pasta Downloads.",
+"d2": "Arraste para Aplicativos",
+"d2x": "Solte o ícone do Revivo na pasta Aplicativos.",
+"d3": "Abra e analise",
+"d3x": "O Revivo é notarizado pela Apple: na primeira vez, o macOS só pede para confirmar. Clique em “Abrir” e depois em “Analisar tudo”.",
+"dp_buy_t": "Já sabe que quer?",
+"dp_buy_x": "Desbloqueie agora e sua chave estará esperando no e-mail quando abrir o Revivo.",
+"u1": "Abra o Revivo",
+"u1x": "Ainda não tem? Baixe com o botão acima e arraste para Aplicativos.",
+"u2": "Clique em “Desbloquear”",
+"u2x": "Fica na barra lateral. Depois escolha “Já comprou? Digite sua chave”.",
+"u3": "Cole sua chave",
+"u3x": "Copie do e-mail e clique em “Ativar”. Pronto: tudo fica sem limites, em até {macs} Macs.",
+"seo_title": "Revivo — Limpador para Mac: libere espaço e Dados do Sistema",
+"seo_desc": "Seu Mac não está velho, está cheio. O Revivo encontra caches, restos de apps, arquivos enormes, duplicados e “Dados do Sistema” e limpa tudo com segurança. Análise grátis, pagamento único.",
+"f_guides": "Guias",
+"f_terms": "Termos",
+"f_privacy": "Privacidade",
+"f_refunds": "Reembolsos",
+"g_k": "Guias",
+"g_s": "Guias grátis e honestos. Tudo o que dá para fazer à mão, e onde o Revivo poupa seu tempo.",
+"g_read": "Ler o guia",
+"g_cta_t": "Faça com um clique",
+"g_cta_x": "O Revivo analisa tudo isso grátis e mostra exatamente quanto você pode recuperar.",
+"g_upd": "Atualizado",
+"tr1": "Notarizado pela Apple",
+"tr2": "Funciona 100% no seu Mac",
+"tr3": "Reembolso em {days} dias",
+"tr4": "Sem assinatura",
+"sb_t": "Veja quanto espaço seu Mac pode recuperar.",
+"nm_t": "O Revivo é um app para Mac",
+"nm_x": "Parece que agora você não está em um Mac. Envie o link para você e baixe no seu Mac com um clique.",
+"nm_mail": "Enviar o link para mim",
+"nm_copy": "Copiar link",
+"nm_ok": "Link copiado",
+"nm_any": "Baixar mesmo assim",
+"nm_subj": "Revivo para o meu Mac",
+"cmp_k": "Por que o Revivo",
+"cmp_t": "Menos promessas. Mais gigas.",
+"cmp_s": "Sem “liberadores de RAM”, sem antivírus de brinde, sem ofertas com contagem regressiva. Só o seu espaço de volta, com cuidado.",
+"cmp_us": "Revivo",
+"cmp_them": "Limpadores comuns",
+"c1": "Preço",
+"c1a": "{price} uma vez",
+"c1b": "Assinatura anual",
+"c2": "Testar antes",
+"c2a": "Análise grátis, e limpa de verdade {free}. Sem limite de tempo.",
+"c2b": "Teste curto e depois pagar",
+"c3": "Seus arquivos",
+"c3a": "Nunca saem do seu Mac. Sem conta.",
+"c3b": "Costumam pedir conta",
+"c4": "Botões de “liberar RAM”",
+"c4a": "Nenhum. O macOS já gerencia bem a memória.",
+"c4b": "Comuns",
+"c5": "Antes de apagar",
+"c5a": "Você vê cada item. Os arquivos vão para o Lixo.",
+"c5b": "Depende",
+"f_req": "Requer macOS {macos} ou posterior · Apple Silicon e Intel",
+"q8": "E se eu trocar de Mac?",
+"a8": "Sua chave funciona em {macs} Macs. Quando trocar um, abra o Revivo no Mac antigo, clique na sua licença na barra lateral e escolha “Desativar neste Mac”. Assim a vaga fica livre para o novo. Se você não tem mais o Mac antigo, escreva para {email} e liberamos para você."
+}
+};
+window.i18n = (function () {
+  const C = window.REVIVO;
+  const P = window.PAGE || { root: '', explicit: false };
+  const fixed = document.documentElement.dataset.fixed;   // páginas con idioma propio (/, /es/, guías…)
+  const pick = () => {
+    if (fixed) return document.documentElement.lang;
+    const q = new URLSearchParams(location.search).get('lang');
+    let saved = null; try { saved = localStorage.getItem('revivo-lang'); } catch (e) {}
+    const nav = (navigator.languages || [navigator.language || 'en']).map(l => l.slice(0, 2));
+    return [q, saved, ...nav, 'en'].find(l => l && window.T[l]);
+  };
+  let lang = pick();
+  const money = v => new Intl.NumberFormat(lang, { style: 'currency', currency: C.currency }).format(v);
+  const vars = () => {
+    const f = C.founder || {};
+    return {
+      price: money(C.price), regular: money(C.regularPrice), email: C.supportEmail, macos: C.minMacOS, days: C.refundDays,
+      founder: f.name || '', before: f.before, after: f.after, macs: C.macs || 2,
+      free: (C.freeMB || 500) >= 1000 ? new Intl.NumberFormat(lang).format((C.freeMB || 500) / 1000) + ' GB' : (C.freeMB || 500) + ' MB',
+      date: new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'long' }).format(new Date(C.launchEnds + 'T12:00:00')),
+    };
+  };
+  const t = k => ((window.T[lang] || {})[k] ?? (window.T.en || {})[k] ?? k).replace(/\{(\w+)\}/g, (_, v) => vars()[v] ?? '');
+  const launchActive = () => C.regularPrice > C.price && new Date() <= new Date(C.launchEnds + 'T23:59:59');
+  const home = l => (P.root || './') + (l === 'en' ? '' : l + '/') + (P.explicit ? 'index.html' : '');
+  function apply() {
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-t]').forEach(el => el.textContent = t(el.dataset.t));
+    const reg = vars().regular;
+    document.querySelectorAll('[data-t="was"]').forEach(el => { el.textContent = ''; const [a, b] = t('was').split(reg); el.append(a || '', Object.assign(document.createElement('s'), { textContent: reg }), b || ''); });
+    document.querySelectorAll('[data-launch]').forEach(el => el.hidden = !launchActive());
+    document.querySelectorAll('[data-nolaunch]').forEach(el => el.hidden = launchActive());
+    document.querySelectorAll('[data-home]').forEach(el => el.href = home(lang) + (el.dataset.home || ''));
+    const sel = document.getElementById('lang');
+    if (sel && !sel.options.length) sel.innerHTML = Object.entries(window.LANGS).map(([k, n]) => `<option value="${k}">${n}</option>`).join('');
+    if (sel) sel.value = lang;
+  }
+  function set(l) { lang = l; try { localStorage.setItem('revivo-lang', l); } catch (e) {} apply(); }
+  // Selector de idioma: en las páginas con idioma propio lleva a la versión de ese idioma.
+  function bind(onChange) {
+    const sel = document.getElementById('lang');
+    if (!sel) return;
+    sel.onchange = () => {
+      const o = sel.selectedOptions[0];
+      try { localStorage.setItem('revivo-lang', sel.value); } catch (e) {}
+      if (o && o.dataset.href) { location.href = o.dataset.href; return; }
+      set(sel.value); onChange && onChange();
+    };
+  }
+  return { apply, set, bind, t, money, home, launchActive, get lang() { return lang; } };
+})();
