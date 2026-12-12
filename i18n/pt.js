@@ -29,7 +29,7 @@ window.T = {
 "how_k": "O que faz",
 "how_t": "Um botão. Depois você decide.",
 "r1t": "Verifique o Mac inteiro de uma vez.",
-"r1x": "Clique em “Analisar tudo” e o Revivo verifica caches, apps, arquivos grandes, duplicados e Dados do Sistema ao mesmo tempo. Você recebe uma lista clara com tamanhos, e o que é seguro já vem marcado.",
+"r1x": "Carregue em «Analisar tudo» e o Revivo verifica caches, apps, ficheiros grandes, duplicados e Dados do sistema de uma vez. O seu Mac recebe uma pontuação honesta de 0 a 100, e vê quanto vai subir antes de apagar algo.",
 "r2t": "Apps deixam rastros. O Revivo não.",
 "r2x": "Arrastar um app para o Lixo deixa para trás caches, preferências e arquivos de suporte. O Revivo remove o app e tudo o que ele deixou, e mostra quando você o abriu pela última vez.",
 "r3t": "Encontre o que você esqueceu.",
@@ -217,7 +217,16 @@ window.T = {
 "c5b": "Depende",
 "f_req": "Requer macOS {macos} ou posterior · Apple Silicon e Intel",
 "q8": "E se eu trocar de Mac?",
-"a8": "Sua chave funciona em {macs} Macs. Quando trocar um, abra o Revivo no Mac antigo, clique na sua licença na barra lateral e escolha “Desativar neste Mac”. Assim a vaga fica livre para o novo. Se você não tem mais o Mac antigo, escreva para {email} e liberamos para você."
+"a8": "Sua chave funciona em {macs} Macs. Quando trocar um, abra o Revivo no Mac antigo, clique na sua licença na barra lateral e escolha “Desativar neste Mac”. Assim a vaga fica livre para o novo. Se você não tem mais o Mac antigo, escreva para {email} e liberamos para você.",
+"new11": "Novo na 1.1",
+"r5t": "Cada giga, registado.",
+"r5x": "O Revivo guarda o histórico de cada limpeza: quanto libertou, quando e de onde. Meses depois continua a ver o que fez pelo seu Mac.",
+"al7": "Gestor de arranque",
+"al7x": "Veja o que abre sozinho com o seu Mac e desative. Sem apagar nada.",
+"al8": "Barra de menus",
+"al8x": "O seu espaço livre e pontuação sempre à vista, a um clique.",
+"al9": "Avisos de pouco espaço",
+"al9x": "Um aviso antes de o disco encher e uma análise semanal opcional. Nunca apaga sozinho."
 }
 };
 window.i18n = (function () {

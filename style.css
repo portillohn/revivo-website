@@ -124,6 +124,9 @@ section{padding:120px 0}
 .also div:nth-child(3n+2),.also div:nth-child(3n){padding-left:26px;border-left:1px solid var(--line)}
 .also b{display:block;font-size:18px;margin-bottom:6px}
 .also span{font-size:15px;color:var(--mute)}
+.also b span{font-size:inherit;color:inherit}
+.newtag{display:inline-block;font-size:11px;font-weight:700;line-height:1;font-style:normal;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--or);padding:5px 8px 4px;border-radius:99px;margin-bottom:14px;vertical-align:middle}
+.also .newtag{margin:0 0 0 8px;transform:translateY(-2px)}
 
 /* cuidadoso */
 .dark{background:var(--ink);color:var(--paper)}

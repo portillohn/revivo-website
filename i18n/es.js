@@ -29,7 +29,7 @@ window.T = {
 "how_k": "Qué hace",
 "how_t": "Un botón. Luego decides tú.",
 "r1t": "Revisa toda la Mac de una vez.",
-"r1x": "Pulsa «Analizar todo» y Revivo revisa cachés, apps, archivos grandes, duplicados y Datos del sistema a la vez. Recibes una lista clara con tamaños, y lo seguro ya viene marcado.",
+"r1x": "Pulsa «Analizar todo» y Revivo revisa cachés, apps, archivos grandes, duplicados y Datos del sistema a la vez. Tu Mac recibe una puntuación honesta sobre 100, y ves cuánto subirá antes de borrar nada.",
 "r2t": "Las apps dejan restos. Revivo no.",
 "r2x": "Arrastrar una app a la Papelera deja atrás sus cachés, preferencias y archivos de soporte. Revivo borra la app y todo lo que dejó, y te dice cuándo la abriste por última vez.",
 "r3t": "Encuentra lo que olvidaste.",
@@ -217,7 +217,16 @@ window.T = {
 "c5b": "Depende",
 "f_req": "Requiere macOS {macos} o posterior · Apple Silicon e Intel",
 "q8": "¿Y si cambio de Mac?",
-"a8": "Tu clave sirve en {macs} Macs. Cuando cambies uno, abre Revivo en el Mac viejo, pulsa tu licencia en la barra lateral y elige «Desactivar en este Mac». Así queda libre para el nuevo. Si ya no tienes el Mac viejo, escríbenos a {email} y la liberamos nosotros."
+"a8": "Tu clave sirve en {macs} Macs. Cuando cambies uno, abre Revivo en el Mac viejo, pulsa tu licencia en la barra lateral y elige «Desactivar en este Mac». Así queda libre para el nuevo. Si ya no tienes el Mac viejo, escríbenos a {email} y la liberamos nosotros.",
+"new11": "Nuevo en 1.1",
+"r5t": "Cada giga, apuntado.",
+"r5x": "Revivo guarda el historial de cada limpieza: cuánto liberaste, cuándo y de dónde. Meses después sigues viendo lo que ha hecho por tu Mac.",
+"al7": "Gestor de arranque",
+"al7x": "Mira qué se abre solo con tu Mac y desactívalo. Sin borrar nada.",
+"al8": "Barra de menús",
+"al8x": "Tu espacio libre y tu puntuación siempre a la vista, a un clic.",
+"al9": "Avisos de poco espacio",
+"al9x": "Un aviso antes de que se llene el disco y un análisis semanal opcional. Nunca borra solo."
 }
 };
 window.i18n = (function () {

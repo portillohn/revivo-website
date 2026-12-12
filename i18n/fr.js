@@ -29,7 +29,7 @@ window.T = {
 "how_k": "Ce qu’il fait",
 "how_t": "Un bouton. Ensuite, c’est vous qui décidez.",
 "r1t": "Tout le Mac vérifié d’un coup.",
-"r1x": "Appuyez sur « Tout analyser » et Revivo examine caches, apps, gros fichiers, doublons et Données système en même temps. Vous obtenez une liste claire avec les tailles, et ce qui est sûr est déjà coché.",
+"r1x": "Cliquez sur « Tout analyser » et Revivo vérifie caches, apps, gros fichiers, doublons et Données système d’un coup. Votre Mac reçoit un score honnête sur 100, et vous voyez jusqu’où il montera avant toute suppression.",
 "r2t": "Les apps laissent des traces. Pas Revivo.",
 "r2x": "Glisser une app dans la Corbeille laisse derrière elle ses caches, préférences et fichiers de support. Revivo supprime l’app et tout ce qu’elle a laissé, et vous dit quand vous l’avez ouverte pour la dernière fois.",
 "r3t": "Retrouvez ce que vous aviez oublié.",
@@ -217,7 +217,16 @@ window.T = {
 "c5b": "Variable",
 "f_req": "Nécessite macOS {macos} ou ultérieur · Apple Silicon et Intel",
 "q8": "Et si je change de Mac ?",
-"a8": "Votre clé fonctionne sur {macs} Mac. Quand vous en changez, ouvrez Revivo sur l’ancien Mac, cliquez sur votre licence dans la barre latérale et choisissez « Désactiver sur ce Mac ». La place est alors libre pour le nouveau. Si vous n’avez plus l’ancien Mac, écrivez à {email} et nous la libérons pour vous."
+"a8": "Votre clé fonctionne sur {macs} Mac. Quand vous en changez, ouvrez Revivo sur l’ancien Mac, cliquez sur votre licence dans la barre latérale et choisissez « Désactiver sur ce Mac ». La place est alors libre pour le nouveau. Si vous n’avez plus l’ancien Mac, écrivez à {email} et nous la libérons pour vous.",
+"new11": "Nouveau dans la 1.1",
+"r5t": "Chaque giga, noté.",
+"r5x": "Revivo garde l’historique de chaque nettoyage : combien, quand et d’où. Des mois plus tard, vous voyez encore ce qu’il a fait pour votre Mac.",
+"al7": "Gestion du démarrage",
+"al7x": "Voyez ce qui se lance avec votre Mac et coupez-le. Sans rien supprimer.",
+"al8": "Barre des menus",
+"al8x": "Votre espace libre et votre score toujours en vue, à un clic.",
+"al9": "Alertes d’espace",
+"al9x": "Une alerte avant que le disque soit plein, et une analyse hebdo en option. Jamais de suppression seul."
 }
 };
 window.i18n = (function () {

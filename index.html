@@ -33,7 +33,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=c5173f02">
+<link rel="stylesheet" href="style.css?v=d653bea4">
 <script>window.PAGE={root:"",explicit:false}</script>
 <script src="config.js" defer></script>
 <script src="i18n/en.js" defer></script>
@@ -100,17 +100,19 @@
   <div class="kicker" data-t="how_k">What it does</div>
   <h2 class="h2 disp reveal" data-t="how_t">One button. Then you decide.</h2>
   <div style="margin-top:56px" id="feats">
-<div class="feat reveal"><div class="txt"><h3 data-t="r1t">Check the whole Mac in one go.</h3><p data-t="r1x">Press “Analyze everything” and Revivo looks at caches, apps, large files, duplicates and System Data at once. You get a clear list with sizes, and the safe items are already ticked.</p></div>
-    <div class="window"><div class="wbar"><i></i><i></i><i></i><span>Revivo</span></div><img src="img/en/home.webp" alt="Check the whole Mac in one go." loading="lazy" decoding="async" width="1800" height="1138"></div></div>
+<div class="feat reveal"><div class="txt"><h3 data-t="r1t">Check the whole Mac in one go.</h3><p data-t="r1x">Hit “Scan Everything” and Revivo checks caches, apps, big files, duplicates and System Data at once. Your Mac gets an honest score out of 100, and you see how far it climbs before anything is deleted.</p></div>
+    <div class="window"><div class="wbar"><i></i><i></i><i></i><span>Revivo</span></div><img src="img/en/score.webp" alt="Check the whole Mac in one go." loading="lazy" decoding="async" width="1800" height="1138"></div></div>
 <div class="feat reveal"><div class="txt"><h3 data-t="r2t">Apps leave things behind. Revivo doesn’t.</h3><p data-t="r2x">Dragging an app to the Trash leaves its caches, preferences and support files behind. Revivo removes the app and everything it left, and shows when you last opened it.</p></div>
     <div class="window"><div class="wbar"><i></i><i></i><i></i><span>Revivo</span></div><img src="img/en/uninstall.webp" alt="Apps leave things behind. Revivo doesn’t." loading="lazy" decoding="async" width="1800" height="1138"></div></div>
 <div class="feat reveal"><div class="txt"><h3 data-t="r3t">Find the files you forgot about.</h3><p data-t="r3x">Old screen recordings, installers, exported videos, disk images. Revivo lists the biggest files on your Mac so you can decide what stays.</p></div>
     <div class="window"><div class="wbar"><i></i><i></i><i></i><span>Revivo</span></div><img src="img/en/large.webp" alt="Find the files you forgot about." loading="lazy" decoding="async" width="1800" height="1138"></div></div>
 <div class="feat reveal"><div class="txt"><h3 data-t="r4t">See what fills your disk.</h3><p data-t="r4x">A map of your disk, folder by folder, even inside the hidden Library. When something is huge, you’ll know exactly where it lives.</p></div>
     <div class="window"><div class="wbar"><i></i><i></i><i></i><span>Revivo</span></div><img src="img/en/map.webp" alt="See what fills your disk." loading="lazy" decoding="async" width="1800" height="1138"></div></div>
+<div class="feat reveal"><div class="txt"><span class="newtag" data-t="new11">New in 1.1</span><h3 data-t="r5t">Every gigabyte, on the record.</h3><p data-t="r5x">Revivo keeps a history of every cleanup: how much you freed, when and from where. Months later you can still see what it did for your Mac.</p></div>
+    <div class="window"><div class="wbar"><i></i><i></i><i></i><span>Revivo</span></div><img src="img/en/history.webp" alt="Every gigabyte, on the record." loading="lazy" decoding="async" width="1800" height="1138"></div></div>
 </div>
   <div class="also-t" data-t="also_t">Also inside</div>
-  <div class="also" id="also"><div><b data-t="al1">System junk</b><span data-t="al1x">App and browser caches, logs and temporary files.</span></div><div><b data-t="al2">Duplicates</b><span data-t="al2x">Identical files, compared byte by byte. One copy always stays.</span></div><div><b data-t="al3">Developer files</b><span data-t="al3x">Xcode data, simulators, Android emulators, Docker and old build folders.</span></div><div><b data-t="al4">Old device backups</b><span data-t="al4x">iPhone and iPad backups you no longer need.</span></div><div><b data-t="al5">macOS installers</b><span data-t="al5x">Leftover “Install macOS” apps, several gigabytes each.</span></div><div><b data-t="al6">Time Machine snapshots</b><span data-t="al6x">Local snapshots that quietly count as System Data.</span></div></div>
+  <div class="also" id="also"><div><b data-t="al1">System junk</b><span data-t="al1x">App and browser caches, logs and temporary files.</span></div><div><b data-t="al2">Duplicates</b><span data-t="al2x">Identical files, compared byte by byte. One copy always stays.</span></div><div><b data-t="al3">Developer files</b><span data-t="al3x">Xcode data, simulators, Android emulators, Docker and old build folders.</span></div><div><b data-t="al4">Old device backups</b><span data-t="al4x">iPhone and iPad backups you no longer need.</span></div><div><b data-t="al5">macOS installers</b><span data-t="al5x">Leftover “Install macOS” apps, several gigabytes each.</span></div><div><b data-t="al6">Time Machine snapshots</b><span data-t="al6x">Local snapshots that quietly count as System Data.</span></div><div><b><span data-t="al7">Startup manager</span><em class="newtag" data-t="new11">New in 1.1</em></b><span data-t="al7x">See what launches with your Mac and switch it off. Nothing is deleted.</span></div><div><b><span data-t="al8">Menu bar</span><em class="newtag" data-t="new11">New in 1.1</em></b><span data-t="al8x">Your free space and score always in sight, one click away.</span></div><div><b><span data-t="al9">Low-space alerts</span><em class="newtag" data-t="new11">New in 1.1</em></b><span data-t="al9x">A heads-up before your disk fills, plus an optional weekly scan. It never deletes on its own.</span></div></div>
 </div></section>
 
 <section class="dark" id="safe"><div class="wrap">

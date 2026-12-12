@@ -29,7 +29,7 @@ window.T = {
 "how_k": "Cosa fa",
 "how_t": "Un pulsante. Poi decidi tu.",
 "r1t": "Controlla tutto il Mac in una volta.",
-"r1x": "Premi “Analizza tutto” e Revivo controlla cache, app, file grandi, duplicati e Dati di sistema insieme. Ottieni un elenco chiaro con le dimensioni, e ciò che è sicuro è già selezionato.",
+"r1x": "Premi «Analizza tutto» e Revivo controlla cache, app, file grandi, duplicati e Dati di sistema in una volta. Il tuo Mac riceve un punteggio onesto su 100, e vedi quanto salirà prima di eliminare qualcosa.",
 "r2t": "Le app lasciano residui. Revivo no.",
 "r2x": "Trascinare un’app nel Cestino lascia dietro cache, preferenze e file di supporto. Revivo rimuove l’app e tutto ciò che ha lasciato, e ti dice quando l’hai aperta l’ultima volta.",
 "r3t": "Trova i file che avevi dimenticato.",
@@ -217,7 +217,16 @@ window.T = {
 "c5b": "Dipende",
 "f_req": "Richiede macOS {macos} o successivo · Apple Silicon e Intel",
 "q8": "E se cambio Mac?",
-"a8": "La tua chiave funziona su {macs} Mac. Quando ne cambi uno, apri Revivo sul vecchio Mac, clicca sulla tua licenza nella barra laterale e scegli “Disattiva su questo Mac”. Così il posto si libera per il nuovo. Se non hai più il vecchio Mac, scrivi a {email} e lo liberiamo noi."
+"a8": "La tua chiave funziona su {macs} Mac. Quando ne cambi uno, apri Revivo sul vecchio Mac, clicca sulla tua licenza nella barra laterale e scegli “Disattiva su questo Mac”. Così il posto si libera per il nuovo. Se non hai più il vecchio Mac, scrivi a {email} e lo liberiamo noi.",
+"new11": "Novità della 1.1",
+"r5t": "Ogni giga, annotato.",
+"r5x": "Revivo tiene la cronologia di ogni pulizia: quanto hai liberato, quando e da dove. Mesi dopo vedi ancora cosa ha fatto per il tuo Mac.",
+"al7": "Gestione avvio",
+"al7x": "Vedi cosa si avvia con il Mac e disattivalo. Senza eliminare nulla.",
+"al8": "Barra dei menu",
+"al8x": "Spazio libero e punteggio sempre in vista, a un clic.",
+"al9": "Avvisi di poco spazio",
+"al9x": "Un avviso prima che il disco si riempia e un’analisi settimanale opzionale. Non elimina mai da solo."
 }
 };
 window.i18n = (function () {

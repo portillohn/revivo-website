@@ -30,7 +30,7 @@ window.T = {
 "how_k": "What it does",
 "how_t": "One button. Then you decide.",
 "r1t": "Check the whole Mac in one go.",
-"r1x": "Press “Analyze everything” and Revivo looks at caches, apps, large files, duplicates and System Data at once. You get a clear list with sizes, and the safe items are already ticked.",
+"r1x": "Hit “Scan Everything” and Revivo checks caches, apps, big files, duplicates and System Data at once. Your Mac gets an honest score out of 100, and you see how far it climbs before anything is deleted.",
 "r2t": "Apps leave things behind. Revivo doesn’t.",
 "r2x": "Dragging an app to the Trash leaves its caches, preferences and support files behind. Revivo removes the app and everything it left, and shows when you last opened it.",
 "r3t": "Find the files you forgot about.",
@@ -218,7 +218,16 @@ window.T = {
 "c5b": "Varies",
 "f_req": "Requires macOS {macos} or later · Apple Silicon and Intel",
 "q8": "What if I get a new Mac?",
-"a8": "Your key works on {macs} Macs. When you replace one, open Revivo on the old Mac, click your license in the sidebar and choose “Deactivate on this Mac”. That frees the seat for the new one. If the old Mac is gone, write to {email} and we’ll free it for you."
+"a8": "Your key works on {macs} Macs. When you replace one, open Revivo on the old Mac, click your license in the sidebar and choose “Deactivate on this Mac”. That frees the seat for the new one. If the old Mac is gone, write to {email} and we’ll free it for you.",
+"new11": "New in 1.1",
+"r5t": "Every gigabyte, on the record.",
+"r5x": "Revivo keeps a history of every cleanup: how much you freed, when and from where. Months later you can still see what it did for your Mac.",
+"al7": "Startup manager",
+"al7x": "See what launches with your Mac and switch it off. Nothing is deleted.",
+"al8": "Menu bar",
+"al8x": "Your free space and score always in sight, one click away.",
+"al9": "Low-space alerts",
+"al9x": "A heads-up before your disk fills, plus an optional weekly scan. It never deletes on its own."
 },
 "es": {
 "nav_how": "Qué hace",
@@ -249,7 +258,7 @@ window.T = {
 "how_k": "Qué hace",
 "how_t": "Un botón. Luego decides tú.",
 "r1t": "Revisa toda la Mac de una vez.",
-"r1x": "Pulsa «Analizar todo» y Revivo revisa cachés, apps, archivos grandes, duplicados y Datos del sistema a la vez. Recibes una lista clara con tamaños, y lo seguro ya viene marcado.",
+"r1x": "Pulsa «Analizar todo» y Revivo revisa cachés, apps, archivos grandes, duplicados y Datos del sistema a la vez. Tu Mac recibe una puntuación honesta sobre 100, y ves cuánto subirá antes de borrar nada.",
 "r2t": "Las apps dejan restos. Revivo no.",
 "r2x": "Arrastrar una app a la Papelera deja atrás sus cachés, preferencias y archivos de soporte. Revivo borra la app y todo lo que dejó, y te dice cuándo la abriste por última vez.",
 "r3t": "Encuentra lo que olvidaste.",
@@ -437,7 +446,16 @@ window.T = {
 "c5b": "Depende",
 "f_req": "Requiere macOS {macos} o posterior · Apple Silicon e Intel",
 "q8": "¿Y si cambio de Mac?",
-"a8": "Tu clave sirve en {macs} Macs. Cuando cambies uno, abre Revivo en el Mac viejo, pulsa tu licencia en la barra lateral y elige «Desactivar en este Mac». Así queda libre para el nuevo. Si ya no tienes el Mac viejo, escríbenos a {email} y la liberamos nosotros."
+"a8": "Tu clave sirve en {macs} Macs. Cuando cambies uno, abre Revivo en el Mac viejo, pulsa tu licencia en la barra lateral y elige «Desactivar en este Mac». Así queda libre para el nuevo. Si ya no tienes el Mac viejo, escríbenos a {email} y la liberamos nosotros.",
+"new11": "Nuevo en 1.1",
+"r5t": "Cada giga, apuntado.",
+"r5x": "Revivo guarda el historial de cada limpieza: cuánto liberaste, cuándo y de dónde. Meses después sigues viendo lo que ha hecho por tu Mac.",
+"al7": "Gestor de arranque",
+"al7x": "Mira qué se abre solo con tu Mac y desactívalo. Sin borrar nada.",
+"al8": "Barra de menús",
+"al8x": "Tu espacio libre y tu puntuación siempre a la vista, a un clic.",
+"al9": "Avisos de poco espacio",
+"al9x": "Un aviso antes de que se llene el disco y un análisis semanal opcional. Nunca borra solo."
 },
 "pt": {
 "nav_how": "O que faz",
@@ -468,7 +486,7 @@ window.T = {
 "how_k": "O que faz",
 "how_t": "Um botão. Depois você decide.",
 "r1t": "Verifique o Mac inteiro de uma vez.",
-"r1x": "Clique em “Analisar tudo” e o Revivo verifica caches, apps, arquivos grandes, duplicados e Dados do Sistema ao mesmo tempo. Você recebe uma lista clara com tamanhos, e o que é seguro já vem marcado.",
+"r1x": "Carregue em «Analisar tudo» e o Revivo verifica caches, apps, ficheiros grandes, duplicados e Dados do sistema de uma vez. O seu Mac recebe uma pontuação honesta de 0 a 100, e vê quanto vai subir antes de apagar algo.",
 "r2t": "Apps deixam rastros. O Revivo não.",
 "r2x": "Arrastar um app para o Lixo deixa para trás caches, preferências e arquivos de suporte. O Revivo remove o app e tudo o que ele deixou, e mostra quando você o abriu pela última vez.",
 "r3t": "Encontre o que você esqueceu.",
@@ -656,7 +674,16 @@ window.T = {
 "c5b": "Depende",
 "f_req": "Requer macOS {macos} ou posterior · Apple Silicon e Intel",
 "q8": "E se eu trocar de Mac?",
-"a8": "Sua chave funciona em {macs} Macs. Quando trocar um, abra o Revivo no Mac antigo, clique na sua licença na barra lateral e escolha “Desativar neste Mac”. Assim a vaga fica livre para o novo. Se você não tem mais o Mac antigo, escreva para {email} e liberamos para você."
+"a8": "Sua chave funciona em {macs} Macs. Quando trocar um, abra o Revivo no Mac antigo, clique na sua licença na barra lateral e escolha “Desativar neste Mac”. Assim a vaga fica livre para o novo. Se você não tem mais o Mac antigo, escreva para {email} e liberamos para você.",
+"new11": "Novo na 1.1",
+"r5t": "Cada giga, registado.",
+"r5x": "O Revivo guarda o histórico de cada limpeza: quanto libertou, quando e de onde. Meses depois continua a ver o que fez pelo seu Mac.",
+"al7": "Gestor de arranque",
+"al7x": "Veja o que abre sozinho com o seu Mac e desative. Sem apagar nada.",
+"al8": "Barra de menus",
+"al8x": "O seu espaço livre e pontuação sempre à vista, a um clique.",
+"al9": "Avisos de pouco espaço",
+"al9x": "Um aviso antes de o disco encher e uma análise semanal opcional. Nunca apaga sozinho."
 },
 "fr": {
 "nav_how": "Ce qu’il fait",
@@ -687,7 +714,7 @@ window.T = {
 "how_k": "Ce qu’il fait",
 "how_t": "Un bouton. Ensuite, c’est vous qui décidez.",
 "r1t": "Tout le Mac vérifié d’un coup.",
-"r1x": "Appuyez sur « Tout analyser » et Revivo examine caches, apps, gros fichiers, doublons et Données système en même temps. Vous obtenez une liste claire avec les tailles, et ce qui est sûr est déjà coché.",
+"r1x": "Cliquez sur « Tout analyser » et Revivo vérifie caches, apps, gros fichiers, doublons et Données système d’un coup. Votre Mac reçoit un score honnête sur 100, et vous voyez jusqu’où il montera avant toute suppression.",
 "r2t": "Les apps laissent des traces. Pas Revivo.",
 "r2x": "Glisser une app dans la Corbeille laisse derrière elle ses caches, préférences et fichiers de support. Revivo supprime l’app et tout ce qu’elle a laissé, et vous dit quand vous l’avez ouverte pour la dernière fois.",
 "r3t": "Retrouvez ce que vous aviez oublié.",
@@ -875,7 +902,16 @@ window.T = {
 "c5b": "Variable",
 "f_req": "Nécessite macOS {macos} ou ultérieur · Apple Silicon et Intel",
 "q8": "Et si je change de Mac ?",
-"a8": "Votre clé fonctionne sur {macs} Mac. Quand vous en changez, ouvrez Revivo sur l’ancien Mac, cliquez sur votre licence dans la barre latérale et choisissez « Désactiver sur ce Mac ». La place est alors libre pour le nouveau. Si vous n’avez plus l’ancien Mac, écrivez à {email} et nous la libérons pour vous."
+"a8": "Votre clé fonctionne sur {macs} Mac. Quand vous en changez, ouvrez Revivo sur l’ancien Mac, cliquez sur votre licence dans la barre latérale et choisissez « Désactiver sur ce Mac ». La place est alors libre pour le nouveau. Si vous n’avez plus l’ancien Mac, écrivez à {email} et nous la libérons pour vous.",
+"new11": "Nouveau dans la 1.1",
+"r5t": "Chaque giga, noté.",
+"r5x": "Revivo garde l’historique de chaque nettoyage : combien, quand et d’où. Des mois plus tard, vous voyez encore ce qu’il a fait pour votre Mac.",
+"al7": "Gestion du démarrage",
+"al7x": "Voyez ce qui se lance avec votre Mac et coupez-le. Sans rien supprimer.",
+"al8": "Barre des menus",
+"al8x": "Votre espace libre et votre score toujours en vue, à un clic.",
+"al9": "Alertes d’espace",
+"al9x": "Une alerte avant que le disque soit plein, et une analyse hebdo en option. Jamais de suppression seul."
 },
 "de": {
 "nav_how": "Funktionen",
@@ -906,7 +942,7 @@ window.T = {
 "how_k": "Funktionen",
 "how_t": "Ein Knopf. Dann entscheidest du.",
 "r1t": "Den ganzen Mac auf einmal prüfen.",
-"r1x": "Klicke auf „Alles analysieren“ und Revivo prüft Caches, Apps, große Dateien, Duplikate und Systemdaten gleichzeitig. Du bekommst eine klare Liste mit Größen, und das Sichere ist schon ausgewählt.",
+"r1x": "Klick auf „Alles scannen“ und Revivo prüft Caches, Apps, große Dateien, Duplikate und Systemdaten auf einmal. Dein Mac bekommt einen ehrlichen Score von 100 – und du siehst, wie weit er steigt, bevor etwas gelöscht wird.",
 "r2t": "Apps hinterlassen Reste. Revivo nicht.",
 "r2x": "Wer eine App in den Papierkorb zieht, lässt Caches, Einstellungen und Support-Dateien zurück. Revivo entfernt die App samt allem, was sie hinterlassen hat, und zeigt, wann du sie zuletzt geöffnet hast.",
 "r3t": "Finde, was du vergessen hast.",
@@ -1094,7 +1130,16 @@ window.T = {
 "c5b": "Unterschiedlich",
 "f_req": "Erfordert macOS {macos} oder neuer · Apple Silicon und Intel",
 "q8": "Was ist, wenn ich einen neuen Mac kaufe?",
-"a8": "Dein Schlüssel funktioniert auf {macs} Macs. Wenn du einen ersetzt, öffne Revivo auf dem alten Mac, klicke in der Seitenleiste auf deine Lizenz und wähle „Auf diesem Mac deaktivieren“. Dann ist der Platz für den neuen frei. Hast du den alten Mac nicht mehr, schreib an {email} – wir geben ihn für dich frei."
+"a8": "Dein Schlüssel funktioniert auf {macs} Macs. Wenn du einen ersetzt, öffne Revivo auf dem alten Mac, klicke in der Seitenleiste auf deine Lizenz und wähle „Auf diesem Mac deaktivieren“. Dann ist der Platz für den neuen frei. Hast du den alten Mac nicht mehr, schreib an {email} – wir geben ihn für dich frei.",
+"new11": "Neu in 1.1",
+"r5t": "Jedes Gigabyte, festgehalten.",
+"r5x": "Revivo führt Buch über jede Bereinigung: wie viel, wann und woher. Auch Monate später siehst du, was es für deinen Mac getan hat.",
+"al7": "Autostart-Verwaltung",
+"al7x": "Sieh, was mit deinem Mac startet, und schalte es ab. Ohne zu löschen.",
+"al8": "Menüleiste",
+"al8x": "Freier Speicher und Score immer im Blick, einen Klick entfernt.",
+"al9": "Speicher-Warnungen",
+"al9x": "Eine Warnung, bevor die Platte voll ist, plus optionaler Wochen-Scan. Löscht nie von selbst."
 },
 "it": {
 "nav_how": "Cosa fa",
@@ -1125,7 +1170,7 @@ window.T = {
 "how_k": "Cosa fa",
 "how_t": "Un pulsante. Poi decidi tu.",
 "r1t": "Controlla tutto il Mac in una volta.",
-"r1x": "Premi “Analizza tutto” e Revivo controlla cache, app, file grandi, duplicati e Dati di sistema insieme. Ottieni un elenco chiaro con le dimensioni, e ciò che è sicuro è già selezionato.",
+"r1x": "Premi «Analizza tutto» e Revivo controlla cache, app, file grandi, duplicati e Dati di sistema in una volta. Il tuo Mac riceve un punteggio onesto su 100, e vedi quanto salirà prima di eliminare qualcosa.",
 "r2t": "Le app lasciano residui. Revivo no.",
 "r2x": "Trascinare un’app nel Cestino lascia dietro cache, preferenze e file di supporto. Revivo rimuove l’app e tutto ciò che ha lasciato, e ti dice quando l’hai aperta l’ultima volta.",
 "r3t": "Trova i file che avevi dimenticato.",
@@ -1313,7 +1358,16 @@ window.T = {
 "c5b": "Dipende",
 "f_req": "Richiede macOS {macos} o successivo · Apple Silicon e Intel",
 "q8": "E se cambio Mac?",
-"a8": "La tua chiave funziona su {macs} Mac. Quando ne cambi uno, apri Revivo sul vecchio Mac, clicca sulla tua licenza nella barra laterale e scegli “Disattiva su questo Mac”. Così il posto si libera per il nuovo. Se non hai più il vecchio Mac, scrivi a {email} e lo liberiamo noi."
+"a8": "La tua chiave funziona su {macs} Mac. Quando ne cambi uno, apri Revivo sul vecchio Mac, clicca sulla tua licenza nella barra laterale e scegli “Disattiva su questo Mac”. Così il posto si libera per il nuovo. Se non hai più il vecchio Mac, scrivi a {email} e lo liberiamo noi.",
+"new11": "Novità della 1.1",
+"r5t": "Ogni giga, annotato.",
+"r5x": "Revivo tiene la cronologia di ogni pulizia: quanto hai liberato, quando e da dove. Mesi dopo vedi ancora cosa ha fatto per il tuo Mac.",
+"al7": "Gestione avvio",
+"al7x": "Vedi cosa si avvia con il Mac e disattivalo. Senza eliminare nulla.",
+"al8": "Barra dei menu",
+"al8x": "Spazio libero e punteggio sempre in vista, a un clic.",
+"al9": "Avvisi di poco spazio",
+"al9x": "Un avviso prima che il disco si riempia e un’analisi settimanale opzionale. Non elimina mai da solo."
 }
 };
 window.i18n = (function () {

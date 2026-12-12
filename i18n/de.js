@@ -29,7 +29,7 @@ window.T = {
 "how_k": "Funktionen",
 "how_t": "Ein Knopf. Dann entscheidest du.",
 "r1t": "Den ganzen Mac auf einmal prüfen.",
-"r1x": "Klicke auf „Alles analysieren“ und Revivo prüft Caches, Apps, große Dateien, Duplikate und Systemdaten gleichzeitig. Du bekommst eine klare Liste mit Größen, und das Sichere ist schon ausgewählt.",
+"r1x": "Klick auf „Alles scannen“ und Revivo prüft Caches, Apps, große Dateien, Duplikate und Systemdaten auf einmal. Dein Mac bekommt einen ehrlichen Score von 100 – und du siehst, wie weit er steigt, bevor etwas gelöscht wird.",
 "r2t": "Apps hinterlassen Reste. Revivo nicht.",
 "r2x": "Wer eine App in den Papierkorb zieht, lässt Caches, Einstellungen und Support-Dateien zurück. Revivo entfernt die App samt allem, was sie hinterlassen hat, und zeigt, wann du sie zuletzt geöffnet hast.",
 "r3t": "Finde, was du vergessen hast.",
@@ -217,7 +217,16 @@ window.T = {
 "c5b": "Unterschiedlich",
 "f_req": "Erfordert macOS {macos} oder neuer · Apple Silicon und Intel",
 "q8": "Was ist, wenn ich einen neuen Mac kaufe?",
-"a8": "Dein Schlüssel funktioniert auf {macs} Macs. Wenn du einen ersetzt, öffne Revivo auf dem alten Mac, klicke in der Seitenleiste auf deine Lizenz und wähle „Auf diesem Mac deaktivieren“. Dann ist der Platz für den neuen frei. Hast du den alten Mac nicht mehr, schreib an {email} – wir geben ihn für dich frei."
+"a8": "Dein Schlüssel funktioniert auf {macs} Macs. Wenn du einen ersetzt, öffne Revivo auf dem alten Mac, klicke in der Seitenleiste auf deine Lizenz und wähle „Auf diesem Mac deaktivieren“. Dann ist der Platz für den neuen frei. Hast du den alten Mac nicht mehr, schreib an {email} – wir geben ihn für dich frei.",
+"new11": "Neu in 1.1",
+"r5t": "Jedes Gigabyte, festgehalten.",
+"r5x": "Revivo führt Buch über jede Bereinigung: wie viel, wann und woher. Auch Monate später siehst du, was es für deinen Mac getan hat.",
+"al7": "Autostart-Verwaltung",
+"al7x": "Sieh, was mit deinem Mac startet, und schalte es ab. Ohne zu löschen.",
+"al8": "Menüleiste",
+"al8x": "Freier Speicher und Score immer im Blick, einen Klick entfernt.",
+"al9": "Speicher-Warnungen",
+"al9x": "Eine Warnung, bevor die Platte voll ist, plus optionaler Wochen-Scan. Löscht nie von selbst."
 }
 };
 window.i18n = (function () {

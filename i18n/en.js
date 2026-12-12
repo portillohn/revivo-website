@@ -29,7 +29,7 @@ window.T = {
 "how_k": "What it does",
 "how_t": "One button. Then you decide.",
 "r1t": "Check the whole Mac in one go.",
-"r1x": "Press “Analyze everything” and Revivo looks at caches, apps, large files, duplicates and System Data at once. You get a clear list with sizes, and the safe items are already ticked.",
+"r1x": "Hit “Scan Everything” and Revivo checks caches, apps, big files, duplicates and System Data at once. Your Mac gets an honest score out of 100, and you see how far it climbs before anything is deleted.",
 "r2t": "Apps leave things behind. Revivo doesn’t.",
 "r2x": "Dragging an app to the Trash leaves its caches, preferences and support files behind. Revivo removes the app and everything it left, and shows when you last opened it.",
 "r3t": "Find the files you forgot about.",
@@ -217,7 +217,16 @@ window.T = {
 "c5b": "Varies",
 "f_req": "Requires macOS {macos} or later · Apple Silicon and Intel",
 "q8": "What if I get a new Mac?",
-"a8": "Your key works on {macs} Macs. When you replace one, open Revivo on the old Mac, click your license in the sidebar and choose “Deactivate on this Mac”. That frees the seat for the new one. If the old Mac is gone, write to {email} and we’ll free it for you."
+"a8": "Your key works on {macs} Macs. When you replace one, open Revivo on the old Mac, click your license in the sidebar and choose “Deactivate on this Mac”. That frees the seat for the new one. If the old Mac is gone, write to {email} and we’ll free it for you.",
+"new11": "New in 1.1",
+"r5t": "Every gigabyte, on the record.",
+"r5x": "Revivo keeps a history of every cleanup: how much you freed, when and from where. Months later you can still see what it did for your Mac.",
+"al7": "Startup manager",
+"al7x": "See what launches with your Mac and switch it off. Nothing is deleted.",
+"al8": "Menu bar",
+"al8x": "Your free space and score always in sight, one click away.",
+"al9": "Low-space alerts",
+"al9x": "A heads-up before your disk fills, plus an optional weekly scan. It never deletes on its own."
 }
 };
 window.i18n = (function () {
