@@ -21,7 +21,21 @@ function render() {
   $('gbfrom').textContent = f.before; $('gbto').textContent = f.after;
   $('tellus').href = `mailto:${REVIVO.supportEmail}?subject=${encodeURIComponent(i18n.t('fb_subj'))}`;
 }
-reviews(); render(); i18n.bind(render);
+// precios y lema: se encogen lo justo para no salirse de su tarjeta en ningún idioma
+function fit() {
+  document.querySelectorAll('#zero,#priceval,.stub .forever').forEach(el => {
+    el.style.fontSize = '';
+    const box = el.closest('.freeplan,.main,.stub'), cs = getComputedStyle(box);
+    const avail = box.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    const width = () => el.tagName === 'B' ? el.getBoundingClientRect().width : el.scrollWidth;
+    let fs = parseFloat(getComputedStyle(el).fontSize), n = 0;
+    while (width() > avail + .5 && n++ < 40) { fs *= .96; el.style.fontSize = fs.toFixed(1) + 'px'; }
+  });
+}
+const renderFit = () => { render(); fit(); };
+reviews(); renderFit(); i18n.bind(renderFit);
+addEventListener('resize', fit);
+if (document.fonts) document.fonts.ready.then(fit);
 
 // animaciones al aparecer
 const after = [15, 21, 17, 47];
