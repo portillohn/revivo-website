@@ -18,7 +18,7 @@ window.REVIVO = {
 
   // Enlace DIRECTO al archivo Revivo-x.y.z.dmg. La descarga es gratis (la app se desbloquea con la clave),
   // así que puede ser público: por ejemplo, un "release" de GitHub o tu propio hosting.
-  downloadUrl: "https://revivomac.com/dl/Revivo-1.0.0.dmg",
+  downloadUrl: "https://revivomac.com/dl/Revivo-1.0.1.dmg",
 
   freeMB: 500,           // lo que limpia la versión gratis (igual que free_mb en product.json)
   macs: 2,               // en cuántos Macs sirve una clave (igual que el límite de activaciones en Creem)

@@ -1,8 +1,12 @@
 {
- "version": "1.0.0",
- "build": 1,
- "sha256": "9f7352319b4af8e6345171dba1e72a529f0c8365f8d221c54c766fbcb8ddb32b",
- "size": 36374146,
- "url": "https://revivomac.com/dl/Revivo-1.0.0.dmg",
- "min_macos": "12.0"
+ "version": "1.0.1",
+ "build": 2,
+ "sha256": "53a540d791f33bc18a03eb188901c09124433a7ee05d38db09ebc8cbdb1b4528",
+ "size": 36374220,
+ "url": "https://revivomac.com/dl/Revivo-1.0.1.dmg",
+ "min_macos": "12.0",
+ "notes": {
+  "en": "Example: faster scans and small fixes.",
+  "es": "Ejemplo: análisis más rápidos y pequeños arreglos."
+ }
 }
