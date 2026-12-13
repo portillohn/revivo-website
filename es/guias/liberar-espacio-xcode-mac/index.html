@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es" data-fixed="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo liberar el espacio de Xcode (DerivedData, simuladores, DeviceSupport) | Revivo</title>
+<meta name="description" content="Xcode puede ocupar 50 GB o más además de la propia app: DerivedData, simuladores antiguos, archivos de DeviceSupport y archivos de builds. Qué se puede borrar y cómo.">
+<link rel="canonical" href="https://revivomac.com/es/guias/liberar-espacio-xcode-mac/">
+<link rel="alternate" hreflang="en" href="https://revivomac.com/guides/free-up-xcode-space-mac/">
+<link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/liberar-espacio-xcode-mac/">
+<link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/liberar-espaco-xcode-mac/">
+<link rel="alternate" hreflang="fr" href="https://revivomac.com/fr/guides/liberer-espace-xcode-mac/">
+<link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/xcode-speicher-freigeben-mac/">
+<link rel="alternate" hreflang="it" href="https://revivomac.com/it/guide/liberare-spazio-xcode-mac/">
+<link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/free-up-xcode-space-mac/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Revivo">
+<meta property="og:title" content="Cómo liberar el espacio de Xcode (DerivedData, simuladores, DeviceSupport) | Revivo">
+<meta property="og:description" content="Xcode puede ocupar 50 GB o más además de la propia app: DerivedData, simuladores antiguos, archivos de DeviceSupport y archivos de builds. Qué se puede borrar y cómo.">
+<meta property="og:url" content="https://revivomac.com/es/guias/liberar-espacio-xcode-mac/">
+<meta property="og:image" content="https://revivomac.com/img/og/es.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3eee5">
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../../favicon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="../../../favicon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="../../../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<link rel="manifest" href="../../../site.webmanifest">
+<link rel="preload" href="../../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../style.css?v=d653bea4">
+<script>window.PAGE={root:"../../../",explicit:false}</script>
+<script src="../../../config.js" defer></script>
+<script src="../../../i18n/es.js" defer></script>
+<script src="../../../site.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://revivomac.com/#org","name":"Revivo","url":"https://revivomac.com/","logo":"https://revivomac.com/icon-512.png","email":"hello@revivomac.com","sameAs":["https://www.youtube.com/@revivomac","https://www.tiktok.com/@revivomac","https://www.instagram.com/revivomac/","https://www.facebook.com/profile.php?id=61597242580615"]},{"@type":"Article","headline":"Cómo liberar el espacio que ocupan Xcode y los simuladores","description":"Xcode puede ocupar 50 GB o más además de la propia app: DerivedData, simuladores antiguos, archivos de DeviceSupport y archivos de builds. Qué se puede borrar y cómo.","inLanguage":"es","datePublished":"2026-12-13","dateModified":"2026-12-13","image":"https://revivomac.com/img/og/es.jpg","author":{"@id":"https://revivomac.com/#org"},"publisher":{"@id":"https://revivomac.com/#org"},"mainEntityOfPage":"https://revivomac.com/es/guias/liberar-espacio-xcode-mac/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://revivomac.com/es/"},{"@type":"ListItem","position":2,"name":"Guías","item":"https://revivomac.com/es/guias/"},{"@type":"ListItem","position":3,"name":"Cómo liberar el espacio que ocupan Xcode y los simuladores","item":"https://revivomac.com/es/guias/liberar-espacio-xcode-mac/"}]}]}</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="../../../es/" aria-label="Revivo"><span class="mark"><svg viewBox="0 0 64 64"><path d="M6 34h13l5-11 7 19 6-24 5 16h16" fill="none" stroke="#141210" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="wm">revivo</span></a>
+  <div class="links"><a href="../../../es/#how" data-t="nav_how">Qué hace</a><a href="../../../es/#safe" data-t="nav_safe">Seguridad</a><a href="../../../es/#price" data-t="nav_price">Precio</a><a href="../../../es/#faq" data-t="nav_faq">Preguntas</a></div>
+  <div class="sp"></div>
+  <select id="lang" aria-label="Language"><option value="en" data-href="../../../guides/free-up-xcode-space-mac/">English</option><option value="es" data-href="../../../es/guias/liberar-espacio-xcode-mac/" selected>Español</option><option value="pt" data-href="../../../pt/guias/liberar-espaco-xcode-mac/">Português</option><option value="fr" data-href="../../../fr/guides/liberer-espace-xcode-mac/">Français</option><option value="de" data-href="../../../de/ratgeber/xcode-speicher-freigeben-mac/">Deutsch</option><option value="it" data-href="../../../it/guide/liberare-spazio-xcode-mac/">Italiano</option></select>
+  <a class="btn ink small" href="../../../download.html" data-dl><span data-t="dl">Descargar gratis</span></a>
+</div></nav>
+<main class="doc">
+  <div class="wrap">
+    <div class="crumbs" role="navigation" aria-label="Breadcrumb"><a href="../../../es/">Inicio</a> / <a href="../../../es/guias/">Guías</a> / <span>Cómo liberar el espacio que ocupan Xcode y los simuladores</span></div>
+    <article>
+      <header>
+        <div class="kicker">Guía</div>
+        <h1 class="disp">Cómo liberar el espacio que ocupan Xcode y los simuladores</h1>
+        <p class="lead">Xcode puede ocupar 50 GB o más además de la propia app: DerivedData, simuladores antiguos, archivos de DeviceSupport y archivos de builds. Qué se puede borrar y cómo.</p>
+        <p class="meta">Última actualización: 13 de diciembre de 2026 · 1 min de lectura</p>
+      </header>
+      <div class="prose">
+<p>Si desarrollas apps para plataformas de Apple, Xcode es probablemente lo que más ocupa en tu disco, y casi nada es la app en sí. Compilaciones, simuladores de versiones antiguas de iOS y símbolos de depuración de cada iPhone que conectaste se acumulan sin hacer ruido.</p>
+
+<h2>Dónde se va el espacio de Xcode</h2>
+<table>
+<tr><th>Ubicación</th><th>Qué es</th><th>¿Se puede borrar?</th></tr>
+<tr><td><code>~/Library/Developer/Xcode/DerivedData</code></td><td>Compilaciones e índices.</td><td>Sí. Xcode los regenera (la siguiente compilación tarda más).</td></tr>
+<tr><td><code>~/Library/Developer/Xcode/iOS DeviceSupport</code></td><td>Símbolos de depuración de cada versión de iOS de los dispositivos que conectaste.</td><td>Sí, los de versiones antiguas. Vuelven al conectar un dispositivo.</td></tr>
+<tr><td><code>~/Library/Developer/CoreSimulator/Devices</code></td><td>Simuladores y sus datos.</td><td>Borra los que no uses (ver abajo).</td></tr>
+<tr><td><code>~/Library/Developer/CoreSimulator/Caches</code></td><td>Cachés de los simuladores.</td><td>Sí.</td></tr>
+<tr><td><code>~/Library/Developer/Xcode/Archives</code></td><td>Builds archivados que exportaste o subiste.</td><td>Solo si no necesitas sus dSYM para leer informes de fallos.</td></tr>
+</table>
+
+<h2>Limpia los simuladores</h2>
+<ul>
+<li>Quita los simuladores de runtimes que ya no están instalados: <code>xcrun simctl delete unavailable</code></li>
+<li>Quita runtimes enteros que no uses: en Xcode abre <strong>Settings → Components</strong> (<em>Platforms</em> en versiones antiguas), selecciona un runtime y pulsa <strong>−</strong>. En Terminal, <code>xcrun simctl runtime list</code> los muestra con su tamaño.</li>
+<li>Borra los datos de un simulador sin eliminarlo: en la app Simulator, <strong>Device → Erase All Content and Settings</strong>.</li>
+</ul>
+
+<h2>Borra DerivedData</h2>
+<p>Cierra Xcode y mueve el contenido de <code>~/Library/Developer/Xcode/DerivedData</code> a la Papelera. O en Xcode, <strong>Product → Clean Build Folder</strong> (<kbd>⇧</kbd><kbd>⌘</kbd><kbd>K</kbd>) solo para el proyecto actual.</p>
+
+<h2>No olvides las cachés de paquetes</h2>
+<p>Swift Package Manager, CocoaPods y otras herramientas tienen sus propias cachés, por ejemplo en <code>~/Library/Caches/org.swift.swiftpm</code> y <code>~/Library/Caches/CocoaPods</code>. Se pueden borrar y se vuelven a descargar cuando hacen falta.</p>
+
+<h2>La forma rápida</h2>
+<p><strong>Revivo</strong> tiene una sección para desarrolladores que muestra DerivedData, DeviceSupport, simuladores y los datos de Docker con su tamaño real, y limpia lo que elijas. El análisis es gratis y la versión gratuita limpia hasta 500 MB.</p>
+<p>Más: <a href="../../../es/guias/desinstalar-docker-mac/">cómo desinstalar Docker y recuperar su espacio</a> y <a href="../../../es/guias/borrar-datos-del-sistema-mac/">qué son los «Datos del sistema»</a>.</p>
+      </div>
+    </article>
+    <div class="gcta"><div><h2>Hazlo con un clic</h2><p>Revivo analiza todo esto gratis y te muestra exactamente cuánto puedes recuperar.</p></div><a class="btn" href="../../../download.html"><span>Descargar gratis</span></a></div><div class="related"><h2>Más guías</h2><a class="gcard" href="../../../es/guias/borrar-cache-mac/"><b>Cómo borrar la caché en Mac de forma segura</b><span>Las cachés pueden ocupar varios gigas y casi todas se pueden borrar sin riesgo. Qué cachés puedes borrar en un Mac, cuáles no tocar y cómo hacerlo sin romper nada.</span></a><a class="gcard" href="../../../es/guias/borrar-copias-iphone-mac/"><b>Cómo encontrar y borrar copias de seguridad antiguas del iPhone en Mac</b><span>Cada copia de un iPhone o iPad en tu Mac puede ocupar decenas de gigas, y las antiguas se olvidan fácilmente. Dónde están y cómo borrarlas sin riesgo.</span></a><a class="gcard" href="../../../es/guias/espacio-purgable-mac/"><b>Qué es el espacio purgable en Mac y cómo liberarlo</b><span>El espacio purgable es almacenamiento que macOS dice que puede liberar cuando haga falta, pero a menudo no lo hace y las apps siguen diciendo que el disco está lleno. Qué es y cómo recuperarlo.</span></a><a class="gcard" href="../../../es/guias/mejor-limpiador-mac/"><b>Los mejores limpiadores para Mac en 2026, comparados con sinceridad</b><span>¿Gratis o de pago, suscripción o pago único? Comparamos los limpiadores para Mac que la gente usa de verdad: CleanMyMac, DaisyDisk, OnyX, AppCleaner y las herramientas de macOS.</span></a><a class="gcard" href="../../../es/guias/alternativa-cleanmymac/"><b>La mejor alternativa a CleanMyMac sin suscripción</b><span>CleanMyMac es buena, pero ahora cuesta 39,95 US$ cada año. Si lo que quieres es recuperar espacio, así se comparan las alternativas, gratis y de pago único.</span></a><a class="gcard" href="../../../es/guias/liberar-espacio-mac/"><b>Cómo liberar espacio en tu Mac: 12 formas seguras</b><span>¿«El disco está casi lleno»? Estos 12 pasos, del más rápido al más a fondo, recuperan gigas en cualquier MacBook, iMac o Mac mini sin borrar nada que necesites.</span></a></div>
+  </div>
+</main>
+<footer><div class="wrap">
+  <div class="big" aria-hidden="true">revivo<span class="dot"></span></div>
+  <div class="fcols">
+    <div><h4>Todas las guías</h4><ul><li><a href="../../../es/guias/mejor-limpiador-mac/">Los mejores limpiadores para Mac en 2026, comparados con sinceridad</a></li><li><a href="../../../es/guias/alternativa-cleanmymac/">La mejor alternativa a CleanMyMac sin suscripción</a></li><li><a href="../../../es/guias/liberar-espacio-mac/">Cómo liberar espacio en tu Mac: 12 formas seguras</a></li><li><a href="../../../es/guias/revivo-vs-daisydisk/">DaisyDisk o Revivo: ¿cuál necesitas?</a></li><li><a href="../../../es/guias/borrar-datos-del-sistema-mac/">Cómo borrar los «Datos del sistema» en Mac (y por qué ocupan tanto)</a></li><li><a href="../../../es/guias/desinstalar-apps-mac/">Cómo desinstalar apps en Mac por completo (sin dejar restos)</a></li></ul></div>
+    <div><h4>Revivo</h4><ul><li><a href="../../../es/guias/">Guías</a></li><li><a href="../../../es/terminos/">Términos</a></li><li><a href="../../../es/privacidad/">Privacidad</a></li><li><a href="../../../es/reembolsos/">Reembolsos</a></li><li><a href="#" data-mail data-t="support">Soporte</a></li></ul></div>
+    <div class="flangs"><a href="../../../guides/free-up-xcode-space-mac/" hreflang="en" lang="en">English</a><a href="../../../es/guias/liberar-espacio-xcode-mac/" hreflang="es" lang="es">Español</a><a href="../../../pt/guias/liberar-espaco-xcode-mac/" hreflang="pt" lang="pt">Português</a><a href="../../../fr/guides/liberer-espace-xcode-mac/" hreflang="fr" lang="fr">Français</a><a href="../../../de/ratgeber/xcode-speicher-freigeben-mac/" hreflang="de" lang="de">Deutsch</a><a href="../../../it/guide/liberare-spazio-xcode-mac/" hreflang="it" lang="it">Italiano</a></div>
+  </div>
+  <div class="social"><a href="https://www.youtube.com/@revivomac" target="_blank" rel="me noopener" aria-label="Revivo on YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.2" y="5.2" width="19.6" height="13.6" rx="4.4"/><path d="M10 9.1v5.8l5-2.9z" fill="currentColor" stroke="none"/></svg></a><a href="https://www.tiktok.com/@revivomac" target="_blank" rel="me noopener" aria-label="Revivo on TikTok" title="TikTok"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.6 3.4v11.4a3.7 3.7 0 1 1-3.7-3.7"/><path d="M13.6 3.4c.5 2.6 2.2 4.2 4.9 4.5"/></svg></a><a href="https://www.instagram.com/revivomac/" target="_blank" rel="me noopener" aria-label="Revivo on Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.4"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61597242580615" target="_blank" rel="me noopener" aria-label="Revivo on Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.6"/><path d="M15.3 7.9h-1.7c-1.4 0-2 .8-2 2.1v11.5M8.9 13.1h5.6"/></svg></a></div>
+  <div class="badges">
+<a href="https://macappindex.com/apps/revivo?ref=badge" target="_blank" title="Revivo on Mac App Index"><img src="https://macappindex.com/apps/revivo/badge.svg?theme=light&height=40" alt="Revivo on Mac App Index" width="160" height="40" /></a>
+<a href="https://macbase.app/apps/revivo?ref=badge" target="_blank" rel="noopener"><img src="https://macbase.app/badge/featured-on-macbase-dark.svg" alt="Revivo is featured on MacBase" height="72" style="height:72px;width:auto"></a>
+</div>
+  <div class="row"><span>© <span id="year">2026</span> Revivo · <span data-t="foot">No afiliado a Apple Inc. Mac y macOS son marcas de Apple Inc.</span></span><span data-t="f_req">Requiere macOS 12 o posterior · Apple Silicon e Intel</span></div>
+</div></footer>
+</body>
+</html>
