@@ -1,16 +1,17 @@
 {
- "version": "1.1.0",
- "build": 3,
- "sha256": "e863683d87d8c95dbd7b9fbc62461bb99086fc5d6e3e4d748f06f9ffb2c3576f",
- "size": 36499984,
- "url": "https://revivomac.com/dl/Revivo-1.1.0.dmg",
+ "version": "1.1.1",
+ "build": 4,
+ "sha256": "15f8a6fbf6bdc47d51c1fae954d1bd39d06d1e089194a0810370d800c1b859a7",
+ "size": 36519097,
+ "url": "https://revivomac.com/dl/Revivo-1.1.1.dmg",
  "min_macos": "12.0",
  "notes": {
-  "en": "• Your Mac’s score: see at a glance how your disk is doing.\n• History: everything Revivo has freed up, cleanup by cleanup.\n• Easier permissions: an animated guide, and Revivo notices Full Disk Access on its own.\n• Keyboard shortcuts (⌘1–8, ⌘↩, ⌘/) and a more polished design.",
-  "es": "• Puntuación de tu Mac: ve de un vistazo cómo está tu disco.\n• Historial: todo lo que Revivo ha liberado, limpieza a limpieza.\n• Permisos más fáciles: una guía animada y Revivo detecta solo el «Acceso total al disco».\n• Atajos de teclado (⌘1–8, ⌘↩, ⌘/) y un diseño más cuidado.",
-  "pt": "• Pontuação do seu Mac: veja num relance como está o seu disco.\n• Histórico: tudo o que o Revivo libertou, limpeza a limpeza.\n• Permissões mais fáceis: um guia animado, e o Revivo deteta sozinho o «Acesso Total ao Disco».\n• Atalhos de teclado (⌘1–8, ⌘↩, ⌘/) e um design mais cuidado.",
-  "fr": "• Score de votre Mac : voyez en un coup d’œil l’état de votre disque.\n• Historique : tout ce que Revivo a libéré, nettoyage après nettoyage.\n• Autorisations simplifiées : un guide animé, et Revivo détecte tout seul l’« Accès complet au disque ».\n• Raccourcis clavier (⌘1–8, ⌘↩, ⌘/) et un design plus soigné.",
-  "de": "• Score deines Macs: sieh auf einen Blick, wie es um dein Volume steht.\n• Verlauf: alles, was Revivo freigegeben hat – Bereinigung für Bereinigung.\n• Einfachere Berechtigungen: eine animierte Anleitung, und Revivo erkennt den „Festplattenvollzugriff“ selbst.\n• Tastaturkurzbefehle (⌘1–8, ⌘↩, ⌘/) und ein feineres Design.",
-  "it": "• Punteggio del tuo Mac: vedi a colpo d’occhio come sta il disco.\n• Cronologia: tutto ciò che Revivo ha liberato, pulizia dopo pulizia.\n• Permessi più semplici: una guida animata, e Revivo rileva da solo l’«Accesso completo al disco».\n• Scorciatoie da tastiera (⌘1–8, ⌘↩, ⌘/) e un design più curato."
+  "en": "• Revivo now speaks Japanese (日本語), our 7th language.",
+  "es": "• Revivo ya habla japonés (日本語), nuestro 7.º idioma.",
+  "pt": "• O Revivo agora fala japonês (日本語), a nossa 7.ª língua.",
+  "fr": "• Revivo parle désormais japonais (日本語), notre 7e langue.",
+  "de": "• Revivo spricht jetzt Japanisch (日本語), unsere 7. Sprache.",
+  "it": "• Revivo ora parla giapponese (日本語), la nostra 7ª lingua.",
+  "ja": "• Revivoが日本語に対応しました（7つ目の言語です）。"
  }
 }

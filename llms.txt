@@ -10,7 +10,7 @@
 - Support: hello@revivomac.com
 
 ## Pages
-- [Home](https://revivomac.com/): what Revivo does, pricing and FAQ (also in Español, Português, Français, Deutsch, Italiano)
+- [Home](https://revivomac.com/): what Revivo does, pricing and FAQ (also in Español, Português, Français, Deutsch, Italiano, 日本語)
 - [Download](https://revivomac.com/download.html)
 
 ## Guides
@@ -242,6 +242,44 @@
 - [Come disinstallare completamente Zoom su Mac](https://revivomac.com/it/guide/disinstallare-zoom-mac/): Zoom installa un driver audio, un plug-in per il browser e file di supporto fuori dall’app. Ecco come rimuovere Zoom e tutto ciò che ha lasciato sul tuo Mac.
 - [Come disinstallare completamente un’app su Mac (senza residui)](https://revivomac.com/it/guide/disinstallare-app-mac/): Trascinare un’app nel Cestino lascia cache, impostazioni e file di supporto, a volte gigabyte. Ecco come rimuovere un’app e tutto quello che ha lasciato sul tuo Mac.
 - [Come liberare lo spazio occupato da Xcode e dai simulatori](https://revivomac.com/it/guide/liberare-spazio-xcode-mac/): Oltre all’app, Xcode può occupare 50 GB o più: DerivedData, vecchi simulatori, file DeviceSupport e archivi. Cosa si può eliminare senza rischi e come.
+- [Macクリーナーおすすめ比較【2026年】正直に比べました](https://revivomac.com/ja/guides/best-mac-cleaner/): 無料か有料か、サブスクか買い切りか。CleanMyMac、BuhoCleaner、DaisyDisk、OnyX、AppCleaner、macOS標準機能など、実際に使われているMacクリーナーを比較します。
+- [サブスクなしで使えるCleanMyMacの代わりのアプリ](https://revivomac.com/ja/guides/cleanmymac-alternative/): CleanMyMacは良いアプリですが、今は毎年$39.95かかります。主に容量を取り戻したいなら、無料・有料・買い切りの代替アプリを比べてみましょう。
+- [CleanMyMacをサブスクなしで使うと？1年・3年・5年の本当の費用](https://revivomac.com/ja/guides/cleanmymac-without-subscription/): CleanMyMacは年額$39.95、または現行バージョンの買い切りが$119.95。1年・3年・5年でそれぞれいくらかかるのか、もっと安い買い切りの選択肢と合わせて比較します。
+- [Macのキャッシュを安全に削除する方法](https://revivomac.com/ja/guides/clear-cache-mac/): キャッシュは何GBにもなり、ほとんどは削除しても安全です。Macで消していいキャッシュ、触らないほうがいいキャッシュ、何も壊さずに削除する方法を解説します。
+- [MacでDockerが容量を使いすぎている？アンインストールせずに空ける方法](https://revivomac.com/ja/guides/docker-taking-up-space-mac/): Docker Desktopの仮想ディスクは、イメージ、コンテナ、ビルドのたびに大きくなります。何が容量を使っているかの確認、docker system pruneでの片づけ、Macでのサイズ上限の設定方法。
+- [Homebrewのキャッシュを削除してMacの容量を空ける方法](https://revivomac.com/ja/guides/clear-homebrew-cache-mac/): Homebrewはダウンロードしたファイルとパッケージの古いバージョンを残します。どれだけ容量を使っているかの確認と、使っているものは消さずにbrew cleanupとbrew autoremoveで空ける方法。
+- [Macで古いnode_modulesフォルダを探して削除する方法](https://revivomac.com/ja/guides/delete-node-modules-mac/): JavaScriptのプロジェクトはそれぞれnode_modulesフォルダを持ち、合計で数十GBになることも。見つけ方、サイズの確認、安全な削除方法を解説します。
+- [Macでnpm・Yarn・pnpm・Bunのキャッシュを削除する方法](https://revivomac.com/ja/guides/clear-npm-yarn-pnpm-cache-mac/): JavaScriptのパッケージキャッシュは、Macで数GBになることがあります。それぞれの場所とサイズ、プロジェクトを壊さずに削除する正確なコマンドを紹介します。
+- [MacでPythonの容量を空ける方法：pip、uv、conda、仮想環境](https://revivomac.com/ja/guides/clear-pip-conda-cache-mac/): pip、uv、condaのキャッシュと、忘れられた仮想環境は合計で数十GBになることも。Mac上の保存場所と、安全に片づける正確なコマンドを紹介します。
+- [無料のMacクリーナー：お金をかけずにMacをクリーンアップする方法](https://revivomac.com/ja/guides/free-mac-cleaner/): Macの容量は無料でもかなり空けられます。macOSが標準でできること、使う価値のある無料アプリ、有料クリーナーが本当に時間を節約してくれる場面を紹介します。
+- [Macの空き容量を増やす方法：安全な12の手順](https://revivomac.com/ja/guides/free-up-space-mac/): 「ディスクがほぼいっぱい」と言われたら。すぐできることから徹底的な方法まで、MacBook・iMac・Mac miniで必要なものを消さずに数十GBを取り戻す12の手順です。
+- [クリスマスにRevivoを贈ろう：容量不足のMacへのプレゼント](https://revivomac.com/ja/guides/gift-mac-cleaner/): 1分で届く、駆け込みのプレゼント。Macがいっぱいの人に、Revivoの永久ライセンスを。サブスクなしで、2台のMacに使えます。
+- [Macにある古いiPhoneのバックアップを探して削除する方法](https://revivomac.com/ja/guides/delete-iphone-backups-mac/): MacにあるiPhoneやiPadのバックアップは、1つで数十GBになることも。古いものは忘れがちです。保存場所と、安全に削除する方法を紹介します。
+- [macOS 27.3にアップデートする容量がない？空き容量を作る方法](https://revivomac.com/ja/guides/not-enough-space-macos-update/): macOS 27.3はダウンロードだけで約17〜18GB、インストールにはさらに必要です。必要な空き容量の目安と、ファイルを消さずに素早く容量を作る方法を紹介します。
+- [Macの「パージ可能」な領域とは？解放する方法](https://revivomac.com/ja/guides/purgeable-space-mac/): パージ可能な領域は、macOSが必要なときに解放できるとしているストレージです。でも実際には解放されず、容量不足と言われることも。正体と、本当に取り戻す方法を解説します。
+- [AppCleanerとRevivoを比較：無料のアンインストーラか、総合クリーナーか](https://revivomac.com/ja/guides/revivo-vs-appcleaner/): AppCleanerは無料で、アプリを残りファイルごと削除するのが得意。Revivoもアンインストールできますが、キャッシュ、バックアップ、システムデータも片づけます。必要なのはどっち？
+- [BuhoCleanerとRevivoを比較：機能・価格・どちらを選ぶべきか](https://revivomac.com/ja/guides/revivo-vs-buhocleaner/): BuhoCleanerは高速化ツール付きのオールインワンMacクリーナー。Revivoはディスクを埋めているものに特化し、1回払いでより安く使えます。正直に比較します。
+- [RevivoとCleanMyMacを比較：価格・機能・どちらを選ぶべきか](https://revivomac.com/ja/guides/revivo-vs-cleanmymac/): CleanMyMacはクリーンアップ以外にも多くのことができ、その分年額$39.95かかります。Revivoはディスク容量に特化し、$19.99の1回払い。公平に並べて比較します。
+- [DaisyDiskとRevivoを比較：必要なのはどっち？](https://revivomac.com/ja/guides/revivo-vs-daisydisk/): DaisyDiskは容量がどこに消えたかを見せてくれます。Revivoは何を消しても安全かを教えて、片づけてくれます。価格も含めて正直に比較します。
+- [OnyXとRevivoを比較：無料のメンテナンスツールか、容量クリーナーか](https://revivomac.com/ja/guides/revivo-vs-onyx/): OnyXは無料で強力なMacのメンテナンスツール。Revivoはディスクを埋めているものを見つけるためのアプリです。それぞれが得意なことと、両方使う場合について。
+- [PearcleanerとRevivoを比較：無料のアンインストーラか、ディスク全体のクリーナーか](https://revivomac.com/ja/guides/revivo-vs-pearcleaner/): Pearcleanerは、孤立したファイルも見つける無料のソース公開型アンインストーラ。Revivoはディスク全体を対象にします。それぞれが得意なことを正直に比較します。
+- [Macで「起動ディスクの空き容量がほとんどありません」と出たときの対処法](https://revivomac.com/ja/guides/startup-disk-almost-full-mac/): Macにディスクがほぼいっぱいと表示されたら？たいてい空く容量の多い順に、まず消すべきものと、絶対に消してはいけないものを紹介します。
+- [Macの「システムデータ」を削除する方法（なぜこんなに大きいのか）](https://revivomac.com/ja/guides/clear-system-data-mac/): ストレージのグレーの「システムデータ」が50GB、100GB、200GBにも。正体は何か、何を消しても安全か、減らないときにどう小さくするかを順番に解説します。
+- [MacでAdobe Creative Cloudを完全にアンインストールする方法](https://revivomac.com/ja/guides/uninstall-adobe-creative-cloud-mac/): Adobeのアプリは、キャッシュ、フォント、バックグラウンドサービス、ログイン時のヘルパーなど何GBも残します。Creative Cloudとインストールされたものすべてを削除する正しい順番を解説します。
+- [MacでAndroid Studioを完全にアンインストールする方法](https://revivomac.com/ja/guides/uninstall-android-studio-mac/): Android Studioを削除しても、SDK、エミュレータ、Gradleのキャッシュが残り、20GB以上になることも。すべてを削除する方法と、不要な部分だけを消す方法を解説します。
+- [MacでGoogle Chromeを完全にアンインストールする方法](https://revivomac.com/ja/guides/uninstall-google-chrome-mac/): Chromeはアプリを削除しても、プロファイル、大きなキャッシュ、Googleのバックグラウンドのアップデータを残します。Chromeを完全に削除する方法と、先に保存しておくものを解説します。
+- [CleanMyMacをアンインストールする方法（サブスクの解約も）](https://revivomac.com/ja/guides/uninstall-cleanmymac-mac/): CleanMyMacを削除しても、支払いは止まりません。サブスクの解約、アプリとメニューバーのヘルパーの削除、残りファイルの確認方法を解説します。
+- [MacでDocker Desktopをアンインストールして容量を取り戻す方法](https://revivomac.com/ja/guides/uninstall-docker-mac/): Dockerの仮想ディスクは、アプリを削除しても数十GB残ることがあります。Docker Desktopを完全に削除する方法と、使い続ける場合に小さくする方法を解説します。
+- [MacでDropboxをアンインストールする方法（ファイルは残す）](https://revivomac.com/ja/guides/uninstall-dropbox-mac/): Dropboxをアンインストールしても、アカウントやDropboxフォルダは削除されません。アプリを安全に削除する方法と、ファイルをどうするかの決め方を解説します。
+- [MacでMicrosoft Officeを完全にアンインストールする方法](https://revivomac.com/ja/guides/uninstall-microsoft-office-mac/): Word、Excel、PowerPoint、Outlookを「アプリケーション」から削除しても、コンテナ、共有データ、AutoUpdateが残ります。Officeをすべて削除する方法を解説します。
+- [MacでOneDriveをファイルを失わずにアンインストールする方法](https://revivomac.com/ja/guides/uninstall-onedrive-mac/): OneDriveを削除する前に、ファイルが本当にMacにあるか確認しましょう。ファイルを残す方法、アプリの削除、残ったものの片づけ方を解説します。
+- [MacでSpotifyを完全にアンインストールする方法（キャッシュも）](https://revivomac.com/ja/guides/uninstall-spotify-mac/): Spotifyのキャッシュとオフラインのダウンロードは何GBにもなり、アプリを削除しても残ります。Spotifyを完全に削除する方法と、キャッシュだけを小さくする方法を解説します。
+- [MacでSteamとゲームをアンインストールする方法](https://revivomac.com/ja/guides/uninstall-steam-mac/): Steamのゲームは「アプリケーション」フォルダにはないので、Steamを削除しても数十GBのゲームが残ることがあります。ゲームだけ、Steamだけ、または両方を削除する方法です。
+- [MacでMicrosoft Teamsを完全にアンインストールする方法](https://revivomac.com/ja/guides/uninstall-microsoft-teams-mac/): Teamsは削除したあとも、キャッシュ、オーディオドライバ、古い「クラシック」版のデータを残します。両方のバージョンのTeamsを完全に削除する方法を解説します。
+- [MacでXcodeを完全にアンインストールする方法](https://revivomac.com/ja/guides/uninstall-xcode-mac/): 「アプリケーション」からXcodeを削除しても、シミュレータ、DerivedData、デバイスサポートファイルが残ります。正しい順番で、すべてを削除する方法を解説します。
+- [MacでZoomを完全にアンインストールする方法](https://revivomac.com/ja/guides/uninstall-zoom-mac/): Zoomは、オーディオドライバ、ブラウザのプラグイン、サポートファイルをアプリの外にインストールします。ZoomとMacに残したものすべてを削除する方法を解説します。
+- [Macでアプリを完全にアンインストールする方法（残りファイルなし）](https://revivomac.com/ja/guides/uninstall-apps-mac/): アプリをゴミ箱にドラッグしても、キャッシュ、設定、サポートファイルが残り、数GBになることも。アプリと残りファイルをMacからすべて消す方法を解説します。
+- [Xcodeとシミュレータが使っている容量を空ける方法](https://revivomac.com/ja/guides/free-up-xcode-space-mac/): Xcodeはアプリ本体以外に50GB以上使うことがあります。DerivedData、古いシミュレータ、デバイスサポートファイル、アーカイブ。何を消しても安全か、その方法を解説します。
 
 ## Legal
 - [Revivo Christmas Giveaway 2026: Official Rules](https://revivomac.com/giveaway/)

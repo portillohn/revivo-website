@@ -452,3 +452,9 @@ footer .flangs a{color:#b9b0a4}
 .gallery img{display:block;width:100%;height:auto;border-radius:16px;scroll-snap-align:start;box-shadow:0 14px 40px rgba(20,18,16,.16)}
 .gallery:focus-visible{outline:2px solid #ff5b2e;outline-offset:4px}
 @media (max-width:640px){.gallery{grid-auto-columns:88%;gap:12px}}
+
+/* Japonés: fuente del sistema para los kanji y sin interletraje negativo */
+:lang(ja) body{font-family:'Archivo',"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic",Meiryo,"Noto Sans JP",sans-serif;line-break:strict;overflow-wrap:anywhere}
+:lang(ja) *{letter-spacing:normal!important}
+:lang(ja) h1,:lang(ja) h2,:lang(ja) h3,:lang(ja) .disp{word-break:auto-phrase;line-height:1.25}
+:lang(ja) .prose{line-height:1.9}

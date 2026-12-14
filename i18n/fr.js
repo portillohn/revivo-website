@@ -1,4 +1,4 @@
-window.LANGS = {"en": "English", "es": "Español", "pt": "Português", "fr": "Français", "de": "Deutsch", "it": "Italiano"};
+window.LANGS = {"en": "English", "es": "Español", "pt": "Português", "fr": "Français", "de": "Deutsch", "it": "Italiano", "ja": "日本語"};
 window.T = {
 "fr": {
 "nav_how": "Ce qu’il fait",
@@ -84,7 +84,7 @@ window.T = {
 "p2": "Toutes les mises à jour 1.x",
 "p3": "Utilisez-le sur {macs} Mac",
 "p4": "macOS {macos} ou ultérieur",
-"p5": "En 6 langues",
+"p5": "En 7 langues",
 "p6": "Support par e-mail, par un humain",
 "p_other": "Nettoyeurs habituels",
 "p_other_v": "Abonnement annuel",
