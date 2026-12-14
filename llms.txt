@@ -244,6 +244,7 @@
 - [Come liberare lo spazio occupato da Xcode e dai simulatori](https://revivomac.com/it/guide/liberare-spazio-xcode-mac/): Oltre all’app, Xcode può occupare 50 GB o più: DerivedData, vecchi simulatori, file DeviceSupport e archivi. Cosa si può eliminare senza rischi e come.
 
 ## Legal
+- [Revivo Christmas Giveaway 2026: Official Rules](https://revivomac.com/giveaway/)
 - [Privacy Policy](https://revivomac.com/privacy/)
 - [Refund Policy](https://revivomac.com/refunds/)
 - [Terms of Sale and License](https://revivomac.com/terms/)
