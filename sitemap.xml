@@ -72,6 +72,15 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/alternativa-cleanmymac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/cleanmymac-alternative/"/>
 </url>
+<url><loc>https://revivomac.com/guides/cleanmymac-without-subscription/</loc><lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/cleanmymac-ohne-abo/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/cleanmymac-without-subscription/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/cleanmymac-sin-suscripcion/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://revivomac.com/fr/guides/cleanmymac-sans-abonnement/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/guide/cleanmymac-senza-abbonamento/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/cleanmymac-sem-assinatura/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/cleanmymac-without-subscription/"/>
+</url>
 <url><loc>https://revivomac.com/guides/clear-cache-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/cache-leeren-mac/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/clear-cache-mac/"/>
@@ -366,6 +375,15 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/alternativa-cleanmymac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/cleanmymac-alternative/"/>
 </url>
+<url><loc>https://revivomac.com/es/guias/cleanmymac-sin-suscripcion/</loc><lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/cleanmymac-ohne-abo/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/cleanmymac-without-subscription/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/cleanmymac-sin-suscripcion/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://revivomac.com/fr/guides/cleanmymac-sans-abonnement/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/guide/cleanmymac-senza-abbonamento/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/cleanmymac-sem-assinatura/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/cleanmymac-without-subscription/"/>
+</url>
 <url><loc>https://revivomac.com/es/guias/borrar-cache-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/cache-leeren-mac/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/clear-cache-mac/"/>
@@ -374,6 +392,21 @@
   <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/guide/svuotare-cache-mac/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/limpar-cache-mac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/clear-cache-mac/"/>
+</url>
+<url><loc>https://revivomac.com/es/guias/docker-ocupa-mucho-espacio-mac/</loc><lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/docker-ocupa-mucho-espacio-mac/"/>
+</url>
+<url><loc>https://revivomac.com/es/guias/limpiar-cache-homebrew-mac/</loc><lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/limpiar-cache-homebrew-mac/"/>
+</url>
+<url><loc>https://revivomac.com/es/guias/borrar-node-modules-mac/</loc><lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/borrar-node-modules-mac/"/>
+</url>
+<url><loc>https://revivomac.com/es/guias/limpiar-cache-npm-yarn-pnpm-mac/</loc><lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/limpiar-cache-npm-yarn-pnpm-mac/"/>
+</url>
+<url><loc>https://revivomac.com/es/guias/limpiar-cache-pip-conda-mac/</loc><lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/limpiar-cache-pip-conda-mac/"/>
 </url>
 <url><loc>https://revivomac.com/es/guias/limpiador-mac-gratis/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/mac-reinigen-kostenlos/"/>
@@ -660,6 +693,15 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/alternativa-cleanmymac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/cleanmymac-alternative/"/>
 </url>
+<url><loc>https://revivomac.com/pt/guias/cleanmymac-sem-assinatura/</loc><lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/cleanmymac-ohne-abo/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/cleanmymac-without-subscription/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/cleanmymac-sin-suscripcion/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://revivomac.com/fr/guides/cleanmymac-sans-abonnement/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/guide/cleanmymac-senza-abbonamento/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/cleanmymac-sem-assinatura/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/cleanmymac-without-subscription/"/>
+</url>
 <url><loc>https://revivomac.com/pt/guias/limpar-cache-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/cache-leeren-mac/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/clear-cache-mac/"/>
@@ -938,6 +980,15 @@
   <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/guide/alternativa-cleanmymac/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/alternativa-cleanmymac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/cleanmymac-alternative/"/>
+</url>
+<url><loc>https://revivomac.com/fr/guides/cleanmymac-sans-abonnement/</loc><lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/cleanmymac-ohne-abo/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/cleanmymac-without-subscription/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/cleanmymac-sin-suscripcion/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://revivomac.com/fr/guides/cleanmymac-sans-abonnement/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/guide/cleanmymac-senza-abbonamento/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/cleanmymac-sem-assinatura/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/cleanmymac-without-subscription/"/>
 </url>
 <url><loc>https://revivomac.com/fr/guides/vider-cache-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/cache-leeren-mac/"/>
@@ -1218,6 +1269,15 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/alternativa-cleanmymac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/cleanmymac-alternative/"/>
 </url>
+<url><loc>https://revivomac.com/de/ratgeber/cleanmymac-ohne-abo/</loc><lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/cleanmymac-ohne-abo/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/cleanmymac-without-subscription/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/cleanmymac-sin-suscripcion/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://revivomac.com/fr/guides/cleanmymac-sans-abonnement/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/guide/cleanmymac-senza-abbonamento/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/cleanmymac-sem-assinatura/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/cleanmymac-without-subscription/"/>
+</url>
 <url><loc>https://revivomac.com/de/ratgeber/cache-leeren-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/cache-leeren-mac/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/clear-cache-mac/"/>
@@ -1496,6 +1556,15 @@
   <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/guide/alternativa-cleanmymac/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/alternativa-cleanmymac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/cleanmymac-alternative/"/>
+</url>
+<url><loc>https://revivomac.com/it/guide/cleanmymac-senza-abbonamento/</loc><lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/cleanmymac-ohne-abo/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/cleanmymac-without-subscription/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/cleanmymac-sin-suscripcion/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://revivomac.com/fr/guides/cleanmymac-sans-abonnement/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/guide/cleanmymac-senza-abbonamento/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/cleanmymac-sem-assinatura/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/cleanmymac-without-subscription/"/>
 </url>
 <url><loc>https://revivomac.com/it/guide/svuotare-cache-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/cache-leeren-mac/"/>
