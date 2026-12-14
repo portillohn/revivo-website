@@ -458,3 +458,6 @@ footer .flangs a{color:#b9b0a4}
 :lang(ja) *{letter-spacing:normal!important}
 :lang(ja) h1,:lang(ja) h2,:lang(ja) h3,:lang(ja) .disp{word-break:auto-phrase;line-height:1.25}
 :lang(ja) .prose{line-height:1.9}
+/* Japonés: el logotipo latino conserva su interletraje y no se parte */
+:lang(ja) footer .big{letter-spacing:-.06em!important;white-space:nowrap;overflow-wrap:normal}
+:lang(ja) .wm{letter-spacing:-.04em!important;white-space:nowrap}
