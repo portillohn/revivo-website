@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es" data-fixed="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo desinstalar Xcode por completo en Mac (y liberar más de 30 GB)</title>
+<meta name="description" content="Borrar Xcode de Aplicaciones deja atrás simuladores, DerivedData y archivos de soporte de dispositivos. Cómo quitarlo todo, en el orden correcto.">
+<link rel="canonical" href="https://revivomac.com/es/guias/desinstalar-xcode-mac/">
+<link rel="alternate" hreflang="en" href="https://revivomac.com/guides/uninstall-xcode-mac/">
+<link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/desinstalar-xcode-mac/">
+<link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-xcode-mac/">
+<link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-xcode-mac/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Revivo">
+<meta property="og:title" content="Cómo desinstalar Xcode por completo en Mac (y liberar más de 30 GB)">
+<meta property="og:description" content="Borrar Xcode de Aplicaciones deja atrás simuladores, DerivedData y archivos de soporte de dispositivos. Cómo quitarlo todo, en el orden correcto.">
+<meta property="og:url" content="https://revivomac.com/es/guias/desinstalar-xcode-mac/">
+<meta property="og:image" content="https://revivomac.com/img/og/es.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3eee5">
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../../favicon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="../../../favicon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="../../../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<link rel="manifest" href="../../../site.webmanifest">
+<link rel="preload" href="../../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../style.css?v=12f34f9a">
+<script>window.PAGE={root:"../../../",explicit:false}</script>
+<script src="../../../config.js" defer></script>
+<script src="../../../i18n/es.js" defer></script>
+<script src="../../../site.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://revivomac.com/#org","name":"Revivo","url":"https://revivomac.com/","logo":"https://revivomac.com/icon-512.png","email":"hello@revivomac.com","sameAs":["https://www.youtube.com/@revivomac","https://www.tiktok.com/@revivomac","https://www.instagram.com/revivomac/","https://www.facebook.com/profile.php?id=61597242580615"]},{"@type":"Article","headline":"Cómo desinstalar Xcode por completo en Mac","description":"Borrar Xcode de Aplicaciones deja atrás simuladores, DerivedData y archivos de soporte de dispositivos. Cómo quitarlo todo, en el orden correcto.","inLanguage":"es","datePublished":"2026-12-14","dateModified":"2026-12-14","image":["https://revivomac.com/img/og/es.jpg","https://revivomac.com/img/clips/adv-es.webp"],"author":{"@id":"https://revivomac.com/#org"},"publisher":{"@id":"https://revivomac.com/#org"},"mainEntityOfPage":"https://revivomac.com/es/guias/desinstalar-xcode-mac/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://revivomac.com/es/"},{"@type":"ListItem","position":2,"name":"Guías","item":"https://revivomac.com/es/guias/"},{"@type":"ListItem","position":3,"name":"Cómo desinstalar Xcode por completo en Mac","item":"https://revivomac.com/es/guias/desinstalar-xcode-mac/"}]}]}</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="../../../es/" aria-label="Revivo"><span class="mark"><svg viewBox="0 0 64 64"><path d="M6 34h13l5-11 7 19 6-24 5 16h16" fill="none" stroke="#141210" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="wm">revivo</span></a>
+  <div class="links"><a href="../../../es/#how" data-t="nav_how">Qué hace</a><a href="../../../es/#safe" data-t="nav_safe">Seguridad</a><a href="../../../es/#price" data-t="nav_price">Precio</a><a href="../../../es/#faq" data-t="nav_faq">Preguntas</a></div>
+  <div class="sp"></div>
+  <select id="lang" aria-label="Language"><option value="en" data-href="../../../guides/uninstall-xcode-mac/">English</option><option value="es" data-href="../../../es/guias/desinstalar-xcode-mac/" selected>Español</option><option value="pt" data-href="../../../pt/guias/desinstalar-xcode-mac/">Português</option><option value="fr" data-href="../../../fr/">Français</option><option value="de" data-href="../../../de/">Deutsch</option><option value="it" data-href="../../../it/">Italiano</option></select>
+  <a class="btn ink small" href="../../../download.html" data-dl><span data-t="dl">Descargar gratis</span></a>
+</div></nav>
+<main class="doc">
+  <div class="wrap">
+    <div class="crumbs" role="navigation" aria-label="Breadcrumb"><a href="../../../es/">Inicio</a> / <a href="../../../es/guias/">Guías</a> / <span>Cómo desinstalar Xcode por completo en Mac</span></div>
+    <article>
+      <header>
+        <div class="kicker">Guía</div>
+        <h1 class="disp">Cómo desinstalar Xcode por completo en Mac</h1>
+        <p class="lead">Borrar Xcode de Aplicaciones deja atrás simuladores, DerivedData y archivos de soporte de dispositivos. Cómo quitarlo todo, en el orden correcto.</p>
+        <p class="meta">Última actualización: 14 de diciembre de 2026 · 2 min de lectura</p>
+      </header>
+      <div class="prose">
+<p>Xcode es una de las apps más grandes de un Mac, y lo que crea suele ocupar más que la propia app: simuladores, datos de compilación y archivos de soporte para cada iPhone que has conectado. El orden importa: quita los simuladores <strong>antes</strong> de borrar Xcode, porque las herramientas para quitarlos vienen con Xcode.</p>
+
+<h2>Paso 1: quita los runtimes de simulador mientras Xcode sigue instalado</h2>
+<p>Las versiones recientes de Xcode guardan cada runtime de simulador de iOS, watchOS y visionOS como una descarga aparte de varios GB.</p>
+<ol>
+<li>Abre Xcode y ve a <strong>Settings → Components</strong> (en algunas versiones, <em>Platforms</em>).</li>
+<li>Selecciona cada runtime que no necesites y pulsa el botón <strong>−</strong>.</li>
+</ol>
+<p>Después borra todos los dispositivos de simulador desde Terminal:</p>
+<pre><code>xcrun simctl delete all</code></pre>
+
+<h2>Paso 2: borra Xcode</h2>
+<p>Cierra Xcode y llévalo de Aplicaciones a la Papelera.</p>
+
+<h2>Paso 3: borra los archivos que dejó Xcode</h2>
+<p>En el Finder pulsa <kbd>⇧</kbd><kbd>⌘</kbd><kbd>G</kbd> y abre:</p>
+<table>
+<tr><th>Ubicación</th><th>Qué hay</th></tr>
+<tr><td><code>~/Library/Developer/Xcode/DerivedData</code></td><td>Datos de compilación de cada proyecto. A menudo 5–20 GB.</td></tr>
+<tr><td><code>~/Library/Developer/Xcode/iOS DeviceSupport</code></td><td>Símbolos de cada versión de iOS de los dispositivos que conectaste. Unos GB cada uno.</td></tr>
+<tr><td><code>~/Library/Developer/Xcode/Archives</code></td><td>Compilaciones archivadas para la App Store. Guárdalas si necesitas simbolizar informes de fallos antiguos.</td></tr>
+<tr><td><code>~/Library/Developer/CoreSimulator</code></td><td>Dispositivos de simulador y sus cachés.</td></tr>
+<tr><td><code>~/Library/Caches/com.apple.dt.Xcode</code></td><td>Caché.</td></tr>
+<tr><td><code>~/Library/Preferences/com.apple.dt.Xcode.plist</code></td><td>Ajustes.</td></tr>
+</table>
+
+<h2>Conserva las Command Line Tools si usas Homebrew o git</h2>
+<p>Las Command Line Tools están aparte, en <code>/Library/Developer/CommandLineTools</code>, y las usan Homebrew, git y muchas otras herramientas. Déjalas salvo que estés seguro de que nada las necesita.</p>
+
+<h2>Quédate con Xcode y solo libera espacio</h2>
+<p>Si sigues programando, no hace falta desinstalarlo. Borrar DerivedData, los archivos de soporte antiguos y los simuladores que no usas suele liberar lo que más ocupa: <a href="../../../es/guias/liberar-espacio-xcode-mac/">cómo liberar espacio de Xcode</a>.</p>
+
+<h2>La forma rápida</h2>
+<p><strong>Revivo</strong> borra DerivedData y los archivos de soporte de dispositivos de Xcode junto con la basura del sistema, y muestra los simuladores y archivos en su sección Desarrollo y sistema con lo que ocupa cada uno, sin tener que abrir Terminal. El análisis es gratis y la versión gratuita limpia hasta 500 MB.</p>
+<figure class="shot"><div class="window"><div class="wbar"><i></i><i></i><i></i><span>Revivo</span></div><video data-auto muted loop playsinline preload="none" width="1200" height="758" poster="../../../img/clips/adv-es.webp" aria-label="La sección Desarrollo y sistema de Revivo, donde aparecen los datos de Xcode y los simuladores. Grabado en la app real con un Mac de demostración."><source src="../../../img/clips/adv-es.mp4" type="video/mp4"></video></div><figcaption>La sección Desarrollo y sistema de Revivo, donde aparecen los datos de Xcode y los simuladores. Grabado en la app real con un Mac de demostración.</figcaption></figure>
+      </div>
+    </article>
+    <div class="gcta"><div><h2>Hazlo con un clic</h2><p>Revivo analiza todo esto gratis y te muestra exactamente cuánto puedes recuperar.</p></div><a class="btn" href="../../../download.html"><span>Descargar gratis</span></a></div><div class="related"><h2>Más guías</h2><a class="gcard" href="../../../es/guias/desinstalar-adobe-creative-cloud-mac/"><b>Cómo desinstalar Adobe Creative Cloud en Mac por completo</b><span>Las apps de Adobe dejan gigas atrás: cachés, servicios en segundo plano y ayudantes de inicio. Este es el orden correcto para quitar Creative Cloud y todo lo que instaló.</span></a><a class="gcard" href="../../../es/guias/desinstalar-android-studio-mac/"><b>Cómo desinstalar Android Studio por completo en Mac</b><span>Borrar Android Studio deja atrás el SDK, los emuladores y la caché de Gradle, a menudo 20 GB o más. Cómo quitarlo todo, o solo lo que no necesitas.</span></a><a class="gcard" href="../../../es/guias/desinstalar-google-chrome-mac/"><b>Cómo desinstalar Google Chrome en Mac por completo</b><span>Chrome deja tus perfiles, una caché grande y el actualizador de Google después de borrar la app. Así se quita Chrome del todo, y qué guardar antes.</span></a><a class="gcard" href="../../../es/guias/mejor-limpiador-mac/"><b>Los mejores limpiadores para Mac en 2026, comparados con sinceridad</b><span>¿Gratis o de pago, suscripción o pago único? Comparamos los limpiadores para Mac que la gente usa de verdad: CleanMyMac, DaisyDisk, OnyX, AppCleaner y las herramientas de macOS.</span></a><a class="gcard" href="../../../es/guias/alternativa-cleanmymac/"><b>La mejor alternativa a CleanMyMac sin suscripción</b><span>CleanMyMac es buena, pero ahora cuesta 39,95 US$ cada año. Si lo que quieres es recuperar espacio, así se comparan las alternativas, gratis y de pago único.</span></a><a class="gcard" href="../../../es/guias/liberar-espacio-mac/"><b>Cómo liberar espacio en tu Mac: 12 formas seguras</b><span>¿«El disco está casi lleno»? Estos 12 pasos, del más rápido al más a fondo, recuperan gigas en cualquier MacBook, iMac o Mac mini sin borrar nada que necesites.</span></a></div>
+  </div>
+</main>
+<footer><div class="wrap">
+  <div class="big" aria-hidden="true">revivo<span class="dot"></span></div>
+  <div class="fcols">
+    <div><h4>Todas las guías</h4><ul><li><a href="../../../es/guias/mejor-limpiador-mac/">Los mejores limpiadores para Mac en 2026, comparados con sinceridad</a></li><li><a href="../../../es/guias/alternativa-cleanmymac/">La mejor alternativa a CleanMyMac sin suscripción</a></li><li><a href="../../../es/guias/liberar-espacio-mac/">Cómo liberar espacio en tu Mac: 12 formas seguras</a></li><li><a href="../../../es/guias/revivo-vs-daisydisk/">DaisyDisk o Revivo: ¿cuál necesitas?</a></li><li><a href="../../../es/guias/borrar-datos-del-sistema-mac/">Cómo borrar los «Datos del sistema» en Mac (y por qué ocupan tanto)</a></li><li><a href="../../../es/guias/desinstalar-apps-mac/">Cómo desinstalar apps en Mac por completo (sin dejar restos)</a></li></ul></div>
+    <div><h4>Revivo</h4><ul><li><a href="../../../es/guias/">Guías</a></li><li><a href="../../../es/terminos/">Términos</a></li><li><a href="../../../es/privacidad/">Privacidad</a></li><li><a href="../../../es/reembolsos/">Reembolsos</a></li><li><a href="#" data-mail data-t="support">Soporte</a></li></ul></div>
+    <div class="flangs"><a href="../../../guides/uninstall-xcode-mac/" hreflang="en" lang="en">English</a><a href="../../../es/guias/desinstalar-xcode-mac/" hreflang="es" lang="es">Español</a><a href="../../../pt/guias/desinstalar-xcode-mac/" hreflang="pt" lang="pt">Português</a><a href="../../../fr/" hreflang="fr" lang="fr">Français</a><a href="../../../de/" hreflang="de" lang="de">Deutsch</a><a href="../../../it/" hreflang="it" lang="it">Italiano</a></div>
+  </div>
+  <div class="social"><a href="https://www.youtube.com/@revivomac" target="_blank" rel="me noopener" aria-label="Revivo on YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.2" y="5.2" width="19.6" height="13.6" rx="4.4"/><path d="M10 9.1v5.8l5-2.9z" fill="currentColor" stroke="none"/></svg></a><a href="https://www.tiktok.com/@revivomac" target="_blank" rel="me noopener" aria-label="Revivo on TikTok" title="TikTok"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.6 3.4v11.4a3.7 3.7 0 1 1-3.7-3.7"/><path d="M13.6 3.4c.5 2.6 2.2 4.2 4.9 4.5"/></svg></a><a href="https://www.instagram.com/revivomac/" target="_blank" rel="me noopener" aria-label="Revivo on Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.4"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61597242580615" target="_blank" rel="me noopener" aria-label="Revivo on Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.6"/><path d="M15.3 7.9h-1.7c-1.4 0-2 .8-2 2.1v11.5M8.9 13.1h5.6"/></svg></a></div>
+  <div class="badges">
+<a href="https://macappindex.com/apps/revivo?ref=badge" target="_blank" title="Revivo on Mac App Index"><img src="https://macappindex.com/apps/revivo/badge.svg?theme=light&height=40" alt="Revivo on Mac App Index" width="160" height="40" /></a>
+<a href="https://macbase.app/apps/revivo?ref=badge" target="_blank" rel="noopener"><img src="https://macbase.app/badge/featured-on-macbase-dark.svg" alt="Revivo is featured on MacBase" height="72" style="height:72px;width:auto"></a>
+</div>
+  <div class="row"><span>© <span id="year">2026</span> Revivo · <span data-t="foot">No afiliado a Apple Inc. Mac y macOS son marcas de Apple Inc.</span></span><span data-t="f_req">Requiere macOS 12 o posterior · Apple Silicon e Intel</span></div>
+</div></footer>
+</body>
+</html>

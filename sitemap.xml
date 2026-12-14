@@ -108,6 +108,12 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/apagar-backups-iphone-mac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/delete-iphone-backups-mac/"/>
 </url>
+<url><loc>https://revivomac.com/guides/not-enough-space-macos-update/</loc><lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/not-enough-space-macos-update/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/no-hay-espacio-actualizar-macos/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/sem-espaco-atualizar-macos/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/not-enough-space-macos-update/"/>
+</url>
 <url><loc>https://revivomac.com/guides/purgeable-space-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/loeschbarer-speicher-mac/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/purgeable-space-mac/"/>
@@ -144,6 +150,12 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/revivo-vs-daisydisk/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/revivo-vs-daisydisk/"/>
 </url>
+<url><loc>https://revivomac.com/guides/startup-disk-almost-full-mac/</loc><lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/startup-disk-almost-full-mac/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/disco-arranque-casi-lleno-mac/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/disco-de-inicializacao-quase-cheio-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/startup-disk-almost-full-mac/"/>
+</url>
 <url><loc>https://revivomac.com/guides/clear-system-data-mac/</loc><lastmod>2026-12-11</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/systemdaten-loeschen-mac/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/clear-system-data-mac/"/>
@@ -161,6 +173,12 @@
   <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/guide/disinstallare-adobe-creative-cloud-mac/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-adobe-creative-cloud-mac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-adobe-creative-cloud-mac/"/>
+</url>
+<url><loc>https://revivomac.com/guides/uninstall-android-studio-mac/</loc><lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/uninstall-android-studio-mac/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/desinstalar-android-studio-mac/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-android-studio-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-android-studio-mac/"/>
 </url>
 <url><loc>https://revivomac.com/guides/uninstall-google-chrome-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/google-chrome-deinstallieren-mac/"/>
@@ -189,6 +207,12 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-docker-mac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-docker-mac/"/>
 </url>
+<url><loc>https://revivomac.com/guides/uninstall-dropbox-mac/</loc><lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/uninstall-dropbox-mac/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/desinstalar-dropbox-mac/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-dropbox-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-dropbox-mac/"/>
+</url>
 <url><loc>https://revivomac.com/guides/uninstall-microsoft-office-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/microsoft-office-deinstallieren-mac/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/uninstall-microsoft-office-mac/"/>
@@ -197,6 +221,12 @@
   <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/guide/disinstallare-microsoft-office-mac/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-microsoft-office-mac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-microsoft-office-mac/"/>
+</url>
+<url><loc>https://revivomac.com/guides/uninstall-onedrive-mac/</loc><lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/uninstall-onedrive-mac/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/desinstalar-onedrive-mac/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-onedrive-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-onedrive-mac/"/>
 </url>
 <url><loc>https://revivomac.com/guides/uninstall-spotify-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/spotify-deinstallieren-mac/"/>
@@ -224,6 +254,12 @@
   <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/guide/disinstallare-microsoft-teams-mac/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-microsoft-teams-mac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-microsoft-teams-mac/"/>
+</url>
+<url><loc>https://revivomac.com/guides/uninstall-xcode-mac/</loc><lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/uninstall-xcode-mac/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/desinstalar-xcode-mac/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-xcode-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-xcode-mac/"/>
 </url>
 <url><loc>https://revivomac.com/guides/uninstall-zoom-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/zoom-deinstallieren-mac/"/>
@@ -321,6 +357,12 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/apagar-backups-iphone-mac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/delete-iphone-backups-mac/"/>
 </url>
+<url><loc>https://revivomac.com/es/guias/no-hay-espacio-actualizar-macos/</loc><lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/not-enough-space-macos-update/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/no-hay-espacio-actualizar-macos/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/sem-espaco-atualizar-macos/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/not-enough-space-macos-update/"/>
+</url>
 <url><loc>https://revivomac.com/es/guias/espacio-purgable-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/loeschbarer-speicher-mac/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/purgeable-space-mac/"/>
@@ -357,6 +399,12 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/revivo-vs-daisydisk/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/revivo-vs-daisydisk/"/>
 </url>
+<url><loc>https://revivomac.com/es/guias/disco-arranque-casi-lleno-mac/</loc><lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/startup-disk-almost-full-mac/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/disco-arranque-casi-lleno-mac/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/disco-de-inicializacao-quase-cheio-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/startup-disk-almost-full-mac/"/>
+</url>
 <url><loc>https://revivomac.com/es/guias/borrar-datos-del-sistema-mac/</loc><lastmod>2026-12-11</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/systemdaten-loeschen-mac/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/clear-system-data-mac/"/>
@@ -374,6 +422,12 @@
   <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/guide/disinstallare-adobe-creative-cloud-mac/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-adobe-creative-cloud-mac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-adobe-creative-cloud-mac/"/>
+</url>
+<url><loc>https://revivomac.com/es/guias/desinstalar-android-studio-mac/</loc><lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/uninstall-android-studio-mac/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/desinstalar-android-studio-mac/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-android-studio-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-android-studio-mac/"/>
 </url>
 <url><loc>https://revivomac.com/es/guias/desinstalar-google-chrome-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/google-chrome-deinstallieren-mac/"/>
@@ -402,6 +456,12 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-docker-mac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-docker-mac/"/>
 </url>
+<url><loc>https://revivomac.com/es/guias/desinstalar-dropbox-mac/</loc><lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/uninstall-dropbox-mac/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/desinstalar-dropbox-mac/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-dropbox-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-dropbox-mac/"/>
+</url>
 <url><loc>https://revivomac.com/es/guias/desinstalar-microsoft-office-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/microsoft-office-deinstallieren-mac/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/uninstall-microsoft-office-mac/"/>
@@ -410,6 +470,12 @@
   <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/guide/disinstallare-microsoft-office-mac/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-microsoft-office-mac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-microsoft-office-mac/"/>
+</url>
+<url><loc>https://revivomac.com/es/guias/desinstalar-onedrive-mac/</loc><lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/uninstall-onedrive-mac/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/desinstalar-onedrive-mac/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-onedrive-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-onedrive-mac/"/>
 </url>
 <url><loc>https://revivomac.com/es/guias/desinstalar-spotify-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/spotify-deinstallieren-mac/"/>
@@ -437,6 +503,12 @@
   <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/guide/disinstallare-microsoft-teams-mac/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-microsoft-teams-mac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-microsoft-teams-mac/"/>
+</url>
+<url><loc>https://revivomac.com/es/guias/desinstalar-xcode-mac/</loc><lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/uninstall-xcode-mac/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/desinstalar-xcode-mac/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-xcode-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-xcode-mac/"/>
 </url>
 <url><loc>https://revivomac.com/es/guias/desinstalar-zoom-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/zoom-deinstallieren-mac/"/>
@@ -534,6 +606,12 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/apagar-backups-iphone-mac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/delete-iphone-backups-mac/"/>
 </url>
+<url><loc>https://revivomac.com/pt/guias/sem-espaco-atualizar-macos/</loc><lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/not-enough-space-macos-update/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/no-hay-espacio-actualizar-macos/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/sem-espaco-atualizar-macos/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/not-enough-space-macos-update/"/>
+</url>
 <url><loc>https://revivomac.com/pt/guias/espaco-purgavel-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/loeschbarer-speicher-mac/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/purgeable-space-mac/"/>
@@ -570,6 +648,12 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/revivo-vs-daisydisk/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/revivo-vs-daisydisk/"/>
 </url>
+<url><loc>https://revivomac.com/pt/guias/disco-de-inicializacao-quase-cheio-mac/</loc><lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/startup-disk-almost-full-mac/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/disco-arranque-casi-lleno-mac/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/disco-de-inicializacao-quase-cheio-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/startup-disk-almost-full-mac/"/>
+</url>
 <url><loc>https://revivomac.com/pt/guias/limpar-dados-do-sistema-mac/</loc><lastmod>2026-12-11</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/systemdaten-loeschen-mac/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/clear-system-data-mac/"/>
@@ -587,6 +671,12 @@
   <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/guide/disinstallare-adobe-creative-cloud-mac/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-adobe-creative-cloud-mac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-adobe-creative-cloud-mac/"/>
+</url>
+<url><loc>https://revivomac.com/pt/guias/desinstalar-android-studio-mac/</loc><lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/uninstall-android-studio-mac/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/desinstalar-android-studio-mac/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-android-studio-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-android-studio-mac/"/>
 </url>
 <url><loc>https://revivomac.com/pt/guias/desinstalar-google-chrome-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/google-chrome-deinstallieren-mac/"/>
@@ -615,6 +705,12 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-docker-mac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-docker-mac/"/>
 </url>
+<url><loc>https://revivomac.com/pt/guias/desinstalar-dropbox-mac/</loc><lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/uninstall-dropbox-mac/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/desinstalar-dropbox-mac/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-dropbox-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-dropbox-mac/"/>
+</url>
 <url><loc>https://revivomac.com/pt/guias/desinstalar-microsoft-office-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/microsoft-office-deinstallieren-mac/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/uninstall-microsoft-office-mac/"/>
@@ -623,6 +719,12 @@
   <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/guide/disinstallare-microsoft-office-mac/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-microsoft-office-mac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-microsoft-office-mac/"/>
+</url>
+<url><loc>https://revivomac.com/pt/guias/desinstalar-onedrive-mac/</loc><lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/uninstall-onedrive-mac/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/desinstalar-onedrive-mac/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-onedrive-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-onedrive-mac/"/>
 </url>
 <url><loc>https://revivomac.com/pt/guias/desinstalar-spotify-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/spotify-deinstallieren-mac/"/>
@@ -650,6 +752,12 @@
   <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/guide/disinstallare-microsoft-teams-mac/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-microsoft-teams-mac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-microsoft-teams-mac/"/>
+</url>
+<url><loc>https://revivomac.com/pt/guias/desinstalar-xcode-mac/</loc><lastmod>2026-12-14</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/uninstall-xcode-mac/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/desinstalar-xcode-mac/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/desinstalar-xcode-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/uninstall-xcode-mac/"/>
 </url>
 <url><loc>https://revivomac.com/pt/guias/desinstalar-zoom-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/zoom-deinstallieren-mac/"/>
