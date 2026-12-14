@@ -45,3 +45,15 @@ document.addEventListener('click', e => {
   document.body.append(box);
   mail.focus();
 });
+
+// Guías: los vídeos de la app se reproducen solo cuando se ven, y los gráficos se animan al aparecer.
+const autoV = document.querySelectorAll('video[data-auto]'), bars = document.querySelectorAll('.bars');
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    const el = e.target;
+    if (el.tagName === 'VIDEO') { if (still) return; if (e.isIntersecting) { el.play().catch(() => {}); } else el.pause(); }
+    else if (e.isIntersecting) { el.classList.add('in'); io.unobserve(el); }
+  }), { threshold: 0.35 });
+  autoV.forEach(v => io.observe(v)); bars.forEach(b => io.observe(b));
+} else bars.forEach(b => b.classList.add('in'));
