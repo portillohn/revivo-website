@@ -55,7 +55,7 @@
         <div class="kicker">Guide</div>
         <h1 class="disp">Comment réduire les Données système sur Mac (et pourquoi elles sont si lourdes)</h1>
         <p class="lead">La barre grise « Données système » occupe 50, 100, voire 200 Go ? Ce qu’elle contient, ce qu’on peut supprimer sans risque et comment la réduire pas à pas.</p>
-        <p class="meta">Dernière mise à jour: 11 décembre 2026 · 4 min de lecture</p>
+        <p class="meta">Dernière mise à jour: 11 décembre 2026 · 5 min de lecture</p>
       </header>
       <div class="prose">
 <p>Vous ouvrez les réglages <strong>Stockage</strong> pour comprendre pourquoi votre Mac est plein, et une barre grise appelée <strong>Données système</strong> prend plus de place que vos photos, vos apps et vos documents réunis. Impossible de cliquer dessus ou de voir ce qu’elle contient. Ce guide explique ce que c’est et comment la réduire sans risque, étape par étape.</p>
@@ -90,6 +90,11 @@
 <li><strong>macOS Monterey :</strong> menu Pomme → À propos de ce Mac → Stockage.</li>
 </ul>
 <p>Patientez une minute : la barre met du temps à se calculer. Notez le chiffre pour voir ce que chaque étape vous fait gagner.</p>
+
+<p><strong>Vous préférez le Terminal ?</strong> Nous avons créé <a href="https://github.com/portillohn/sysdata">sysdata</a>, un script gratuit et open source qui liste le contenu des Données système, trié par taille, avec la façon de nettoyer chaque élément. Il se contente de lire : il ne supprime jamais rien.</p>
+<pre><code>curl -fsSL https://raw.githubusercontent.com/portillohn/sysdata/main/sysdata -o sysdata
+chmod +x sysdata
+./sysdata</code></pre>
 
 <h2 id="ways">8 méthodes sûres pour réduire les Données système</h2>
 
