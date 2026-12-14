@@ -432,6 +432,7 @@ footer .flangs a{color:#b9b0a4}
 .prose .shot .window{border-radius:14px;box-shadow:0 24px 60px rgba(20,18,16,.28)}
 .prose .shot video,.prose .shot img{display:block;width:100%;height:auto;background:#141210}
 .prose figcaption{margin-top:12px;font-size:14px;line-height:1.5;color:var(--mute);text-align:center}
+.prose .pic img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 18px 48px rgba(20,18,16,.18)}
 .prose .bars{padding:24px 26px;border-radius:18px;border:1px solid var(--line);background:var(--card)}
 .prose .bars ul{list-style:none;padding:0;display:grid;gap:14px}
 .prose .bars li{display:grid;grid-template-columns:minmax(120px,32%) 1fr auto;align-items:center;gap:14px;font-size:15px}
@@ -445,3 +446,9 @@ footer .flangs a{color:#b9b0a4}
 .prose .bars figcaption{text-align:left;margin-top:16px}
 @media (max-width:640px){.prose .bars{padding:18px}.prose .bars li{grid-template-columns:1fr auto;gap:6px 10px}.prose .bars .bt{grid-column:1/-1;grid-row:2}}
 @media (prefers-reduced-motion:reduce){.prose .bars .bt i{transition:none}}
+
+/* ------------------------------------------------ portada: galería (solo inglés) */
+.gallery{display:grid;grid-auto-flow:column;grid-auto-columns:min(78%,720px);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 2px 22px;margin-top:36px;scrollbar-width:thin}
+.gallery img{display:block;width:100%;height:auto;border-radius:16px;scroll-snap-align:start;box-shadow:0 14px 40px rgba(20,18,16,.16)}
+.gallery:focus-visible{outline:2px solid #ff5b2e;outline-offset:4px}
+@media (max-width:640px){.gallery{grid-auto-columns:88%;gap:12px}}

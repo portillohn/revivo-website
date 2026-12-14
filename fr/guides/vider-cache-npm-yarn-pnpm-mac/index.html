@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr" data-fixed="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vider le cache npm, Yarn, pnpm et Bun sur Mac (guide 2026)</title>
+<meta name="description" content="Les caches de paquets JavaScript peuvent occuper plusieurs Go sur votre Mac. Où se trouve chacun, sa taille et la commande exacte pour le vider sans casser vos projets.">
+<link rel="canonical" href="https://revivomac.com/fr/guides/vider-cache-npm-yarn-pnpm-mac/">
+<link rel="alternate" hreflang="en" href="https://revivomac.com/guides/clear-npm-yarn-pnpm-cache-mac/">
+<link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/limpiar-cache-npm-yarn-pnpm-mac/">
+<link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/limpar-cache-npm-yarn-pnpm-mac/">
+<link rel="alternate" hreflang="fr" href="https://revivomac.com/fr/guides/vider-cache-npm-yarn-pnpm-mac/">
+<link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/npm-yarn-pnpm-cache-leeren-mac/">
+<link rel="alternate" hreflang="it" href="https://revivomac.com/it/guide/svuotare-cache-npm-yarn-pnpm-mac/">
+<link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/clear-npm-yarn-pnpm-cache-mac/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Revivo">
+<meta property="og:title" content="Vider le cache npm, Yarn, pnpm et Bun sur Mac (guide 2026)">
+<meta property="og:description" content="Les caches de paquets JavaScript peuvent occuper plusieurs Go sur votre Mac. Où se trouve chacun, sa taille et la commande exacte pour le vider sans casser vos projets.">
+<meta property="og:url" content="https://revivomac.com/fr/guides/vider-cache-npm-yarn-pnpm-mac/">
+<meta property="og:image" content="https://revivomac.com/img/og/fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3eee5">
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../../favicon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="../../../favicon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="../../../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<link rel="manifest" href="../../../site.webmanifest">
+<link rel="preload" href="../../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../style.css?v=5b3c2160">
+<script>window.PAGE={root:"../../../",explicit:false}</script>
+<script src="../../../config.js" defer></script>
+<script src="../../../i18n/fr.js" defer></script>
+<script src="../../../site.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://revivomac.com/#org","name":"Revivo","url":"https://revivomac.com/","logo":"https://revivomac.com/icon-512.png","email":"hello@revivomac.com","sameAs":["https://www.youtube.com/@revivomac","https://www.tiktok.com/@revivomac","https://www.instagram.com/revivomac/","https://www.facebook.com/profile.php?id=61597242580615"]},{"@type":"Article","headline":"Comment vider le cache npm, Yarn, pnpm et Bun sur Mac","description":"Les caches de paquets JavaScript peuvent occuper plusieurs Go sur votre Mac. Où se trouve chacun, sa taille et la commande exacte pour le vider sans casser vos projets.","inLanguage":"fr","datePublished":"2026-12-14","dateModified":"2026-12-14","image":["https://revivomac.com/img/og/fr.jpg","https://revivomac.com/img/clips/adv-fr.webp"],"author":{"@id":"https://revivomac.com/#org"},"publisher":{"@id":"https://revivomac.com/#org"},"mainEntityOfPage":"https://revivomac.com/fr/guides/vider-cache-npm-yarn-pnpm-mac/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://revivomac.com/fr/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://revivomac.com/fr/guides/"},{"@type":"ListItem","position":3,"name":"Comment vider le cache npm, Yarn, pnpm et Bun sur Mac","item":"https://revivomac.com/fr/guides/vider-cache-npm-yarn-pnpm-mac/"}]}]}</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="../../../fr/" aria-label="Revivo"><span class="mark"><svg viewBox="0 0 64 64"><path d="M6 34h13l5-11 7 19 6-24 5 16h16" fill="none" stroke="#141210" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="wm">revivo</span></a>
+  <div class="links"><a href="../../../fr/#how" data-t="nav_how">Ce qu’il fait</a><a href="../../../fr/#safe" data-t="nav_safe">Sécurité</a><a href="../../../fr/#price" data-t="nav_price">Prix</a><a href="../../../fr/#faq" data-t="nav_faq">Questions</a></div>
+  <div class="sp"></div>
+  <select id="lang" aria-label="Language"><option value="en" data-href="../../../guides/clear-npm-yarn-pnpm-cache-mac/">English</option><option value="es" data-href="../../../es/guias/limpiar-cache-npm-yarn-pnpm-mac/">Español</option><option value="pt" data-href="../../../pt/guias/limpar-cache-npm-yarn-pnpm-mac/">Português</option><option value="fr" data-href="../../../fr/guides/vider-cache-npm-yarn-pnpm-mac/" selected>Français</option><option value="de" data-href="../../../de/ratgeber/npm-yarn-pnpm-cache-leeren-mac/">Deutsch</option><option value="it" data-href="../../../it/guide/svuotare-cache-npm-yarn-pnpm-mac/">Italiano</option></select>
+  <a class="btn ink small" href="../../../download.html" data-dl><span data-t="dl">Télécharger gratuitement</span></a>
+</div></nav>
+<main class="doc">
+  <div class="wrap">
+    <div class="crumbs" role="navigation" aria-label="Breadcrumb"><a href="../../../fr/">Accueil</a> / <a href="../../../fr/guides/">Guides</a> / <span>Comment vider le cache npm, Yarn, pnpm et Bun sur Mac</span></div>
+    <article>
+      <header>
+        <div class="kicker">Guide</div>
+        <h1 class="disp">Comment vider le cache npm, Yarn, pnpm et Bun sur Mac</h1>
+        <p class="lead">Les caches de paquets JavaScript peuvent occuper plusieurs Go sur votre Mac. Où se trouve chacun, sa taille et la commande exacte pour le vider sans casser vos projets.</p>
+        <p class="meta">Dernière mise à jour: 14 décembre 2026 · 2 min de lecture</p>
+      </header>
+      <div class="prose">
+<p>À chaque installation de paquet, npm, Yarn, pnpm et Bun en gardent une copie dans un cache global pour ne pas le retélécharger. Pratique, mais ce cache ne se vide jamais tout seul : après quelques années de projets, il peut occuper <strong>plusieurs Go</strong>. Le vider est sans risque. Vos projets continuent de fonctionner, et ce qui manque est retéléchargé à la prochaine installation.</p>
+
+<h2>D’abord, voyez la taille de chacun</h2>
+<p>Ouvrez le Terminal et lancez seulement les lignes des outils que vous utilisez :</p>
+<pre><code>du -sh ~/.npm                     # npm
+du -sh "$(yarn cache dir)"        # Yarn
+du -sh "$(pnpm store path)"       # pnpm
+du -sh ~/.bun/install/cache       # Bun</code></pre>
+
+<h2>npm</h2>
+<p>Le cache se trouve dans <code>~/.npm/_cacache</code>. Vous pouvez le vérifier avec <code>npm config get cache</code>.</p>
+<pre><code>npm cache verify          # vérifie le cache et retire ce qui ne sert plus
+npm cache clean --force   # le vide entièrement</code></pre>
+<p>Commencez par <code>npm cache verify</code> : il libère de l’espace sans tout effacer. S’il vous en faut plus, utilisez <code>clean --force</code>. npm demande <code>--force</code> parce qu’on a rarement besoin de le vider, pas parce que c’est dangereux.</p>
+
+<h2>Yarn</h2>
+<p><strong>Yarn 1 (classic) :</strong> son cache est généralement dans <code>~/Library/Caches/Yarn</code>.</p>
+<pre><code>yarn cache dir     # où il se trouve
+yarn cache clean   # le vide</code></pre>
+<p><strong>Yarn 2, 3 et 4 (Berry) :</strong> les paquets peuvent se trouver dans un cache global (<code>~/.yarn/berry/cache</code>) ou dans chaque projet, dans <code>.yarn/cache</code>. Pour vider le cache global :</p>
+<pre><code>yarn cache clean --all</code></pre>
+<p>Si votre équipe versionne <code>.yarn/cache</code> dans le dépôt (« zero-installs »), ne supprimez pas ce dossier du projet.</p>
+
+<h2>pnpm</h2>
+<p>pnpm stocke chaque paquet une seule fois et le relie à chaque projet. Sur Mac, le store est généralement dans <code>~/Library/pnpm/store</code>.</p>
+<pre><code>pnpm store path    # où il se trouve
+pnpm store prune   # retire les paquets qu'aucun projet n'utilise</code></pre>
+<p>À cause de ces liens, le Finder peut afficher chaque dossier <code>node_modules</code> plus gros qu’il ne l’est. C’est le store qui occupe vraiment l’espace.</p>
+
+<h2>Bun</h2>
+<pre><code>bun pm cache rm</code></pre>
+<p>Vide le cache global de Bun, normalement dans <code>~/.bun/install/cache</code>.</p>
+
+<h2>À quelle fréquence ?</h2>
+<p>Rarement. Quand le disque est plein, ou deux fois par an, ça suffit. Juste après, la première installation de chaque projet prend un peu plus de temps.</p>
+
+<h2>Ce qui prend souvent plus : <code>node_modules</code></h2>
+<p>Le cache n’est qu’une partie. Les dossiers <code>node_modules</code> des anciens projets prennent souvent bien plus : <a href="../../../fr/guides/supprimer-node-modules-mac/">comment trouver et supprimer les anciens node_modules</a>.</p>
+
+<h2>Avec Revivo</h2>
+<p>Revivo vide le cache npm, ainsi que les caches Gradle, Flutter et CocoaPods, dans « Caches de développement », et le cache de Yarn 1 avec les caches des apps. Dans Développement et système, il liste aussi les <code>node_modules</code> et dossiers de build de vos projets avec leur taille. Il ne touche pas au store pnpm ni au cache de Bun. La version gratuite nettoie jusqu’à 500 MB.</p>
+<figure class="shot"><div class="window"><div class="wbar"><i></i><i></i><i></i><span>Revivo</span></div><video data-auto muted loop playsinline preload="none" width="1200" height="758" poster="../../../img/clips/adv-fr.webp" aria-label="La section Développement et système de Revivo, avec dossiers de build, Docker et émulateurs. Enregistré sur un Mac de démonstration."><source src="../../../img/clips/adv-fr.mp4" type="video/mp4"></video></div><figcaption>La section Développement et système de Revivo, avec dossiers de build, Docker et émulateurs. Enregistré sur un Mac de démonstration.</figcaption></figure>
+
+<p>Voir aussi : <a href="../../../fr/guides/docker-prend-trop-de-place-mac/">Docker prend trop de place sur Mac</a>, <a href="../../../fr/guides/vider-cache-homebrew-mac/">vider le cache Homebrew</a> et <a href="../../../fr/guides/liberer-espace-xcode-mac/">libérer l’espace de Xcode</a>.</p>
+      </div>
+    </article>
+    <div class="gcta"><div><h2>Faites-le en un clic</h2><p>Revivo analyse tout cela gratuitement et vous montre exactement combien vous pouvez récupérer.</p></div><a class="btn" href="../../../download.html"><span>Télécharger gratuitement</span></a></div><div class="related"><h2>Autres guides</h2><a class="gcard" href="../../../fr/guides/vider-cache-mac/"><b>Comment vider le cache sur Mac en toute sécurité</b><span>Les caches peuvent peser des gigaoctets, et la plupart se suppriment sans risque. Quels caches vider sur un Mac, lesquels laisser tranquilles et comment faire sans rien casser.</span></a><a class="gcard" href="../../../fr/guides/docker-prend-trop-de-place-mac/"><b>Docker prend trop de place sur votre Mac ? Comment la libérer sans le désinstaller</b><span>Le disque virtuel de Docker Desktop grossit à chaque image, conteneur et build. Comment voir ce qui prend de la place, nettoyer avec docker system prune et limiter sa taille sur Mac.</span></a><a class="gcard" href="../../../fr/guides/vider-cache-homebrew-mac/"><b>Comment vider le cache Homebrew et libérer de l’espace sur Mac</b><span>Homebrew garde les téléchargements et les anciennes versions de vos paquets. Comment voir l’espace occupé et le libérer avec brew cleanup et brew autoremove, sans rien retirer de ce que vous utilisez.</span></a><a class="gcard" href="../../../fr/guides/meilleur-nettoyeur-mac/"><b>Les meilleurs nettoyeurs pour Mac en 2026, comparés honnêtement</b><span>Gratuit ou payant, abonnement ou achat unique ? Nous comparons les nettoyeurs pour Mac vraiment utilisés : CleanMyMac, DaisyDisk, OnyX, AppCleaner et les outils de macOS.</span></a><a class="gcard" href="../../../fr/guides/alternative-cleanmymac/"><b>La meilleure alternative à CleanMyMac sans abonnement</b><span>CleanMyMac est une bonne app, mais elle coûte désormais 39,95 $US par an. Si vous voulez surtout récupérer de l’espace, voici comment se comparent les alternatives, gratuites ou à achat unique.</span></a><a class="gcard" href="../../../fr/guides/liberer-espace-mac/"><b>Comment libérer de l’espace sur votre Mac : 12 méthodes sûres</b><span>Disque presque plein ? 12 étapes, de la plus rapide à la plus poussée, pour récupérer des Go sur votre MacBook, iMac ou Mac mini sans rien supprimer d’important.</span></a></div>
+  </div>
+</main>
+<footer><div class="wrap">
+  <div class="big" aria-hidden="true">revivo<span class="dot"></span></div>
+  <div class="fcols">
+    <div><h4>Tous les guides</h4><ul><li><a href="../../../fr/guides/meilleur-nettoyeur-mac/">Les meilleurs nettoyeurs pour Mac en 2026, comparés honnêtement</a></li><li><a href="../../../fr/guides/alternative-cleanmymac/">La meilleure alternative à CleanMyMac sans abonnement</a></li><li><a href="../../../fr/guides/liberer-espace-mac/">Comment libérer de l’espace sur votre Mac : 12 méthodes sûres</a></li><li><a href="../../../fr/guides/offrir-revivo-mac/">Offrez Revivo à Noël : un cadeau pour un Mac qui manque de place</a></li><li><a href="../../../fr/guides/revivo-vs-daisydisk/">DaisyDisk ou Revivo : lequel vous faut-il ?</a></li><li><a href="../../../fr/guides/effacer-donnees-systeme-mac/">Comment réduire les Données système sur Mac (et pourquoi elles sont si lourdes)</a></li><li><a href="../../../fr/guides/desinstaller-apps-mac/">Comment désinstaller complètement une app sur Mac (sans restes)</a></li></ul></div>
+    <div><h4>Revivo</h4><ul><li><a href="../../../fr/guides/">Guides</a></li><li><a href="../../../terms/">Conditions</a></li><li><a href="../../../privacy/">Confidentialité</a></li><li><a href="../../../refunds/">Remboursements</a></li><li><a href="#" data-mail data-t="support">Support</a></li></ul></div>
+    <div class="flangs"><a href="../../../guides/clear-npm-yarn-pnpm-cache-mac/" hreflang="en" lang="en">English</a><a href="../../../es/guias/limpiar-cache-npm-yarn-pnpm-mac/" hreflang="es" lang="es">Español</a><a href="../../../pt/guias/limpar-cache-npm-yarn-pnpm-mac/" hreflang="pt" lang="pt">Português</a><a href="../../../fr/guides/vider-cache-npm-yarn-pnpm-mac/" hreflang="fr" lang="fr">Français</a><a href="../../../de/ratgeber/npm-yarn-pnpm-cache-leeren-mac/" hreflang="de" lang="de">Deutsch</a><a href="../../../it/guide/svuotare-cache-npm-yarn-pnpm-mac/" hreflang="it" lang="it">Italiano</a></div>
+  </div>
+  <div class="social"><a href="https://www.youtube.com/@revivomac" target="_blank" rel="me noopener" aria-label="Revivo on YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.2" y="5.2" width="19.6" height="13.6" rx="4.4"/><path d="M10 9.1v5.8l5-2.9z" fill="currentColor" stroke="none"/></svg></a><a href="https://www.tiktok.com/@revivomac" target="_blank" rel="me noopener" aria-label="Revivo on TikTok" title="TikTok"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.6 3.4v11.4a3.7 3.7 0 1 1-3.7-3.7"/><path d="M13.6 3.4c.5 2.6 2.2 4.2 4.9 4.5"/></svg></a><a href="https://www.instagram.com/revivomac/" target="_blank" rel="me noopener" aria-label="Revivo on Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.4"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61597242580615" target="_blank" rel="me noopener" aria-label="Revivo on Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.6"/><path d="M15.3 7.9h-1.7c-1.4 0-2 .8-2 2.1v11.5M8.9 13.1h5.6"/></svg></a></div>
+  <div class="badges">
+<a href="https://macappindex.com/apps/revivo?ref=badge" target="_blank" title="Revivo on Mac App Index"><img src="https://macappindex.com/apps/revivo/badge.svg?theme=light&height=40" alt="Revivo on Mac App Index" width="160" height="40" /></a>
+<a href="https://macbase.app/apps/revivo?ref=badge" target="_blank" rel="noopener"><img src="https://macbase.app/badge/featured-on-macbase-dark.svg" alt="Revivo is featured on MacBase" height="72" style="height:72px;width:auto"></a>
+</div>
+  <div class="row"><span>© <span id="year">2026</span> Revivo · <span data-t="foot">Non affilié à Apple Inc. Mac et macOS sont des marques d’Apple Inc.</span></span><span data-t="f_req">Nécessite macOS 12 ou ultérieur · Apple Silicon et Intel</span></div>
+</div></footer>
+</body>
+</html>

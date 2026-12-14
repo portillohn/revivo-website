@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="it" data-fixed="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eliminare le vecchie cartelle node_modules su Mac e liberare GB (2026)</title>
+<meta name="description" content="Ogni progetto JavaScript ha la sua cartella node_modules, e insieme possono arrivare a decine di GB. Come trovarle, vederne la dimensione ed eliminarle in sicurezza.">
+<link rel="canonical" href="https://revivomac.com/it/guide/eliminare-node-modules-mac/">
+<link rel="alternate" hreflang="en" href="https://revivomac.com/guides/delete-node-modules-mac/">
+<link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/borrar-node-modules-mac/">
+<link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/apagar-node-modules-mac/">
+<link rel="alternate" hreflang="fr" href="https://revivomac.com/fr/guides/supprimer-node-modules-mac/">
+<link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/node-modules-loeschen-mac/">
+<link rel="alternate" hreflang="it" href="https://revivomac.com/it/guide/eliminare-node-modules-mac/">
+<link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/delete-node-modules-mac/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Revivo">
+<meta property="og:title" content="Eliminare le vecchie cartelle node_modules su Mac e liberare GB (2026)">
+<meta property="og:description" content="Ogni progetto JavaScript ha la sua cartella node_modules, e insieme possono arrivare a decine di GB. Come trovarle, vederne la dimensione ed eliminarle in sicurezza.">
+<meta property="og:url" content="https://revivomac.com/it/guide/eliminare-node-modules-mac/">
+<meta property="og:image" content="https://revivomac.com/img/og/it.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3eee5">
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../../favicon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="../../../favicon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="../../../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<link rel="manifest" href="../../../site.webmanifest">
+<link rel="preload" href="../../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../style.css?v=5b3c2160">
+<script>window.PAGE={root:"../../../",explicit:false}</script>
+<script src="../../../config.js" defer></script>
+<script src="../../../i18n/it.js" defer></script>
+<script src="../../../site.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://revivomac.com/#org","name":"Revivo","url":"https://revivomac.com/","logo":"https://revivomac.com/icon-512.png","email":"hello@revivomac.com","sameAs":["https://www.youtube.com/@revivomac","https://www.tiktok.com/@revivomac","https://www.instagram.com/revivomac/","https://www.facebook.com/profile.php?id=61597242580615"]},{"@type":"Article","headline":"Come trovare ed eliminare le vecchie cartelle node_modules su Mac","description":"Ogni progetto JavaScript ha la sua cartella node_modules, e insieme possono arrivare a decine di GB. Come trovarle, vederne la dimensione ed eliminarle in sicurezza.","inLanguage":"it","datePublished":"2026-12-14","dateModified":"2026-12-14","image":["https://revivomac.com/img/og/it.jpg","https://revivomac.com/img/clips/adv-it.webp"],"author":{"@id":"https://revivomac.com/#org"},"publisher":{"@id":"https://revivomac.com/#org"},"mainEntityOfPage":"https://revivomac.com/it/guide/eliminare-node-modules-mac/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://revivomac.com/it/"},{"@type":"ListItem","position":2,"name":"Guide","item":"https://revivomac.com/it/guide/"},{"@type":"ListItem","position":3,"name":"Come trovare ed eliminare le vecchie cartelle node_modules su Mac","item":"https://revivomac.com/it/guide/eliminare-node-modules-mac/"}]}]}</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="../../../it/" aria-label="Revivo"><span class="mark"><svg viewBox="0 0 64 64"><path d="M6 34h13l5-11 7 19 6-24 5 16h16" fill="none" stroke="#141210" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="wm">revivo</span></a>
+  <div class="links"><a href="../../../it/#how" data-t="nav_how">Cosa fa</a><a href="../../../it/#safe" data-t="nav_safe">Sicurezza</a><a href="../../../it/#price" data-t="nav_price">Prezzo</a><a href="../../../it/#faq" data-t="nav_faq">Domande</a></div>
+  <div class="sp"></div>
+  <select id="lang" aria-label="Language"><option value="en" data-href="../../../guides/delete-node-modules-mac/">English</option><option value="es" data-href="../../../es/guias/borrar-node-modules-mac/">Español</option><option value="pt" data-href="../../../pt/guias/apagar-node-modules-mac/">Português</option><option value="fr" data-href="../../../fr/guides/supprimer-node-modules-mac/">Français</option><option value="de" data-href="../../../de/ratgeber/node-modules-loeschen-mac/">Deutsch</option><option value="it" data-href="../../../it/guide/eliminare-node-modules-mac/" selected>Italiano</option></select>
+  <a class="btn ink small" href="../../../download.html" data-dl><span data-t="dl">Scarica gratis</span></a>
+</div></nav>
+<main class="doc">
+  <div class="wrap">
+    <div class="crumbs" role="navigation" aria-label="Breadcrumb"><a href="../../../it/">Home</a> / <a href="../../../it/guide/">Guide</a> / <span>Come trovare ed eliminare le vecchie cartelle node_modules su Mac</span></div>
+    <article>
+      <header>
+        <div class="kicker">Guida</div>
+        <h1 class="disp">Come trovare ed eliminare le vecchie cartelle node_modules su Mac</h1>
+        <p class="lead">Ogni progetto JavaScript ha la sua cartella node_modules, e insieme possono arrivare a decine di GB. Come trovarle, vederne la dimensione ed eliminarle in sicurezza.</p>
+        <p class="meta">Ultimo aggiornamento: 14 dicembre 2026 · 2 min di lettura</p>
+      </header>
+      <div class="prose">
+<p>Ogni progetto Node, React, Next.js o Vue ha la sua cartella <code>node_modules</code>, spesso da 200 MB a 1 GB. Con decine di vecchi progetti, tutorial e prove, possono arrivare a <strong>decine di GB</strong>. Eliminarle è sicuro: tornano con <code>npm install</code> quando riprendi il progetto.</p>
+
+<h2>1. Trovale e guarda quanto occupa ognuna</h2>
+<p>Nel Terminale, sostituisci <code>~/Projects</code> con la cartella dove tieni il tuo codice:</p>
+<pre><code>find ~/Projects -name node_modules -type d -prune -exec du -sh {} + | sort -h</code></pre>
+<p>Elenca ogni <code>node_modules</code> con la sua dimensione, dalla più piccola alla più grande. <code>-prune</code> evita di entrare nelle <code>node_modules</code> annidate, quindi è veloce. Non eseguirlo su tutta la tua cartella Inizio: ci metterebbe molto e passerebbe per cartelle che non sono codice.</p>
+
+<h2>2. Elimina quelle dei progetti che non usi</h2>
+<p>Una alla volta è la cosa più sicura:</p>
+<pre><code>rm -rf ~/Projects/vecchio-progetto/node_modules</code></pre>
+<p>Controlla il percorso prima di premere Invio: <code>rm -rf</code> non passa dal Cestino.</p>
+<p>Se preferisci un elenco, <strong>npkill</strong> è uno strumento gratuito e open source che mostra le tue <code>node_modules</code> per dimensione ed elimina quella che scegli con la barra spaziatrice:</p>
+<pre><code>cd ~/Projects
+npx npkill</code></pre>
+
+<h2>3. Quando riprendi un progetto</h2>
+<pre><code>npm ci        # se il progetto ha package-lock.json
+npm install   # se non ce l'ha</code></pre>
+<p>Con Yarn o pnpm usa <code>yarn install</code> o <code>pnpm install</code>. Il <code>package.json</code> e il lockfile conservano le versioni esatte, quindi ritrovi quello che avevi.</p>
+
+<h2>Altre cartelle che si ricreano da sole</h2>
+<ul>
+<li><code>.next</code> (Next.js), <code>.nuxt</code> (Nuxt), <code>.turbo</code>, <code>.parcel-cache</code> e <code>.svelte-kit</code>: cache di build.</li>
+<li><code>dist</code> e <code>build</code>: risultato della build. Assicurati che non sia l’unica copia di un progetto che hai pubblicato.</li>
+</ul>
+
+<h2>Cosa non eliminare</h2>
+<ul>
+<li>Il <code>package.json</code> e il lockfile (<code>package-lock.json</code>, <code>yarn.lock</code>, <code>pnpm-lock.yaml</code>).</li>
+<li>Le cartelle <code>node_modules</code> dentro le app installate (in <code>/Applications</code>): fanno parte dell’app.</li>
+</ul>
+
+<h2>Con Revivo</h2>
+<p>In Sviluppo e sistema, Revivo rileva i tuoi progetti Node, Flutter, CocoaPods e Android ed elenca le loro cartelle generate (<code>node_modules</code>, <code>.next</code>, <code>.nuxt</code>, <code>build</code>, <code>Pods</code>…) con la dimensione, così elimini solo quelle che scegli. La versione gratuita pulisce fino a 500 MB.</p>
+<figure class="shot"><div class="window"><div class="wbar"><i></i><i></i><i></i><span>Revivo</span></div><video data-auto muted loop playsinline preload="none" width="1200" height="758" poster="../../../img/clips/adv-it.webp" aria-label="La sezione Sviluppo e sistema di Revivo, con cartelle di build, Docker ed emulatori. Registrato su un Mac dimostrativo."><source src="../../../img/clips/adv-it.mp4" type="video/mp4"></video></div><figcaption>La sezione Sviluppo e sistema di Revivo, con cartelle di build, Docker ed emulatori. Registrato su un Mac dimostrativo.</figcaption></figure>
+
+<p>Vedi anche: <a href="../../../it/guide/svuotare-cache-npm-yarn-pnpm-mac/">svuotare la cache di npm, Yarn e pnpm</a> e <a href="../../../it/guide/docker-occupa-troppo-spazio-mac/">Docker occupa troppo spazio su Mac</a>.</p>
+      </div>
+    </article>
+    <div class="gcta"><div><h2>Fallo con un clic</h2><p>Revivo analizza tutto questo gratis e ti mostra esattamente quanto puoi recuperare.</p></div><a class="btn" href="../../../download.html"><span>Scarica gratis</span></a></div><div class="related"><h2>Altre guide</h2><a class="gcard" href="../../../it/guide/svuotare-cache-mac/"><b>Come svuotare la cache su Mac in sicurezza</b><span>Le cache possono occupare gigabyte, e la maggior parte si può eliminare senza rischi. Quali cache svuotare su un Mac, quali lasciare stare e come farlo senza rompere nulla.</span></a><a class="gcard" href="../../../it/guide/docker-occupa-troppo-spazio-mac/"><b>Docker occupa troppo spazio sul tuo Mac? Come liberarlo senza disinstallarlo</b><span>Il disco virtuale di Docker Desktop cresce con ogni immagine, container e build. Come vedere cosa occupa spazio, pulire con docker system prune e limitarne la dimensione su Mac.</span></a><a class="gcard" href="../../../it/guide/svuotare-cache-homebrew-mac/"><b>Come svuotare la cache di Homebrew e liberare spazio su Mac</b><span>Homebrew conserva i download e le vecchie versioni dei tuoi pacchetti. Come vedere quanto occupano e liberare spazio con brew cleanup e brew autoremove, senza rimuovere nulla che usi.</span></a><a class="gcard" href="../../../it/guide/migliore-pulitore-mac/"><b>I migliori pulitori per Mac nel 2026, confrontati onestamente</b><span>Gratis o a pagamento, abbonamento o acquisto unico? Confrontiamo i pulitori per Mac che si usano davvero: CleanMyMac, DaisyDisk, OnyX, AppCleaner e gli strumenti di macOS.</span></a><a class="gcard" href="../../../it/guide/alternativa-cleanmymac/"><b>La migliore alternativa a CleanMyMac senza abbonamento</b><span>CleanMyMac è valida, ma ora costa 39,95 USD ogni anno. Se vuoi soprattutto recuperare spazio, ecco come si confrontano le alternative, gratuite o ad acquisto unico.</span></a><a class="gcard" href="../../../it/guide/liberare-spazio-mac/"><b>Come liberare spazio sul Mac: 12 metodi sicuri</b><span>Disco quasi pieno? 12 passaggi, dal più rapido al più approfondito, per recuperare gigabyte su MacBook, iMac o Mac mini senza cancellare nulla di importante.</span></a></div>
+  </div>
+</main>
+<footer><div class="wrap">
+  <div class="big" aria-hidden="true">revivo<span class="dot"></span></div>
+  <div class="fcols">
+    <div><h4>Tutte le guide</h4><ul><li><a href="../../../it/guide/migliore-pulitore-mac/">I migliori pulitori per Mac nel 2026, confrontati onestamente</a></li><li><a href="../../../it/guide/alternativa-cleanmymac/">La migliore alternativa a CleanMyMac senza abbonamento</a></li><li><a href="../../../it/guide/liberare-spazio-mac/">Come liberare spazio sul Mac: 12 metodi sicuri</a></li><li><a href="../../../it/guide/regalare-revivo-mac/">Regala Revivo a Natale: un regalo per un Mac che resta senza spazio</a></li><li><a href="../../../it/guide/revivo-vs-daisydisk/">DaisyDisk o Revivo: quale ti serve?</a></li><li><a href="../../../it/guide/eliminare-dati-di-sistema-mac/">Come ridurre i Dati di sistema su Mac (e perché sono così grandi)</a></li><li><a href="../../../it/guide/disinstallare-app-mac/">Come disinstallare completamente un’app su Mac (senza residui)</a></li></ul></div>
+    <div><h4>Revivo</h4><ul><li><a href="../../../it/guide/">Guide</a></li><li><a href="../../../terms/">Termini</a></li><li><a href="../../../privacy/">Privacy</a></li><li><a href="../../../refunds/">Rimborsi</a></li><li><a href="#" data-mail data-t="support">Assistenza</a></li></ul></div>
+    <div class="flangs"><a href="../../../guides/delete-node-modules-mac/" hreflang="en" lang="en">English</a><a href="../../../es/guias/borrar-node-modules-mac/" hreflang="es" lang="es">Español</a><a href="../../../pt/guias/apagar-node-modules-mac/" hreflang="pt" lang="pt">Português</a><a href="../../../fr/guides/supprimer-node-modules-mac/" hreflang="fr" lang="fr">Français</a><a href="../../../de/ratgeber/node-modules-loeschen-mac/" hreflang="de" lang="de">Deutsch</a><a href="../../../it/guide/eliminare-node-modules-mac/" hreflang="it" lang="it">Italiano</a></div>
+  </div>
+  <div class="social"><a href="https://www.youtube.com/@revivomac" target="_blank" rel="me noopener" aria-label="Revivo on YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.2" y="5.2" width="19.6" height="13.6" rx="4.4"/><path d="M10 9.1v5.8l5-2.9z" fill="currentColor" stroke="none"/></svg></a><a href="https://www.tiktok.com/@revivomac" target="_blank" rel="me noopener" aria-label="Revivo on TikTok" title="TikTok"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.6 3.4v11.4a3.7 3.7 0 1 1-3.7-3.7"/><path d="M13.6 3.4c.5 2.6 2.2 4.2 4.9 4.5"/></svg></a><a href="https://www.instagram.com/revivomac/" target="_blank" rel="me noopener" aria-label="Revivo on Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.4"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61597242580615" target="_blank" rel="me noopener" aria-label="Revivo on Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.6"/><path d="M15.3 7.9h-1.7c-1.4 0-2 .8-2 2.1v11.5M8.9 13.1h5.6"/></svg></a></div>
+  <div class="badges">
+<a href="https://macappindex.com/apps/revivo?ref=badge" target="_blank" title="Revivo on Mac App Index"><img src="https://macappindex.com/apps/revivo/badge.svg?theme=light&height=40" alt="Revivo on Mac App Index" width="160" height="40" /></a>
+<a href="https://macbase.app/apps/revivo?ref=badge" target="_blank" rel="noopener"><img src="https://macbase.app/badge/featured-on-macbase-dark.svg" alt="Revivo is featured on MacBase" height="72" style="height:72px;width:auto"></a>
+</div>
+  <div class="row"><span>© <span id="year">2026</span> Revivo · <span data-t="foot">Non affiliato ad Apple Inc. Mac e macOS sono marchi di Apple Inc.</span></span><span data-t="f_req">Richiede macOS 12 o successivo · Apple Silicon e Intel</span></div>
+</div></footer>
+</body>
+</html>
