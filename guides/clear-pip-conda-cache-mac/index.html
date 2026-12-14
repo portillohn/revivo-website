@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" data-fixed="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Up Python Space on Mac: pip, uv, conda and venv (2026)</title>
+<meta name="description" content="pip, uv and conda caches, plus forgotten virtual environments, can add up to tens of GB. Where they live on a Mac and the exact commands to clean them safely.">
+<link rel="canonical" href="https://revivomac.com/guides/clear-pip-conda-cache-mac/">
+<link rel="alternate" hreflang="en" href="https://revivomac.com/guides/clear-pip-conda-cache-mac/">
+<link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/limpiar-cache-pip-conda-mac/">
+<link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/clear-pip-conda-cache-mac/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Revivo">
+<meta property="og:title" content="Free Up Python Space on Mac: pip, uv, conda and venv (2026)">
+<meta property="og:description" content="pip, uv and conda caches, plus forgotten virtual environments, can add up to tens of GB. Where they live on a Mac and the exact commands to clean them safely.">
+<meta property="og:url" content="https://revivomac.com/guides/clear-pip-conda-cache-mac/">
+<meta property="og:image" content="https://revivomac.com/img/og/en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3eee5">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../favicon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="../../favicon-192.png" sizes="192x192" type="image/png">
+<link rel="icon" href="../../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../style.css?v=12f34f9a">
+<script>window.PAGE={root:"../../",explicit:false}</script>
+<script src="../../config.js" defer></script>
+<script src="../../i18n/en.js" defer></script>
+<script src="../../site.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://revivomac.com/#org","name":"Revivo","url":"https://revivomac.com/","logo":"https://revivomac.com/icon-512.png","email":"hello@revivomac.com","sameAs":["https://www.youtube.com/@revivomac","https://www.tiktok.com/@revivomac","https://www.instagram.com/revivomac/","https://www.facebook.com/profile.php?id=61597242580615"]},{"@type":"Article","headline":"How to free up Python space on a Mac: pip, uv, conda and virtual environments","description":"pip, uv and conda caches, plus forgotten virtual environments, can add up to tens of GB. Where they live on a Mac and the exact commands to clean them safely.","inLanguage":"en","datePublished":"2026-12-13","dateModified":"2026-12-13","image":["https://revivomac.com/img/og/en.jpg","https://revivomac.com/img/clips/junk-en.webp"],"author":{"@id":"https://revivomac.com/#org"},"publisher":{"@id":"https://revivomac.com/#org"},"mainEntityOfPage":"https://revivomac.com/guides/clear-pip-conda-cache-mac/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://revivomac.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://revivomac.com/guides/"},{"@type":"ListItem","position":3,"name":"How to free up Python space on a Mac: pip, uv, conda and virtual environments","item":"https://revivomac.com/guides/clear-pip-conda-cache-mac/"}]}]}</script>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="../../" aria-label="Revivo"><span class="mark"><svg viewBox="0 0 64 64"><path d="M6 34h13l5-11 7 19 6-24 5 16h16" fill="none" stroke="#141210" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="wm">revivo</span></a>
+  <div class="links"><a href="../../#how" data-t="nav_how">What it does</a><a href="../../#safe" data-t="nav_safe">Safety</a><a href="../../#price" data-t="nav_price">Price</a><a href="../../#faq" data-t="nav_faq">FAQ</a></div>
+  <div class="sp"></div>
+  <select id="lang" aria-label="Language"><option value="en" data-href="../../guides/clear-pip-conda-cache-mac/" selected>English</option><option value="es" data-href="../../es/guias/limpiar-cache-pip-conda-mac/">Español</option><option value="pt" data-href="../../pt/">Português</option><option value="fr" data-href="../../fr/">Français</option><option value="de" data-href="../../de/">Deutsch</option><option value="it" data-href="../../it/">Italiano</option></select>
+  <a class="btn ink small" href="../../download.html" data-dl><span data-t="dl">Download free</span></a>
+</div></nav>
+<main class="doc">
+  <div class="wrap">
+    <div class="crumbs" role="navigation" aria-label="Breadcrumb"><a href="../../">Home</a> / <a href="../../guides/">Guides</a> / <span>How to free up Python space on a Mac: pip, uv, conda and virtual environments</span></div>
+    <article>
+      <header>
+        <div class="kicker">Guide</div>
+        <h1 class="disp">How to free up Python space on a Mac: pip, uv, conda and virtual environments</h1>
+        <p class="lead">pip, uv and conda caches, plus forgotten virtual environments, can add up to tens of GB. Where they live on a Mac and the exact commands to clean them safely.</p>
+        <p class="meta">Last updated: December 13, 2026 · 2 min read</p>
+      </header>
+      <div class="prose">
+<p>Python spreads its space across several places at once: the pip or uv cache, packages conda downloads, versions installed with pyenv, and a virtual environment per project. If you work in data science or AI, where a single package like PyTorch weighs several GB, it’s easy to build up <strong>tens of GB</strong>.</p>
+
+<h2>pip</h2>
+<pre><code>pip cache dir     # where it is (on a Mac, usually ~/Library/Caches/pip)
+pip cache info    # how big it is
+pip cache purge   # empties it</code></pre>
+<p>It’s safe: pip downloads whatever it needs again. If you use <code>python3 -m pip</code>, add the same after it.</p>
+
+<h2>uv</h2>
+<pre><code>uv cache dir     # where it is
+uv cache prune   # removes what's no longer used
+uv cache clean   # empties it completely</code></pre>
+
+<h2>conda (Anaconda, Miniconda, Miniforge)</h2>
+<p>conda keeps downloaded packages in the <code>pkgs</code> folder of its install, for example <code>~/miniconda3/pkgs</code>.</p>
+<pre><code>conda clean --all --dry-run   # what it would remove
+conda clean --all             # removes unused packages, tarballs and caches</code></pre>
+<p>Also check environments you no longer use:</p>
+<pre><code>conda env list
+conda env remove -n environment-name</code></pre>
+
+<h2>Forgotten virtual environments</h2>
+<p>Each project usually has its own <code>.venv</code> or <code>venv</code>, often hundreds of MB. To find them (replace <code>~/Projects</code> with your code folder):</p>
+<pre><code>find ~/Projects -type d \( -name .venv -o -name venv \) -prune -exec du -sh {} + | sort -h</code></pre>
+<p>You can delete the ones for projects you aren’t using; they’re recreated with:</p>
+<pre><code>python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt</code></pre>
+<p>Before deleting an environment, make sure the project has a <code>requirements.txt</code>, <code>pyproject.toml</code> or a lockfile listing its dependencies.</p>
+
+<h2>Python versions you no longer use</h2>
+<p>If you use pyenv:</p>
+<pre><code>pyenv versions
+pyenv uninstall 3.9.18</code></pre>
+<p>Don’t touch the Python that ships with macOS or the one in <code>/Library/Developer/CommandLineTools</code>: the system and other tools use them.</p>
+
+<h2>Downloaded AI models</h2>
+<p>If you use Hugging Face, its models are saved in <code>~/.cache/huggingface</code>, and each one can weigh several GB.</p>
+<pre><code>du -sh ~/.cache/huggingface</code></pre>
+<p>Delete the models you no longer use; they’re downloaded again if you need them.</p>
+
+<h2>With Revivo</h2>
+<p>The pip cache is inside <code>~/Library/Caches</code>, so Revivo includes it when it clears app caches. It doesn’t touch the uv, conda or Hugging Face caches or your virtual environments: use the commands above for those. The free version cleans up to 500 MB.</p>
+<figure class="shot"><div class="window"><div class="wbar"><i></i><i></i><i></i><span>Revivo</span></div><video data-auto muted loop playsinline preload="none" width="1200" height="758" poster="../../img/clips/junk-en.webp" aria-label="Revivo clearing caches, logs and temporary files. Recorded on a demo Mac."><source src="../../img/clips/junk-en.mp4" type="video/mp4"></video></div><figcaption>Revivo clearing caches, logs and temporary files. Recorded on a demo Mac.</figcaption></figure>
+
+<p>See also: <a href="../../guides/clear-npm-yarn-pnpm-cache-mac/">clearing the npm, Yarn and pnpm cache</a>, <a href="../../guides/clear-homebrew-cache-mac/">clearing the Homebrew cache</a> and <a href="../../guides/docker-taking-up-space-mac/">Docker taking up too much space on a Mac</a>.</p>
+      </div>
+    </article>
+    <div class="gcta"><div><h2>Do it in one click</h2><p>Revivo scans all of this for free and shows you exactly how much you can get back.</p></div><a class="btn" href="../../download.html"><span>Download free</span></a></div><div class="related"><h2>More guides</h2><a class="gcard" href="../../guides/clear-cache-mac/"><b>How to clear cache on a Mac safely</b><span>Caches can take gigabytes, and most are safe to delete. Here’s which caches you can clear on a Mac, which to leave alone, and how to do it without breaking anything.</span></a><a class="gcard" href="../../guides/docker-taking-up-space-mac/"><b>Docker taking up too much space on your Mac? How to free it without uninstalling</b><span>Docker Desktop’s virtual disk grows with every image, container and build. How to see what takes space, clean up with docker system prune and cap its size on a Mac.</span></a><a class="gcard" href="../../guides/clear-homebrew-cache-mac/"><b>How to clear the Homebrew cache and free up space on a Mac</b><span>Homebrew keeps downloads and old versions of your packages. How to see how much space they take and free it with brew cleanup and brew autoremove, without removing anything you use.</span></a><a class="gcard" href="../../guides/best-mac-cleaner/"><b>The best Mac cleaners in 2026, compared honestly</b><span>Free or paid, subscription or one-time? We compare the Mac cleaners people actually use, including CleanMyMac, DaisyDisk, OnyX, AppCleaner and macOS’s own tools.</span></a><a class="gcard" href="../../guides/cleanmymac-alternative/"><b>The best CleanMyMac alternative without a subscription</b><span>CleanMyMac is good, but it now costs $39.95 every year. If you mainly want your disk space back, here’s how the alternatives compare, free and paid, with one-time prices.</span></a><a class="gcard" href="../../guides/free-up-space-mac/"><b>How to free up space on your Mac: 12 safe ways</b><span>“Your disk is almost full”? These 12 steps, from the quickest to the deepest, get gigabytes back on any MacBook, iMac or Mac mini without deleting anything you need.</span></a></div>
+  </div>
+</main>
+<footer><div class="wrap">
+  <div class="big" aria-hidden="true">revivo<span class="dot"></span></div>
+  <div class="fcols">
+    <div><h4>All guides</h4><ul><li><a href="../../guides/best-mac-cleaner/">The best Mac cleaners in 2026, compared honestly</a></li><li><a href="../../guides/cleanmymac-alternative/">The best CleanMyMac alternative without a subscription</a></li><li><a href="../../guides/free-up-space-mac/">How to free up space on your Mac: 12 safe ways</a></li><li><a href="../../guides/revivo-vs-daisydisk/">DaisyDisk vs Revivo: which one do you need?</a></li><li><a href="../../guides/clear-system-data-mac/">How to clear System Data on Mac (and why it’s so big)</a></li><li><a href="../../guides/uninstall-apps-mac/">How to completely uninstall apps on Mac (no leftovers)</a></li></ul></div>
+    <div><h4>Revivo</h4><ul><li><a href="../../guides/">Guides</a></li><li><a href="../../terms/">Terms</a></li><li><a href="../../privacy/">Privacy</a></li><li><a href="../../refunds/">Refunds</a></li><li><a href="#" data-mail data-t="support">Support</a></li></ul></div>
+    <div class="flangs"><a href="../../guides/clear-pip-conda-cache-mac/" hreflang="en" lang="en">English</a><a href="../../es/guias/limpiar-cache-pip-conda-mac/" hreflang="es" lang="es">Español</a><a href="../../pt/" hreflang="pt" lang="pt">Português</a><a href="../../fr/" hreflang="fr" lang="fr">Français</a><a href="../../de/" hreflang="de" lang="de">Deutsch</a><a href="../../it/" hreflang="it" lang="it">Italiano</a></div>
+  </div>
+  <div class="social"><a href="https://www.youtube.com/@revivomac" target="_blank" rel="me noopener" aria-label="Revivo on YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.2" y="5.2" width="19.6" height="13.6" rx="4.4"/><path d="M10 9.1v5.8l5-2.9z" fill="currentColor" stroke="none"/></svg></a><a href="https://www.tiktok.com/@revivomac" target="_blank" rel="me noopener" aria-label="Revivo on TikTok" title="TikTok"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.6 3.4v11.4a3.7 3.7 0 1 1-3.7-3.7"/><path d="M13.6 3.4c.5 2.6 2.2 4.2 4.9 4.5"/></svg></a><a href="https://www.instagram.com/revivomac/" target="_blank" rel="me noopener" aria-label="Revivo on Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.4"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/profile.php?id=61597242580615" target="_blank" rel="me noopener" aria-label="Revivo on Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.6"/><path d="M15.3 7.9h-1.7c-1.4 0-2 .8-2 2.1v11.5M8.9 13.1h5.6"/></svg></a></div>
+  <div class="badges">
+<a href="https://macappindex.com/apps/revivo?ref=badge" target="_blank" title="Revivo on Mac App Index"><img src="https://macappindex.com/apps/revivo/badge.svg?theme=light&height=40" alt="Revivo on Mac App Index" width="160" height="40" /></a>
+<a href="https://macbase.app/apps/revivo?ref=badge" target="_blank" rel="noopener"><img src="https://macbase.app/badge/featured-on-macbase-dark.svg" alt="Revivo is featured on MacBase" height="72" style="height:72px;width:auto"></a>
+</div>
+  <div class="row"><span>© <span id="year">2026</span> Revivo · <span data-t="foot">Not affiliated with Apple Inc. Mac and macOS are trademarks of Apple Inc.</span></span><span data-t="f_req">Requires macOS 12 or later · Apple Silicon and Intel</span></div>
+</div></footer>
+</body>
+</html>

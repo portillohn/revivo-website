@@ -90,6 +90,31 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/limpar-cache-mac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/clear-cache-mac/"/>
 </url>
+<url><loc>https://revivomac.com/guides/docker-taking-up-space-mac/</loc><lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/docker-taking-up-space-mac/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/docker-ocupa-mucho-espacio-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/docker-taking-up-space-mac/"/>
+</url>
+<url><loc>https://revivomac.com/guides/clear-homebrew-cache-mac/</loc><lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/clear-homebrew-cache-mac/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/limpiar-cache-homebrew-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/clear-homebrew-cache-mac/"/>
+</url>
+<url><loc>https://revivomac.com/guides/delete-node-modules-mac/</loc><lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/delete-node-modules-mac/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/borrar-node-modules-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/delete-node-modules-mac/"/>
+</url>
+<url><loc>https://revivomac.com/guides/clear-npm-yarn-pnpm-cache-mac/</loc><lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/clear-npm-yarn-pnpm-cache-mac/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/limpiar-cache-npm-yarn-pnpm-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/clear-npm-yarn-pnpm-cache-mac/"/>
+</url>
+<url><loc>https://revivomac.com/guides/clear-pip-conda-cache-mac/</loc><lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/clear-pip-conda-cache-mac/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/limpiar-cache-pip-conda-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/clear-pip-conda-cache-mac/"/>
+</url>
 <url><loc>https://revivomac.com/guides/free-mac-cleaner/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/mac-reinigen-kostenlos/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/free-mac-cleaner/"/>
@@ -394,19 +419,29 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/clear-cache-mac/"/>
 </url>
 <url><loc>https://revivomac.com/es/guias/docker-ocupa-mucho-espacio-mac/</loc><lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/docker-taking-up-space-mac/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/docker-ocupa-mucho-espacio-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/docker-taking-up-space-mac/"/>
 </url>
 <url><loc>https://revivomac.com/es/guias/limpiar-cache-homebrew-mac/</loc><lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/clear-homebrew-cache-mac/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/limpiar-cache-homebrew-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/clear-homebrew-cache-mac/"/>
 </url>
 <url><loc>https://revivomac.com/es/guias/borrar-node-modules-mac/</loc><lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/delete-node-modules-mac/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/borrar-node-modules-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/delete-node-modules-mac/"/>
 </url>
 <url><loc>https://revivomac.com/es/guias/limpiar-cache-npm-yarn-pnpm-mac/</loc><lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/clear-npm-yarn-pnpm-cache-mac/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/limpiar-cache-npm-yarn-pnpm-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/clear-npm-yarn-pnpm-cache-mac/"/>
 </url>
 <url><loc>https://revivomac.com/es/guias/limpiar-cache-pip-conda-mac/</loc><lastmod>2026-12-13</lastmod>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/clear-pip-conda-cache-mac/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/limpiar-cache-pip-conda-mac/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/clear-pip-conda-cache-mac/"/>
 </url>
 <url><loc>https://revivomac.com/es/guias/limpiador-mac-gratis/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/mac-reinigen-kostenlos/"/>
