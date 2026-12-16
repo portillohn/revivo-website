@@ -1,4 +1,21 @@
 // Común a todas las páginas: botones de compra, año del pie, correo de soporte.
+// Estadísticas anónimas (sin cookies ni IP): visitas, descargas y clics en comprar, por idioma y origen.
+// Se envían a nuestro Worker de Cloudflare (license-server/worker.js, POST /v1/hit) y se ven con stats.sh.
+function track(k) {
+  try {
+    if (location.hostname !== 'revivomac.com' || navigator.doNotTrack === '1' || navigator.globalPrivacyControl) return;
+    const q = new URLSearchParams(location.search), ss = sessionStorage;
+    let first = 0;
+    if (!ss.getItem('rv_s')) {       // primera página de esta visita: recordamos de dónde vino
+      first = 1; ss.setItem('rv_s', '1');
+      ss.setItem('rv_r', document.referrer || ''); ss.setItem('rv_u', q.get('utm_source') || q.get('ref') || '');
+    }
+    const data = JSON.stringify({ k, p: location.pathname, l: (window.i18n && i18n.lang) || '', r: ss.getItem('rv_r') || '', u: ss.getItem('rv_u') || '', s: k === 'pageview' ? first : 0 });
+    navigator.sendBeacon('https://revivo-license.revivomac.workers.dev/v1/hit', new Blob([data], { type: 'text/plain' }));
+  } catch (_) {}
+}
+track('pageview');
+
 document.addEventListener('click', e => {
   if (!e.target.closest('[data-buy]')) return;
   e.preventDefault();
@@ -6,6 +23,7 @@ document.addEventListener('click', e => {
     const t = document.createElement('div'); t.className = 'toast'; t.textContent = i18n.t('soon');
     document.body.append(t); setTimeout(() => t.remove(), 2500); return;
   }
+  track('buy_click');
   location.href = REVIVO.checkoutUrl;
 });
 document.querySelectorAll('[data-mail]').forEach(a => a.href = 'mailto:' + REVIVO.supportEmail);
@@ -39,6 +57,7 @@ document.addEventListener('click', e => {
   copy.onclick = () => (navigator.clipboard ? navigator.clipboard.writeText(link) : Promise.reject()).then(() => copy.textContent = i18n.t('nm_ok'), () => prompt('', link));
   const any = box.querySelector('.nmany');
   any.textContent = i18n.t('nm_any'); any.href = a.href;
+  mail.addEventListener('click', () => track('mobile_link')); copy.addEventListener('click', () => track('mobile_link'));
   const close = () => box.remove();
   box.onclick = ev => { if (ev.target === box || ev.target.closest('.nmx')) close(); };
   document.addEventListener('keydown', function k(ev) { if (ev.key === 'Escape') { close(); document.removeEventListener('keydown', k); } });

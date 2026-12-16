@@ -53,21 +53,23 @@
         <p class="meta">Última actualización: 16 de diciembre de 2026</p>
       </header>
       <div class="prose">
-<p>En resumen: <strong>Revivo trabaja en tu Mac y no sube tus archivos a ningún sitio.</strong> No tiene anuncios, ni rastreo, ni analítica. Esta página explica con detalle los pocos datos que se usan. La escribe <strong>Kevin Portillo</strong> («nosotros»), que hace Revivo.</p>
+<p>En resumen: <strong>Revivo trabaja en tu Mac y no sube tus archivos a ningún sitio.</strong> No tiene anuncios, ni cookies, ni nada que te siga por internet; solo contamos, de forma anónima, cuántas personas visitan la web y usan la app. Esta página explica con detalle los pocos datos que se usan. La escribe <strong>Kevin Portillo</strong> («nosotros»), que hace Revivo.</p>
 
 <h2>1. La app</h2>
 <h3>Tus archivos</h3>
 <p>Revivo analiza tu disco para encontrar cachés, archivos grandes, duplicados y restos. Todo ocurre en tu Mac. Los nombres, el contenido y el tamaño de tus archivos nunca se envían a nosotros ni a nadie.</p>
 <h3>Activación de la licencia</h3>
-<p>Cuando introduces una clave, y después más o menos una vez por semana, Revivo contacta con nuestro proveedor de pagos Creem (api.creem.io) para comprobar que la clave es válida. Solo envía:</p>
+<p>Cuando introduces una clave, y después más o menos una vez por semana, Revivo contacta con nuestro servidor de licencias (en Cloudflare), que pasa la consulta a nuestro proveedor de pagos Creem para confirmar que la clave es válida. Solo envía:</p>
 <ul>
 <li>tu clave de licencia;</li>
 <li>un identificador de activación que crea Creem;</li>
 <li>una etiqueta para la activación con el modelo de tu Mac (por ejemplo «Revivo · MacBookAir10,1»), para distinguir tus Macs. No incluye tu nombre ni el nombre de tu ordenador.</li>
 </ul>
-<p>Como en cualquier conexión a internet, Creem también ve tu dirección IP.</p>
+<p>Como en cualquier conexión a internet, estos servicios ven tu dirección IP; nosotros no la guardamos.</p>
 <h3>Actualizaciones</h3>
-<p>Más o menos una vez al día, la app de Mac descarga un pequeño archivo público de nuestra web (https://revivomac.com/update.json) para ver si hay una versión nueva. La petición solo lleva el número de versión de la app. Si hay una actualización y la aceptas, la app la descarga de nuestra web. Puedes desactivar la comprobación automática en la ventana de actualización (menú Revivo → Buscar actualizaciones…). Aparte de esto y de la comprobación de la licencia, la app no se conecta a internet.</p>
+<p>Más o menos una vez al día, la app de Mac descarga un pequeño archivo público de nuestra web (https://revivomac.com/update.json) para ver si hay una versión nueva. La petición solo lleva el número de versión de la app. Si hay una actualización y la aceptas, la app la descarga de nuestra web. Puedes desactivar la comprobación automática en la ventana de actualización (menú Revivo → Buscar actualizaciones…). Aparte de esto, del recuento de uso que se explica abajo y de la comprobación de la licencia, la app no se conecta a internet.</p>
+<h3>Recuento de uso</h3>
+<p>Más o menos una vez al día, al abrirla, la app de Mac avisa a nuestro servidor (en Cloudflare) de que se usó ese día, para que podamos contar cuántas personas usan Revivo. Solo envía: un identificador aleatorio creado en tu Mac (no sale de tu nombre, correo, número de serie ni clave de licencia), la versión de la app, si tiene licencia, el idioma de la app, la versión de macOS y el tipo de procesador. Nunca envía archivos, nombres de archivos ni nada de lo que limpias. No guardamos tu dirección IP.</p>
 <h3>Lo que se guarda en tu Mac</h3>
 <p>Revivo guarda sus ajustes, tu licencia y cuánto has usado de la versión gratis en <code>~/Library/Application Support/Revivo</code>. Si borras esa carpeta, se eliminan.</p>
 
@@ -75,7 +77,7 @@
 <p>Los pagos los gestiona Creem, nuestro vendedor oficial (Merchant of Record). Creem recoge tu nombre, correo, dirección de facturación y datos de pago para procesar el pedido y enviarte la clave. Nosotros recibimos tu nombre, correo, país y los datos del pedido para poder ayudarte. Nunca vemos el número completo de tu tarjeta. Consulta la política de privacidad de Creem para saber cómo tratan tus datos.</p>
 
 <h2>3. Esta web</h2>
-<p>Esta web no usa cookies, ni analítica, ni rastreo. Guarda en tu navegador (almacenamiento local) el idioma que eliges para mostrártelo la próxima vez. Nuestro proveedor de alojamiento puede guardar durante poco tiempo registros normales del servidor (como la dirección IP y las páginas pedidas) por seguridad.</p>
+<p>Esta web no usa cookies ni rastreadores de terceros. Para contar las visitas, cada página envía a nuestro servidor (en Cloudflare) un aviso anónimo con la página, el idioma y la web o campaña de la que vienes (por ejemplo, instagram.com o google). También cuenta los clics en Descargar y Comprar. No guarda tu dirección IP ni puede reconocerte en una visita posterior; una marca temporal en el almacenamiento de sesión del navegador, que se borra al cerrar la pestaña, hace que cada visita se cuente una sola vez. Si tu navegador envía «No rastrear» (Do Not Track) o Global Privacy Control, no se envía nada. Guarda en tu navegador (almacenamiento local) el idioma que eliges para mostrártelo la próxima vez. Nuestro proveedor de alojamiento puede guardar durante poco tiempo registros normales del servidor (como la dirección IP y las páginas pedidas) por seguridad.</p>
 
 <p><strong>Opiniones.</strong> Si dejas una opinión en revivomac.com/review/, guardamos lo que escribes (valoración, texto, nombre, modelo de Mac y gigas liberados), tu idioma y la fecha, en Cloudflare. No pedimos tu correo ni guardamos tu dirección IP; para frenar el spam conservamos durante 24 horas un resumen cifrado e irreversible de ella. Solo publicamos tu opinión, sin editarla, si marcas la casilla que lo permite. Para cambiarla o retirarla, escribe a hello@revivomac.com.</p>
 

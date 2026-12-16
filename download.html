@@ -87,7 +87,7 @@ document.getElementById('buycard').hidden = !REVIVO.checkoutUrl;
 const again = document.getElementById('again');
 if (REVIVO.downloadUrl) {
   again.href = REVIVO.downloadUrl;
-  setTimeout(() => { location.href = REVIVO.downloadUrl; }, 700);   // la descarga empieza sola
+  setTimeout(() => { track('download'); location.href = REVIVO.downloadUrl; }, 700);   // la descarga empieza sola
   setTimeout(() => document.getElementById('spin').style.display = 'none', 4000);
 } else again.hidden = true;
 });
