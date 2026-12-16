@@ -10,7 +10,7 @@ function track(k) {
       first = 1; ss.setItem('rv_s', '1');
       ss.setItem('rv_r', document.referrer || ''); ss.setItem('rv_u', q.get('utm_source') || q.get('ref') || '');
     }
-    const data = JSON.stringify({ k, p: location.pathname, l: (window.i18n && i18n.lang) || '', r: ss.getItem('rv_r') || '', u: ss.getItem('rv_u') || '', s: k === 'pageview' ? first : 0 });
+    const data = JSON.stringify({ k, p: location.pathname, l: (location.pathname.match(/^\/(es|pt|fr|de|it|ja)\//) || [])[1] || (window.i18n && i18n.lang) || 'en', r: ss.getItem('rv_r') || '', u: ss.getItem('rv_u') || '', s: k === 'pageview' ? first : 0 });
     navigator.sendBeacon('https://revivo-license.revivomac.workers.dev/v1/hit', new Blob([data], { type: 'text/plain' }));
   } catch (_) {}
 }
