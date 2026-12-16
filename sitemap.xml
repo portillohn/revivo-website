@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url><loc>https://revivomac.com/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://revivomac.com/</loc><lastmod>2026-12-16</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/"/>
@@ -10,7 +10,7 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/"/>
 </url>
-<url><loc>https://revivomac.com/es/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://revivomac.com/es/</loc><lastmod>2026-12-16</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/"/>
@@ -20,7 +20,7 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/"/>
 </url>
-<url><loc>https://revivomac.com/pt/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://revivomac.com/pt/</loc><lastmod>2026-12-16</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/"/>
@@ -30,7 +30,7 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/"/>
 </url>
-<url><loc>https://revivomac.com/fr/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://revivomac.com/fr/</loc><lastmod>2026-12-16</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/"/>
@@ -40,7 +40,7 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/"/>
 </url>
-<url><loc>https://revivomac.com/de/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://revivomac.com/de/</loc><lastmod>2026-12-16</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/"/>
@@ -50,7 +50,7 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/"/>
 </url>
-<url><loc>https://revivomac.com/it/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://revivomac.com/it/</loc><lastmod>2026-12-16</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/"/>
@@ -60,7 +60,7 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/"/>
 </url>
-<url><loc>https://revivomac.com/ja/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://revivomac.com/ja/</loc><lastmod>2026-12-16</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/"/>
@@ -461,8 +461,12 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/privacy/"/>
 </url>
 <url><loc>https://revivomac.com/redeem/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/einloesen/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/redeem/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/canjear/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://revivomac.com/fr/utiliser-code/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/riscatta/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/resgatar/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/redeem/"/>
 </url>
 <url><loc>https://revivomac.com/refunds/</loc><lastmod>2026-12-11</lastmod>
@@ -866,8 +870,12 @@
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/privacy/"/>
 </url>
 <url><loc>https://revivomac.com/es/canjear/</loc><lastmod>2026-12-15</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/einloesen/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/redeem/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/canjear/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://revivomac.com/fr/utiliser-code/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/riscatta/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/resgatar/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/redeem/"/>
 </url>
 <url><loc>https://revivomac.com/es/reembolsos/</loc><lastmod>2026-12-11</lastmod>
@@ -1260,6 +1268,15 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/liberar-espaco-xcode-mac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/free-up-xcode-space-mac/"/>
 </url>
+<url><loc>https://revivomac.com/pt/resgatar/</loc><lastmod>2026-12-16</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/einloesen/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/redeem/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/canjear/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://revivomac.com/fr/utiliser-code/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/riscatta/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/resgatar/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/redeem/"/>
+</url>
 <url><loc>https://revivomac.com/fr/guides/meilleur-nettoyeur-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/beste-mac-cleaner/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/best-mac-cleaner/"/>
@@ -1639,6 +1656,15 @@
   <xhtml:link rel="alternate" hreflang="ja" href="https://revivomac.com/ja/guides/free-up-xcode-space-mac/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/liberar-espaco-xcode-mac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/free-up-xcode-space-mac/"/>
+</url>
+<url><loc>https://revivomac.com/fr/utiliser-code/</loc><lastmod>2026-12-16</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/einloesen/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/redeem/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/canjear/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://revivomac.com/fr/utiliser-code/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/riscatta/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/resgatar/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/redeem/"/>
 </url>
 <url><loc>https://revivomac.com/de/ratgeber/beste-mac-cleaner/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/beste-mac-cleaner/"/>
@@ -2020,6 +2046,15 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/liberar-espaco-xcode-mac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/free-up-xcode-space-mac/"/>
 </url>
+<url><loc>https://revivomac.com/de/einloesen/</loc><lastmod>2026-12-16</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/einloesen/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/redeem/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/canjear/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://revivomac.com/fr/utiliser-code/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/riscatta/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/resgatar/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/redeem/"/>
+</url>
 <url><loc>https://revivomac.com/it/guide/migliore-pulitore-mac/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/beste-mac-cleaner/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/best-mac-cleaner/"/>
@@ -2399,6 +2434,15 @@
   <xhtml:link rel="alternate" hreflang="ja" href="https://revivomac.com/ja/guides/free-up-xcode-space-mac/"/>
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/liberar-espaco-xcode-mac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/free-up-xcode-space-mac/"/>
+</url>
+<url><loc>https://revivomac.com/it/riscatta/</loc><lastmod>2026-12-16</lastmod>
+  <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/einloesen/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/redeem/"/>
+  <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/canjear/"/>
+  <xhtml:link rel="alternate" hreflang="fr" href="https://revivomac.com/fr/utiliser-code/"/>
+  <xhtml:link rel="alternate" hreflang="it" href="https://revivomac.com/it/riscatta/"/>
+  <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/resgatar/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/redeem/"/>
 </url>
 <url><loc>https://revivomac.com/ja/guides/best-mac-cleaner/</loc><lastmod>2026-12-13</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/beste-mac-cleaner/"/>
@@ -2780,7 +2824,7 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/liberar-espaco-xcode-mac/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/free-up-xcode-space-mac/"/>
 </url>
-<url><loc>https://revivomac.com/de/ratgeber/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://revivomac.com/de/ratgeber/</loc><lastmod>2026-12-16</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/"/>
@@ -2790,7 +2834,7 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/"/>
 </url>
-<url><loc>https://revivomac.com/guides/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://revivomac.com/guides/</loc><lastmod>2026-12-16</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/"/>
@@ -2800,7 +2844,7 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/"/>
 </url>
-<url><loc>https://revivomac.com/es/guias/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://revivomac.com/es/guias/</loc><lastmod>2026-12-16</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/"/>
@@ -2810,7 +2854,7 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/"/>
 </url>
-<url><loc>https://revivomac.com/fr/guides/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://revivomac.com/fr/guides/</loc><lastmod>2026-12-16</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/"/>
@@ -2820,7 +2864,7 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/"/>
 </url>
-<url><loc>https://revivomac.com/it/guide/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://revivomac.com/it/guide/</loc><lastmod>2026-12-16</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/"/>
@@ -2830,7 +2874,7 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/"/>
 </url>
-<url><loc>https://revivomac.com/ja/guides/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://revivomac.com/ja/guides/</loc><lastmod>2026-12-16</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/"/>
@@ -2840,7 +2884,7 @@
   <xhtml:link rel="alternate" hreflang="pt" href="https://revivomac.com/pt/guias/"/>
   <xhtml:link rel="alternate" hreflang="x-default" href="https://revivomac.com/guides/"/>
 </url>
-<url><loc>https://revivomac.com/pt/guias/</loc><lastmod>2026-12-15</lastmod>
+<url><loc>https://revivomac.com/pt/guias/</loc><lastmod>2026-12-16</lastmod>
   <xhtml:link rel="alternate" hreflang="de" href="https://revivomac.com/de/ratgeber/"/>
   <xhtml:link rel="alternate" hreflang="en" href="https://revivomac.com/guides/"/>
   <xhtml:link rel="alternate" hreflang="es" href="https://revivomac.com/es/guias/"/>
