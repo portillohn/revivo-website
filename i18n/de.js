@@ -57,7 +57,7 @@ window.T = {
 "k2": "Deine Sachen sind tabu",
 "k2x": "Fotos, Dokumente und persönliche Ordner werden nie automatisch bereinigt.",
 "k3": "Fast alles lässt sich rückgängig machen",
-"k3x": "Apps, große Dateien und Duplikate landen im Papierkorb. Jederzeit zurücklegbar.",
+"k3x": "Apps, große Dateien und Duplikate landen im Papierkorb und lassen sich zurücklegen. Jede Bereinigung wird in deinem Verlauf festgehalten.",
 "k4": "Nichts verlässt deinen Mac",
 "k4x": "Revivo läuft lokal. Kein Konto, keine Uploads, kein Tracking.",
 "fd_k": "Warum es Revivo gibt",
@@ -228,7 +228,14 @@ window.T = {
 "al9": "Speicher-Warnungen",
 "al9x": "Eine Warnung, bevor die Platte voll ist, plus optionaler Wochen-Scan. Löscht nie von selbst.",
 "guar_t": "{days} Tage Geld-zurück-Garantie",
-"hero_alt": "Revivos Scan-Ergebnis mit den Gigabytes, die dein Mac zurückbekommen kann"
+"hero_alt": "Revivos Scan-Ergebnis mit den Gigabytes, die dein Mac zurückbekommen kann",
+"q9": "Warum fragt Revivo nach „Festplattenvollzugriff“?",
+"a9": "Das ist optional. macOS schützt Ordner wie den Papierkorb, Mail und die Caches anderer Apps, und Revivo braucht diese Berechtigung, um hineinzuschauen. Es öffnet nie deine Dokumente und lädt nichts hoch. Online geht es nur, um deine Lizenz zu aktivieren (es sendet den Schlüssel und das Mac-Modell, nicht den Namen) und um nach Updates zu suchen.",
+"q10": "Gehört es mir wirklich für immer?",
+"a10": "Ja. Deine Lizenz läuft nie ab und verlängert sich nicht. Alle 1.x-Updates sind ohne Aufpreis enthalten.",
+"p_life_t": "Eine Einmal-Lizenz bei anderen",
+"p_life_us": "{price} · {macs} Macs",
+"p_life_n": "Reguläre Einmalpreise für 1 Mac im offiziellen Store der jeweiligen App, Stand 16. Dezember 2026 (Sensei gilt für bis zu 3 Macs). Im Angebot kann es günstiger sein."
 }
 };
 window.i18n = (function () {

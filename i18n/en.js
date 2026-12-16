@@ -57,7 +57,7 @@ window.T = {
 "k2": "Your stuff is off limits",
 "k2x": "Photos, documents and personal folders are never cleaned automatically.",
 "k3": "Most of it can be undone",
-"k3x": "Apps, large files and duplicates go to the Trash. Put them back anytime.",
+"k3x": "Apps, large files and duplicates go to the Trash, so you can put them back. Every cleanup is logged in your history.",
 "k4": "Nothing leaves your Mac",
 "k4x": "Revivo runs locally. No account, no uploads, no tracking.",
 "fd_k": "Why Revivo exists",
@@ -228,7 +228,14 @@ window.T = {
 "al9": "Low-space alerts",
 "al9x": "A heads-up before your disk fills, plus an optional weekly scan. It never deletes on its own.",
 "guar_t": "{days}-day money-back guarantee",
-"hero_alt": "Revivo’s scan results showing how many gigabytes your Mac can get back"
+"hero_alt": "Revivo’s scan results showing how many gigabytes your Mac can get back",
+"q9": "Why does Revivo ask for Full Disk Access?",
+"a9": "It’s optional. macOS protects folders like the Trash, Mail and other apps’ caches, and Revivo needs that permission to look inside them. It never opens your documents or uploads anything. The only times it goes online are to activate your license (it sends your key and your Mac’s model, not its name) and to check for updates.",
+"q10": "Is it really mine forever?",
+"a10": "Yes. Your license never expires and never renews. Every 1.x update is included at no extra cost.",
+"p_life_t": "A pay-once license elsewhere",
+"p_life_us": "{price} · {macs} Macs",
+"p_life_n": "Regular one-time prices for 1 Mac on each official store, checked December 16, 2026 (Sensei covers up to 3 Macs). Sales can be lower."
 }
 };
 window.i18n = (function () {

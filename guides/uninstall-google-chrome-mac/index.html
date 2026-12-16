@@ -33,12 +33,12 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="manifest" href="../../site.webmanifest">
 <link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../style.css?v=efd9aabf">
+<link rel="stylesheet" href="../../style.css?v=42e720e9">
 <script>window.PAGE={root:"../../",explicit:false}</script>
 <script src="../../config.js" defer></script>
 <script src="../../i18n/en.js" defer></script>
 <script src="../../site.js" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://revivomac.com/#org","name":"Revivo","url":"https://revivomac.com/","logo":"https://revivomac.com/icon-512.png","email":"hello@revivomac.com","sameAs":["https://www.youtube.com/@revivomac","https://www.tiktok.com/@revivomac","https://www.instagram.com/revivomac/","https://www.facebook.com/profile.php?id=61597242580615"]},{"@type":"Article","headline":"How to completely uninstall Google Chrome on Mac","description":"Chrome keeps your profiles, a large cache and Google’s background updater after you delete the app. Here’s how to remove Chrome fully, and what to save first.","inLanguage":"en","datePublished":"2026-12-13","dateModified":"2026-12-13","image":["https://revivomac.com/img/og/en.jpg","https://revivomac.com/img/clips/apps-en.webp"],"author":{"@id":"https://revivomac.com/#org"},"publisher":{"@id":"https://revivomac.com/#org"},"mainEntityOfPage":"https://revivomac.com/guides/uninstall-google-chrome-mac/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://revivomac.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://revivomac.com/guides/"},{"@type":"ListItem","position":3,"name":"How to completely uninstall Google Chrome on Mac","item":"https://revivomac.com/guides/uninstall-google-chrome-mac/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://revivomac.com/#org","name":"Revivo","url":"https://revivomac.com/","logo":"https://revivomac.com/icon-512.png","email":"hello@revivomac.com","sameAs":["https://www.youtube.com/@revivomac","https://www.tiktok.com/@revivomac","https://www.instagram.com/revivomac/","https://www.facebook.com/profile.php?id=61597242580615"]},{"@type":"Article","headline":"How to completely uninstall Google Chrome on Mac","description":"Chrome keeps your profiles, a large cache and Google’s background updater after you delete the app. Here’s how to remove Chrome fully, and what to save first.","inLanguage":"en","datePublished":"2026-12-13","dateModified":"2026-12-16","image":["https://revivomac.com/img/og/en.jpg","https://revivomac.com/img/clips/apps-en.webp"],"author":{"@id":"https://revivomac.com/#org"},"publisher":{"@id":"https://revivomac.com/#org"},"mainEntityOfPage":"https://revivomac.com/guides/uninstall-google-chrome-mac/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://revivomac.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://revivomac.com/guides/"},{"@type":"ListItem","position":3,"name":"How to completely uninstall Google Chrome on Mac","item":"https://revivomac.com/guides/uninstall-google-chrome-mac/"}]}]}</script>
 </head>
 <body>
 <nav><div class="wrap">
@@ -56,10 +56,11 @@
         <div class="kicker">Guide</div>
         <h1 class="disp">How to completely uninstall Google Chrome on Mac</h1>
         <p class="lead">Chrome keeps your profiles, a large cache and Google’s background updater after you delete the app. Here’s how to remove Chrome fully, and what to save first.</p>
-        <p class="meta">Last updated: December 13, 2026 · 1 min read</p>
+        <p class="meta">Last updated: December 16, 2026 · 2 min read</p>
       </header>
       <div class="prose">
 <p>Deleting Google Chrome from Applications removes the browser, but your profiles, its cache (often 1–5 GB) and Google’s background updater stay on your Mac. Here’s how to remove everything, and what to save first.</p>
+<div class="tip"><b>Quick answer:</b> quit Chrome with <kbd>⌘</kbd><kbd>Q</kbd>, move it from Applications to the Trash, then delete <code>~/Library/Application Support/Google/Chrome</code> and <code>~/Library/Caches/Google/Chrome</code>. Export your bookmarks and passwords first if you don’t use Chrome sync.</div>
 
 <h2>Before you start: save what you need</h2>
 <ul>
@@ -94,6 +95,14 @@
 <h2>The faster way</h2>
 <p><strong>Revivo</strong> clears browser caches safely without touching your bookmarks or passwords, and its uninstaller finds every file an app left behind by bundle ID. The scan is free and the free version cleans up to 500 MB.</p>
 <figure class="shot"><div class="window"><div class="wbar"><i></i><i></i><i></i><span>Revivo</span></div><video data-auto muted loop playsinline preload="none" width="1200" height="758" poster="../../img/clips/apps-en.webp" aria-label="Uninstalling an app with Revivo: the app plus every file it left behind. Recorded in the real app on a demo Mac."><source src="../../img/clips/apps-en.mp4" type="video/mp4"></video></div><figcaption>Uninstalling an app with Revivo: the app plus every file it left behind. Recorded in the real app on a demo Mac.</figcaption></figure>
+
+<h2>Questions</h2>
+<h3>Will uninstalling Chrome delete my bookmarks and passwords?</h3>
+<p>Only from this Mac. If Chrome sync is on, they stay in your Google account. If not, export them first or import them into Safari with <strong>File → Import From → Google Chrome</strong>.</p>
+<h3>Why does a Google updater keep running after I deleted Chrome?</h3>
+<p>Google’s updater is installed separately and is shared with other Google apps. Remove it as shown in step 3 if you don’t use Google Drive or other Google software.</p>
+<h3>Can I just clear Chrome’s cache instead?</h3>
+<p>Yes. In Chrome go to <strong>Settings → Privacy and security → Delete browsing data</strong> and choose cached images and files. Your bookmarks and passwords stay.</p>
 
 <p>See also: <a href="../../guides/clear-cache-mac/">how to clear cache on a Mac</a> and <a href="../../guides/uninstall-apps-mac/">how to uninstall any app completely</a>.</p>
       </div>

@@ -33,12 +33,12 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="manifest" href="../../site.webmanifest">
 <link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../style.css?v=efd9aabf">
+<link rel="stylesheet" href="../../style.css?v=42e720e9">
 <script>window.PAGE={root:"../../",explicit:false}</script>
 <script src="../../config.js" defer></script>
 <script src="../../i18n/en.js" defer></script>
 <script src="../../site.js" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://revivomac.com/#org","name":"Revivo","url":"https://revivomac.com/","logo":"https://revivomac.com/icon-512.png","email":"hello@revivomac.com","sameAs":["https://www.youtube.com/@revivomac","https://www.tiktok.com/@revivomac","https://www.instagram.com/revivomac/","https://www.facebook.com/profile.php?id=61597242580615"]},{"@type":"Article","headline":"How to completely uninstall Microsoft Teams on Mac","description":"Teams keeps caches, an audio driver and data from the old “classic” version after you delete it. Here’s how to remove both versions of Teams fully.","inLanguage":"en","datePublished":"2026-12-13","dateModified":"2026-12-13","image":["https://revivomac.com/img/og/en.jpg","https://revivomac.com/img/clips/apps-en.webp"],"author":{"@id":"https://revivomac.com/#org"},"publisher":{"@id":"https://revivomac.com/#org"},"mainEntityOfPage":"https://revivomac.com/guides/uninstall-microsoft-teams-mac/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://revivomac.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://revivomac.com/guides/"},{"@type":"ListItem","position":3,"name":"How to completely uninstall Microsoft Teams on Mac","item":"https://revivomac.com/guides/uninstall-microsoft-teams-mac/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://revivomac.com/#org","name":"Revivo","url":"https://revivomac.com/","logo":"https://revivomac.com/icon-512.png","email":"hello@revivomac.com","sameAs":["https://www.youtube.com/@revivomac","https://www.tiktok.com/@revivomac","https://www.instagram.com/revivomac/","https://www.facebook.com/profile.php?id=61597242580615"]},{"@type":"Article","headline":"How to completely uninstall Microsoft Teams on Mac","description":"Teams keeps caches, an audio driver and data from the old “classic” version after you delete it. Here’s how to remove both versions of Teams fully.","inLanguage":"en","datePublished":"2026-12-13","dateModified":"2026-12-16","image":["https://revivomac.com/img/og/en.jpg","https://revivomac.com/img/clips/apps-en.webp"],"author":{"@id":"https://revivomac.com/#org"},"publisher":{"@id":"https://revivomac.com/#org"},"mainEntityOfPage":"https://revivomac.com/guides/uninstall-microsoft-teams-mac/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://revivomac.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://revivomac.com/guides/"},{"@type":"ListItem","position":3,"name":"How to completely uninstall Microsoft Teams on Mac","item":"https://revivomac.com/guides/uninstall-microsoft-teams-mac/"}]}]}</script>
 </head>
 <body>
 <nav><div class="wrap">
@@ -56,10 +56,11 @@
         <div class="kicker">Guide</div>
         <h1 class="disp">How to completely uninstall Microsoft Teams on Mac</h1>
         <p class="lead">Teams keeps caches, an audio driver and data from the old “classic” version after you delete it. Here’s how to remove both versions of Teams fully.</p>
-        <p class="meta">Last updated: December 13, 2026 · 1 min read</p>
+        <p class="meta">Last updated: December 16, 2026 · 2 min read</p>
       </header>
       <div class="prose">
 <p>Many Macs have had two versions of Microsoft Teams: the old “classic” Teams and the new Teams. Each one leaves its own caches behind, and they can grow to several gigabytes. Here’s how to remove Teams completely, or to reset it if it misbehaves.</p>
+<div class="tip"><b>Quick answer:</b> quit Teams with <kbd>⌘</kbd><kbd>Q</kbd>, move Microsoft Teams (and Teams classic, if you have it) to the Trash, then delete <code>~/Library/Containers/com.microsoft.teams2</code> and <code>~/Library/Group Containers/UBF8T346G9.com.microsoft.teams</code>. Don’t touch the shared Office folders if you still use Word or Outlook.</div>
 
 <h2>Step 1: Quit Teams and delete the app</h2>
 <ol>
@@ -95,6 +96,14 @@
 <h2>The faster way</h2>
 <p><strong>Revivo</strong> uninstalls apps by bundle ID, so it catches containers, caches and preferences in one go, and moves them to the Trash where you can still restore them. The scan is free and the free version cleans up to 500 MB.</p>
 <figure class="shot"><div class="window"><div class="wbar"><i></i><i></i><i></i><span>Revivo</span></div><video data-auto muted loop playsinline preload="none" width="1200" height="758" poster="../../img/clips/apps-en.webp" aria-label="Uninstalling an app with Revivo: the app plus every file it left behind. Recorded in the real app on a demo Mac."><source src="../../img/clips/apps-en.mp4" type="video/mp4"></video></div><figcaption>Uninstalling an app with Revivo: the app plus every file it left behind. Recorded in the real app on a demo Mac.</figcaption></figure>
+
+<h2>Questions</h2>
+<h3>How do I clear the Teams cache without uninstalling?</h3>
+<p>Quit Teams and delete the folders in step 2 (new Teams) or step 3 (classic Teams). That resets Teams; you’ll just need to sign in again.</p>
+<h3>Will I lose my chats?</h3>
+<p>No. Teams chats and files are stored in your Microsoft account, not only on your Mac. They come back when you sign in again.</p>
+<h3>Teams reinstalls itself. Why?</h3>
+<p>On work or school Macs, Teams is often installed by your organization’s management tools. If it comes back, ask your IT team before removing it again.</p>
 
 <p>See also: <a href="../../guides/uninstall-microsoft-office-mac/">how to uninstall Microsoft Office</a> and <a href="../../guides/uninstall-apps-mac/">how to uninstall any app completely</a>.</p>
       </div>

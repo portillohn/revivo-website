@@ -57,7 +57,7 @@ window.T = {
 "k2": "Suas coisas ficam intactas",
 "k2x": "Fotos, documentos e pastas pessoais nunca são limpos automaticamente.",
 "k3": "Quase tudo tem volta",
-"k3x": "Apps, arquivos grandes e duplicados vão para o Lixo. Recupere quando quiser.",
+"k3x": "Apps, arquivos grandes e duplicados vão para o Lixo, então dá para recuperá-los. Cada limpeza fica registrada no seu histórico.",
 "k4": "Nada sai do seu Mac",
 "k4x": "O Revivo roda localmente. Sem conta, sem uploads, sem rastreamento.",
 "fd_k": "Por que o Revivo existe",
@@ -228,7 +228,14 @@ window.T = {
 "al9": "Avisos de pouco espaço",
 "al9x": "Um aviso antes de o disco encher e uma análise semanal opcional. Nunca apaga sozinho.",
 "guar_t": "Garantia de reembolso de {days} dias",
-"hero_alt": "Resultado do escaneamento do Revivo com os gigas que seu Mac pode recuperar"
+"hero_alt": "Resultado do escaneamento do Revivo com os gigas que seu Mac pode recuperar",
+"q9": "Por que o Revivo pede “Acesso Total ao Disco”?",
+"a9": "É opcional. O macOS protege pastas como o Lixo, o Mail e os caches de outros apps, e o Revivo precisa dessa permissão para olhar dentro delas. Ele nunca abre seus documentos nem envia nada. Só se conecta à internet para ativar sua licença (envia a chave e o modelo do seu Mac, não o nome) e para procurar atualizações.",
+"q10": "É meu para sempre mesmo?",
+"a10": "Sim. Sua licença não expira nem é renovada. Todas as atualizações 1.x estão incluídas sem custo extra.",
+"p_life_t": "Uma licença de pagamento único em outros apps",
+"p_life_us": "{price} · {macs} Macs",
+"p_life_n": "Preços normais de pagamento único para 1 Mac na loja oficial de cada app, consultados em 16 de dezembro de 2026 (o Sensei cobre até 3 Macs). Em promoções podem ser menores."
 }
 };
 window.i18n = (function () {

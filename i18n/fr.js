@@ -57,7 +57,7 @@ window.T = {
 "k2": "Vos affaires sont intouchables",
 "k2x": "Photos, documents et dossiers personnels ne sont jamais nettoyés automatiquement.",
 "k3": "Presque tout est réversible",
-"k3x": "Apps, gros fichiers et doublons vont à la Corbeille. Récupérez-les quand vous voulez.",
+"k3x": "Apps, gros fichiers et doublons vont à la Corbeille : vous pouvez les récupérer. Chaque nettoyage est noté dans votre historique.",
 "k4": "Rien ne quitte votre Mac",
 "k4x": "Revivo fonctionne en local. Pas de compte, pas d’envoi, pas de pistage.",
 "fd_k": "Pourquoi Revivo existe",
@@ -228,7 +228,14 @@ window.T = {
 "al9": "Alertes d’espace",
 "al9x": "Une alerte avant que le disque soit plein, et une analyse hebdo en option. Jamais de suppression seul.",
 "guar_t": "Satisfait ou remboursé pendant {days} jours",
-"hero_alt": "Résultats de l’analyse Revivo avec les gigaoctets que votre Mac peut récupérer"
+"hero_alt": "Résultats de l’analyse Revivo avec les gigaoctets que votre Mac peut récupérer",
+"q9": "Pourquoi Revivo demande-t-il l’« Accès complet au disque » ?",
+"a9": "C’est facultatif. macOS protège des dossiers comme la Corbeille, Mail et les caches d’autres apps, et Revivo a besoin de cette autorisation pour regarder dedans. Il n’ouvre jamais vos documents et n’envoie rien. Il ne se connecte à Internet que pour activer votre licence (il envoie la clé et le modèle de votre Mac, pas son nom) et pour chercher les mises à jour.",
+"q10": "Est-ce vraiment à moi pour toujours ?",
+"a10": "Oui. Votre licence n’expire jamais et ne se renouvelle pas. Toutes les mises à jour 1.x sont incluses sans frais.",
+"p_life_t": "Une licence à vie ailleurs",
+"p_life_us": "{price} · {macs} Mac",
+"p_life_n": "Prix normaux en achat unique pour 1 Mac sur la boutique officielle de chaque app, relevés le 16 décembre 2026 (Sensei couvre jusqu’à 3 Mac). Les promotions peuvent être moins chères."
 }
 };
 window.i18n = (function () {

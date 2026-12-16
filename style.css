@@ -192,6 +192,8 @@ section{padding:120px 0}
 .stub .vs div:last-child{border-bottom:0}
 .stub .vs b{color:var(--paper);text-align:right}
 .stub .vs .us b{color:var(--or)}
+.stub .vs .vsh{display:block;font-weight:700;color:var(--paper);padding:0 0 8px;border-bottom:1px solid #3a352f}
+.stub .vs .vsn{margin:10px 0 0;font-size:11.5px;line-height:1.4;color:#8f877c}
 .stub .forever{font-stretch:var(--wide);font-weight:800;letter-spacing:-.04em;line-height:.95;font-size:36px;margin:28px 0}
 .guar{display:flex;gap:14px;align-items:center;font-size:14.5px;color:#d8cfc2}
 .guar svg{flex:none;width:40px;height:40px}

@@ -43,4 +43,8 @@ window.REVIVO = {
   // el bloque honesto "Llegaste temprano". Ejemplo de formato:
   // { name: "Ana R.", mac: " · MacBook Air 2017", text: "Lo que dijo, sin editar.", gb: 41 }
   reviews: [],
+
+  // Token de Cloudflare Web Analytics (sin cookies). Vacío = sin analítica.
+  // Al rellenarlo hay que cambiar también la política de privacidad (dice "no analytics").
+  cfAnalyticsToken: "",
 };

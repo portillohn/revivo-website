@@ -58,7 +58,7 @@ window.T = {
 "k2": "Your stuff is off limits",
 "k2x": "Photos, documents and personal folders are never cleaned automatically.",
 "k3": "Most of it can be undone",
-"k3x": "Apps, large files and duplicates go to the Trash. Put them back anytime.",
+"k3x": "Apps, large files and duplicates go to the Trash, so you can put them back. Every cleanup is logged in your history.",
 "k4": "Nothing leaves your Mac",
 "k4x": "Revivo runs locally. No account, no uploads, no tracking.",
 "fd_k": "Why Revivo exists",
@@ -229,7 +229,14 @@ window.T = {
 "al9": "Low-space alerts",
 "al9x": "A heads-up before your disk fills, plus an optional weekly scan. It never deletes on its own.",
 "guar_t": "{days}-day money-back guarantee",
-"hero_alt": "Revivo’s scan results showing how many gigabytes your Mac can get back"
+"hero_alt": "Revivo’s scan results showing how many gigabytes your Mac can get back",
+"q9": "Why does Revivo ask for Full Disk Access?",
+"a9": "It’s optional. macOS protects folders like the Trash, Mail and other apps’ caches, and Revivo needs that permission to look inside them. It never opens your documents or uploads anything. The only times it goes online are to activate your license (it sends your key and your Mac’s model, not its name) and to check for updates.",
+"q10": "Is it really mine forever?",
+"a10": "Yes. Your license never expires and never renews. Every 1.x update is included at no extra cost.",
+"p_life_t": "A pay-once license elsewhere",
+"p_life_us": "{price} · {macs} Macs",
+"p_life_n": "Regular one-time prices for 1 Mac on each official store, checked December 16, 2026 (Sensei covers up to 3 Macs). Sales can be lower."
 },
 "es": {
 "nav_how": "Qué hace",
@@ -288,7 +295,7 @@ window.T = {
 "k2": "Lo tuyo no se toca",
 "k2x": "Fotos, documentos y carpetas personales nunca se limpian automáticamente.",
 "k3": "Casi todo se puede deshacer",
-"k3x": "Apps, archivos grandes y duplicados van a la Papelera. Los recuperas cuando quieras.",
+"k3x": "Apps, archivos grandes y duplicados van a la Papelera, así que los puedes recuperar. Cada limpieza queda anotada en tu historial.",
 "k4": "Nada sale de tu Mac",
 "k4x": "Revivo funciona en tu equipo. Sin cuenta, sin subir nada, sin rastreo.",
 "fd_k": "Por qué existe Revivo",
@@ -459,7 +466,14 @@ window.T = {
 "al9": "Avisos de poco espacio",
 "al9x": "Un aviso antes de que se llene el disco y un análisis semanal opcional. Nunca borra solo.",
 "guar_t": "Garantía de devolución de {days} días",
-"hero_alt": "Resultados del escaneo de Revivo con los gigas que puede recuperar tu Mac"
+"hero_alt": "Resultados del escaneo de Revivo con los gigas que puede recuperar tu Mac",
+"q9": "¿Por qué Revivo pide «Acceso total al disco»?",
+"a9": "Es opcional. macOS protege carpetas como la Papelera, Mail y las cachés de otras apps, y Revivo necesita ese permiso para mirar dentro. Nunca abre tus documentos ni sube nada. Solo se conecta a internet para activar tu licencia (envía la clave y el modelo de tu Mac, no su nombre) y para buscar actualizaciones.",
+"q10": "¿De verdad es mía para siempre?",
+"a10": "Sí. Tu licencia no caduca ni se renueva. Todas las actualizaciones 1.x están incluidas sin coste extra.",
+"p_life_t": "Una licencia de pago único en otras apps",
+"p_life_us": "{price} · {macs} Macs",
+"p_life_n": "Precios normales de pago único para 1 Mac en la tienda oficial de cada app, consultados el 16 de diciembre de 2026 (Sensei cubre hasta 3 Macs). En ofertas pueden ser más bajos."
 },
 "pt": {
 "nav_how": "O que faz",
@@ -518,7 +532,7 @@ window.T = {
 "k2": "Suas coisas ficam intactas",
 "k2x": "Fotos, documentos e pastas pessoais nunca são limpos automaticamente.",
 "k3": "Quase tudo tem volta",
-"k3x": "Apps, arquivos grandes e duplicados vão para o Lixo. Recupere quando quiser.",
+"k3x": "Apps, arquivos grandes e duplicados vão para o Lixo, então dá para recuperá-los. Cada limpeza fica registrada no seu histórico.",
 "k4": "Nada sai do seu Mac",
 "k4x": "O Revivo roda localmente. Sem conta, sem uploads, sem rastreamento.",
 "fd_k": "Por que o Revivo existe",
@@ -689,7 +703,14 @@ window.T = {
 "al9": "Avisos de pouco espaço",
 "al9x": "Um aviso antes de o disco encher e uma análise semanal opcional. Nunca apaga sozinho.",
 "guar_t": "Garantia de reembolso de {days} dias",
-"hero_alt": "Resultado do escaneamento do Revivo com os gigas que seu Mac pode recuperar"
+"hero_alt": "Resultado do escaneamento do Revivo com os gigas que seu Mac pode recuperar",
+"q9": "Por que o Revivo pede “Acesso Total ao Disco”?",
+"a9": "É opcional. O macOS protege pastas como o Lixo, o Mail e os caches de outros apps, e o Revivo precisa dessa permissão para olhar dentro delas. Ele nunca abre seus documentos nem envia nada. Só se conecta à internet para ativar sua licença (envia a chave e o modelo do seu Mac, não o nome) e para procurar atualizações.",
+"q10": "É meu para sempre mesmo?",
+"a10": "Sim. Sua licença não expira nem é renovada. Todas as atualizações 1.x estão incluídas sem custo extra.",
+"p_life_t": "Uma licença de pagamento único em outros apps",
+"p_life_us": "{price} · {macs} Macs",
+"p_life_n": "Preços normais de pagamento único para 1 Mac na loja oficial de cada app, consultados em 16 de dezembro de 2026 (o Sensei cobre até 3 Macs). Em promoções podem ser menores."
 },
 "fr": {
 "nav_how": "Ce qu’il fait",
@@ -748,7 +769,7 @@ window.T = {
 "k2": "Vos affaires sont intouchables",
 "k2x": "Photos, documents et dossiers personnels ne sont jamais nettoyés automatiquement.",
 "k3": "Presque tout est réversible",
-"k3x": "Apps, gros fichiers et doublons vont à la Corbeille. Récupérez-les quand vous voulez.",
+"k3x": "Apps, gros fichiers et doublons vont à la Corbeille : vous pouvez les récupérer. Chaque nettoyage est noté dans votre historique.",
 "k4": "Rien ne quitte votre Mac",
 "k4x": "Revivo fonctionne en local. Pas de compte, pas d’envoi, pas de pistage.",
 "fd_k": "Pourquoi Revivo existe",
@@ -919,7 +940,14 @@ window.T = {
 "al9": "Alertes d’espace",
 "al9x": "Une alerte avant que le disque soit plein, et une analyse hebdo en option. Jamais de suppression seul.",
 "guar_t": "Satisfait ou remboursé pendant {days} jours",
-"hero_alt": "Résultats de l’analyse Revivo avec les gigaoctets que votre Mac peut récupérer"
+"hero_alt": "Résultats de l’analyse Revivo avec les gigaoctets que votre Mac peut récupérer",
+"q9": "Pourquoi Revivo demande-t-il l’« Accès complet au disque » ?",
+"a9": "C’est facultatif. macOS protège des dossiers comme la Corbeille, Mail et les caches d’autres apps, et Revivo a besoin de cette autorisation pour regarder dedans. Il n’ouvre jamais vos documents et n’envoie rien. Il ne se connecte à Internet que pour activer votre licence (il envoie la clé et le modèle de votre Mac, pas son nom) et pour chercher les mises à jour.",
+"q10": "Est-ce vraiment à moi pour toujours ?",
+"a10": "Oui. Votre licence n’expire jamais et ne se renouvelle pas. Toutes les mises à jour 1.x sont incluses sans frais.",
+"p_life_t": "Une licence à vie ailleurs",
+"p_life_us": "{price} · {macs} Mac",
+"p_life_n": "Prix normaux en achat unique pour 1 Mac sur la boutique officielle de chaque app, relevés le 16 décembre 2026 (Sensei couvre jusqu’à 3 Mac). Les promotions peuvent être moins chères."
 },
 "de": {
 "nav_how": "Funktionen",
@@ -978,7 +1006,7 @@ window.T = {
 "k2": "Deine Sachen sind tabu",
 "k2x": "Fotos, Dokumente und persönliche Ordner werden nie automatisch bereinigt.",
 "k3": "Fast alles lässt sich rückgängig machen",
-"k3x": "Apps, große Dateien und Duplikate landen im Papierkorb. Jederzeit zurücklegbar.",
+"k3x": "Apps, große Dateien und Duplikate landen im Papierkorb und lassen sich zurücklegen. Jede Bereinigung wird in deinem Verlauf festgehalten.",
 "k4": "Nichts verlässt deinen Mac",
 "k4x": "Revivo läuft lokal. Kein Konto, keine Uploads, kein Tracking.",
 "fd_k": "Warum es Revivo gibt",
@@ -1149,7 +1177,14 @@ window.T = {
 "al9": "Speicher-Warnungen",
 "al9x": "Eine Warnung, bevor die Platte voll ist, plus optionaler Wochen-Scan. Löscht nie von selbst.",
 "guar_t": "{days} Tage Geld-zurück-Garantie",
-"hero_alt": "Revivos Scan-Ergebnis mit den Gigabytes, die dein Mac zurückbekommen kann"
+"hero_alt": "Revivos Scan-Ergebnis mit den Gigabytes, die dein Mac zurückbekommen kann",
+"q9": "Warum fragt Revivo nach „Festplattenvollzugriff“?",
+"a9": "Das ist optional. macOS schützt Ordner wie den Papierkorb, Mail und die Caches anderer Apps, und Revivo braucht diese Berechtigung, um hineinzuschauen. Es öffnet nie deine Dokumente und lädt nichts hoch. Online geht es nur, um deine Lizenz zu aktivieren (es sendet den Schlüssel und das Mac-Modell, nicht den Namen) und um nach Updates zu suchen.",
+"q10": "Gehört es mir wirklich für immer?",
+"a10": "Ja. Deine Lizenz läuft nie ab und verlängert sich nicht. Alle 1.x-Updates sind ohne Aufpreis enthalten.",
+"p_life_t": "Eine Einmal-Lizenz bei anderen",
+"p_life_us": "{price} · {macs} Macs",
+"p_life_n": "Reguläre Einmalpreise für 1 Mac im offiziellen Store der jeweiligen App, Stand 16. Dezember 2026 (Sensei gilt für bis zu 3 Macs). Im Angebot kann es günstiger sein."
 },
 "it": {
 "nav_how": "Cosa fa",
@@ -1208,7 +1243,7 @@ window.T = {
 "k2": "Le tue cose non si toccano",
 "k2x": "Foto, documenti e cartelle personali non vengono mai puliti automaticamente.",
 "k3": "Quasi tutto è reversibile",
-"k3x": "App, file grandi e duplicati finiscono nel Cestino. Recuperali quando vuoi.",
+"k3x": "App, file grandi e duplicati finiscono nel Cestino, quindi puoi recuperarli. Ogni pulizia resta registrata nella tua cronologia.",
 "k4": "Niente lascia il tuo Mac",
 "k4x": "Revivo funziona in locale. Nessun account, nessun caricamento, nessun tracciamento.",
 "fd_k": "Perché esiste Revivo",
@@ -1379,7 +1414,14 @@ window.T = {
 "al9": "Avvisi di poco spazio",
 "al9x": "Un avviso prima che il disco si riempia e un’analisi settimanale opzionale. Non elimina mai da solo.",
 "guar_t": "Garanzia di rimborso di {days} giorni",
-"hero_alt": "Risultati della scansione di Revivo con i giga che il tuo Mac può recuperare"
+"hero_alt": "Risultati della scansione di Revivo con i giga che il tuo Mac può recuperare",
+"q9": "Perché Revivo chiede l’“Accesso completo al disco”?",
+"a9": "È facoltativo. macOS protegge cartelle come il Cestino, Mail e le cache di altre app, e Revivo ha bisogno di questo permesso per guardarci dentro. Non apre mai i tuoi documenti e non carica nulla. Si collega a internet solo per attivare la licenza (invia la chiave e il modello del Mac, non il suo nome) e per cercare aggiornamenti.",
+"q10": "È davvero mio per sempre?",
+"a10": "Sì. La tua licenza non scade e non si rinnova. Tutti gli aggiornamenti 1.x sono inclusi senza costi extra.",
+"p_life_t": "Una licenza a vita altrove",
+"p_life_us": "{price} · {macs} Mac",
+"p_life_n": "Prezzi normali di acquisto unico per 1 Mac sullo store ufficiale di ogni app, verificati il 16 dicembre 2026 (Sensei copre fino a 3 Mac). In offerta possono essere più bassi."
 },
 "ja": {
 "nav_how": "できること",
@@ -1438,7 +1480,7 @@ window.T = {
 "k2": "大切なものには触れない",
 "k2x": "写真、書類、個人のフォルダが自動でクリーンアップされることはありません。",
 "k3": "ほとんどは元に戻せる",
-"k3x": "アプリ、大きなファイル、重複はゴミ箱に移動します。いつでも戻せます。",
+"k3x": "アプリ、大きなファイル、重複はゴミ箱に移動するので、元に戻せます。すべてのクリーンアップは履歴に記録されます。",
 "k4": "データはMacの外に出ない",
 "k4x": "Revivoはローカルで動きます。アカウント不要、アップロードなし、追跡なし。",
 "fd_k": "Revivoが生まれた理由",
@@ -1609,7 +1651,14 @@ window.T = {
 "al9": "容量不足の通知",
 "al9x": "ディスクがいっぱいになる前にお知らせ。週1回のスキャンも選べます。自分から削除することはありません。",
 "guar_t": "{days}日間の返金保証",
-"hero_alt": "Macで取り戻せる容量を示すRevivoのスキャン結果"
+"hero_alt": "Macで取り戻せる容量を示すRevivoのスキャン結果",
+"q9": "Revivoが「フルディスクアクセス」を求めるのはなぜですか？",
+"a9": "任意です。macOSはゴミ箱、メール、ほかのアプリのキャッシュなどのフォルダを保護しており、Revivoがその中を確認するにはこの許可が必要です。書類を開いたり、何かをアップロードしたりすることはありません。インターネットに接続するのは、ライセンスの認証（キーとMacの機種のみを送信し、Macの名前は送りません）とアップデートの確認のときだけです。",
+"q10": "本当にずっと使えますか？",
+"a10": "はい。ライセンスに期限はなく、自動更新もありません。1.xのアップデートはすべて追加料金なしで含まれます。",
+"p_life_t": "他社の買い切りライセンス",
+"p_life_us": "{price} · Mac {macs}台",
+"p_life_n": "各アプリ公式ストアでのMac 1台分の通常の買い切り価格（2026年12月16日確認。SenseiはMac 3台まで）。セール時はより安い場合があります。"
 }
 };
 window.i18n = (function () {

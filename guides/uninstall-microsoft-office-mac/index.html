@@ -33,12 +33,12 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="manifest" href="../../site.webmanifest">
 <link rel="preload" href="../../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../style.css?v=efd9aabf">
+<link rel="stylesheet" href="../../style.css?v=42e720e9">
 <script>window.PAGE={root:"../../",explicit:false}</script>
 <script src="../../config.js" defer></script>
 <script src="../../i18n/en.js" defer></script>
 <script src="../../site.js" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://revivomac.com/#org","name":"Revivo","url":"https://revivomac.com/","logo":"https://revivomac.com/icon-512.png","email":"hello@revivomac.com","sameAs":["https://www.youtube.com/@revivomac","https://www.tiktok.com/@revivomac","https://www.instagram.com/revivomac/","https://www.facebook.com/profile.php?id=61597242580615"]},{"@type":"Article","headline":"How to completely uninstall Microsoft Office on Mac","description":"Removing Word, Excel, PowerPoint and Outlook from the Applications folder leaves their containers, shared data and AutoUpdate behind. Here’s how to remove Office fully.","inLanguage":"en","datePublished":"2026-12-13","dateModified":"2026-12-13","image":["https://revivomac.com/img/og/en.jpg","https://revivomac.com/img/clips/apps-en.webp"],"author":{"@id":"https://revivomac.com/#org"},"publisher":{"@id":"https://revivomac.com/#org"},"mainEntityOfPage":"https://revivomac.com/guides/uninstall-microsoft-office-mac/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://revivomac.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://revivomac.com/guides/"},{"@type":"ListItem","position":3,"name":"How to completely uninstall Microsoft Office on Mac","item":"https://revivomac.com/guides/uninstall-microsoft-office-mac/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://revivomac.com/#org","name":"Revivo","url":"https://revivomac.com/","logo":"https://revivomac.com/icon-512.png","email":"hello@revivomac.com","sameAs":["https://www.youtube.com/@revivomac","https://www.tiktok.com/@revivomac","https://www.instagram.com/revivomac/","https://www.facebook.com/profile.php?id=61597242580615"]},{"@type":"Article","headline":"How to completely uninstall Microsoft Office on Mac","description":"Removing Word, Excel, PowerPoint and Outlook from the Applications folder leaves their containers, shared data and AutoUpdate behind. Here’s how to remove Office fully.","inLanguage":"en","datePublished":"2026-12-13","dateModified":"2026-12-16","image":["https://revivomac.com/img/og/en.jpg","https://revivomac.com/img/clips/apps-en.webp"],"author":{"@id":"https://revivomac.com/#org"},"publisher":{"@id":"https://revivomac.com/#org"},"mainEntityOfPage":"https://revivomac.com/guides/uninstall-microsoft-office-mac/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://revivomac.com/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://revivomac.com/guides/"},{"@type":"ListItem","position":3,"name":"How to completely uninstall Microsoft Office on Mac","item":"https://revivomac.com/guides/uninstall-microsoft-office-mac/"}]}]}</script>
 </head>
 <body>
 <nav><div class="wrap">
@@ -56,10 +56,11 @@
         <div class="kicker">Guide</div>
         <h1 class="disp">How to completely uninstall Microsoft Office on Mac</h1>
         <p class="lead">Removing Word, Excel, PowerPoint and Outlook from the Applications folder leaves their containers, shared data and AutoUpdate behind. Here’s how to remove Office fully.</p>
-        <p class="meta">Last updated: December 13, 2026 · 2 min read</p>
+        <p class="meta">Last updated: December 16, 2026 · 2 min read</p>
       </header>
       <div class="prose">
 <p>Microsoft Office for Mac doesn’t come with an uninstaller. Deleting the apps is only half the job: Office keeps its data in sandbox containers and shared “group containers” that can add up to several gigabytes. Here’s how to remove all of it.</p>
+<div class="tip"><b>Quick answer:</b> quit all Office apps, move Word, Excel, PowerPoint, Outlook and OneNote to the Trash, then delete their folders in <code>~/Library/Containers</code> and the <code>UBF8T346G9.Office</code> group containers in <code>~/Library/Group Containers</code>. Export Outlook mail first if it isn’t on a server.</div>
 
 <div class="warn"><b>Before you start:</b> if you use Outlook with a POP or IMAP account (not Exchange or Microsoft 365), your mail may be stored only on this Mac, inside the Office group container. Export it or make sure it’s on the server before you delete anything. Also make sure your Word, Excel and PowerPoint documents are saved outside these folders.</div>
 
@@ -98,6 +99,14 @@
 <h2>The faster way</h2>
 <p><strong>Revivo</strong> lists each app by size and last use. When you uninstall one, it finds its containers, caches and preferences by bundle ID and moves everything to the Trash together, so nothing is lost if you change your mind. The scan is free and the free version cleans up to 500 MB.</p>
 <figure class="shot"><div class="window"><div class="wbar"><i></i><i></i><i></i><span>Revivo</span></div><video data-auto muted loop playsinline preload="none" width="1200" height="758" poster="../../img/clips/apps-en.webp" aria-label="Uninstalling an app with Revivo: the app plus every file it left behind. Recorded in the real app on a demo Mac."><source src="../../img/clips/apps-en.mp4" type="video/mp4"></video></div><figcaption>Uninstalling an app with Revivo: the app plus every file it left behind. Recorded in the real app on a demo Mac.</figcaption></figure>
+
+<h2>Questions</h2>
+<h3>Can I uninstall only Word or only Outlook?</h3>
+<p>Yes. Delete that app and its own container (for example <code>com.microsoft.Word</code>), but leave the shared <code>UBF8T346G9</code> group containers alone: the other Office apps still need them.</p>
+<h3>Will uninstalling Office cancel my Microsoft 365 subscription?</h3>
+<p>No. Deleting the apps doesn’t touch your subscription. Cancel it in your Microsoft account if you no longer want it, and your documents in OneDrive stay there.</p>
+<h3>Will I lose my documents?</h3>
+<p>Not if they’re saved in Documents, Desktop or OneDrive, which is the default. Only files saved inside the Office containers would be lost, so check before you delete them.</p>
 
 <p>See also: <a href="../../guides/uninstall-apps-mac/">how to uninstall any app completely</a> and <a href="../../guides/clear-system-data-mac/">what “System Data” is and how to shrink it</a>.</p>
       </div>
