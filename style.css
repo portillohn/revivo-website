@@ -157,6 +157,7 @@ section{padding:120px 0}
 .early{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:48px}
 .early .box{border:1.5px solid var(--ink);border-radius:20px;padding:40px}
 .early .box.solid{background:var(--or);border-color:var(--or)}
+.early .box[hidden]+.box{grid-column:1/-1}
 .early h3{font-stretch:var(--wide);font-weight:800;letter-spacing:-.035em;line-height:1;font-size:clamp(28px,3.2vw,40px);margin-bottom:16px}
 .early p{font-size:17.5px;color:var(--ink2)}
 .early .solid p{color:#2a1208}
@@ -165,6 +166,9 @@ section{padding:120px 0}
 .reviews{columns:3 300px;column-gap:22px;margin-top:48px}
 .rv{break-inside:avoid;background:var(--card);border:1.5px solid var(--ink);border-radius:18px;padding:26px;margin-bottom:22px}
 .rv q{display:block;font-size:17.5px;line-height:1.5}
+.rvstars{color:var(--or);font-size:20px;letter-spacing:2px;margin-bottom:12px;line-height:1}
+.rvstars i{font-style:normal;color:var(--line)}
+.rvmore{margin-top:10px}
 .rv .who{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px;font-size:14px;color:var(--mute)}
 .rv .who b{color:var(--ink);display:block}
 .rv .gb{background:var(--orsoft);color:var(--or2);font-weight:800;border-radius:999px;padding:4px 10px;font-size:13px;white-space:nowrap}

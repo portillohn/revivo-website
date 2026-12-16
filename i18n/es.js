@@ -71,8 +71,8 @@ window.T = {
 "rv_k": "De quienes ya lo usan",
 "rv_t": "Lo que recuperaron.",
 "early_t": "Llegaste temprano.",
-"early_x": "Revivo acaba de salir, así que todavía no hay reseñas en esta página, y no vamos a inventarlas. Si lo pruebas, cuéntanos cuántos gigas recuperaste. Las mejores historias aparecerán aquí, con tu permiso.",
-"early_btn": "¿Dudas? Escríbenos",
+"early_x": "Revivo acaba de salir, así que todavía no hay opiniones en esta página, y no vamos a inventarlas. ¿Ya lo probaste? Deja tu opinión sincera. Buena o mala, la publicamos tal como la escribes.",
+"early_btn": "Escribir una opinión",
 "g_t": "Recupera tu espacio, paso a paso.",
 "g_x": "Si Revivo no ayuda a tu Mac, escríbenos dentro de los {days} días posteriores a la compra y te devolvemos todo. Un correo, sin formularios.",
 "g_short": "{days} días para arrepentirte. Reembolso completo.",
@@ -235,7 +235,8 @@ window.T = {
 "a10": "Sí. Tu licencia no caduca ni se renueva. Todas las actualizaciones 1.x están incluidas sin coste extra.",
 "p_life_t": "Una licencia de pago único en otras apps",
 "p_life_us": "{price} · {macs} Macs",
-"p_life_n": "Precios normales de pago único para 1 Mac en la tienda oficial de cada app, consultados el 16 de diciembre de 2026 (Sensei cubre hasta 3 Macs). En ofertas pueden ser más bajos."
+"p_life_n": "Precios normales de pago único para 1 Mac en la tienda oficial de cada app, consultados el 16 de diciembre de 2026 (Sensei cubre hasta 3 Macs). En ofertas pueden ser más bajos.",
+"rv_more": "Escribir una opinión"
 }
 };
 window.i18n = (function () {

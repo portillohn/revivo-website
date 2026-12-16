@@ -71,8 +71,8 @@ window.T = {
 "rv_k": "From people who use it",
 "rv_t": "What they got back.",
 "early_t": "You’re early.",
-"early_x": "Revivo just launched, so there are no reviews on this page yet, and we won’t make any up. If you try it, tell us how many gigabytes you got back. The best stories will end up here, with permission.",
-"early_btn": "Questions? Write to us",
+"early_x": "Revivo just launched, so there are no reviews on this page yet, and we won’t make any up. Tried it? Leave your honest opinion. Good or bad, we publish it as you wrote it.",
+"early_btn": "Write a review",
 "g_t": "Get your space back, step by step.",
 "g_x": "If Revivo doesn’t help your Mac, email us within {days} days of buying and you get a full refund. One email, no forms.",
 "g_short": "{days} days to change your mind. Full refund.",
@@ -235,7 +235,8 @@ window.T = {
 "a10": "Yes. Your license never expires and never renews. Every 1.x update is included at no extra cost.",
 "p_life_t": "A pay-once license elsewhere",
 "p_life_us": "{price} · {macs} Macs",
-"p_life_n": "Regular one-time prices for 1 Mac on each official store, checked December 16, 2026 (Sensei covers up to 3 Macs). Sales can be lower."
+"p_life_n": "Regular one-time prices for 1 Mac on each official store, checked December 16, 2026 (Sensei covers up to 3 Macs). Sales can be lower.",
+"rv_more": "Write a review"
 }
 };
 window.i18n = (function () {

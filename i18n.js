@@ -72,8 +72,8 @@ window.T = {
 "rv_k": "From people who use it",
 "rv_t": "What they got back.",
 "early_t": "You’re early.",
-"early_x": "Revivo just launched, so there are no reviews on this page yet, and we won’t make any up. If you try it, tell us how many gigabytes you got back. The best stories will end up here, with permission.",
-"early_btn": "Questions? Write to us",
+"early_x": "Revivo just launched, so there are no reviews on this page yet, and we won’t make any up. Tried it? Leave your honest opinion. Good or bad, we publish it as you wrote it.",
+"early_btn": "Write a review",
 "g_t": "Get your space back, step by step.",
 "g_x": "If Revivo doesn’t help your Mac, email us within {days} days of buying and you get a full refund. One email, no forms.",
 "g_short": "{days} days to change your mind. Full refund.",
@@ -236,7 +236,8 @@ window.T = {
 "a10": "Yes. Your license never expires and never renews. Every 1.x update is included at no extra cost.",
 "p_life_t": "A pay-once license elsewhere",
 "p_life_us": "{price} · {macs} Macs",
-"p_life_n": "Regular one-time prices for 1 Mac on each official store, checked December 16, 2026 (Sensei covers up to 3 Macs). Sales can be lower."
+"p_life_n": "Regular one-time prices for 1 Mac on each official store, checked December 16, 2026 (Sensei covers up to 3 Macs). Sales can be lower.",
+"rv_more": "Write a review"
 },
 "es": {
 "nav_how": "Qué hace",
@@ -309,8 +310,8 @@ window.T = {
 "rv_k": "De quienes ya lo usan",
 "rv_t": "Lo que recuperaron.",
 "early_t": "Llegaste temprano.",
-"early_x": "Revivo acaba de salir, así que todavía no hay reseñas en esta página, y no vamos a inventarlas. Si lo pruebas, cuéntanos cuántos gigas recuperaste. Las mejores historias aparecerán aquí, con tu permiso.",
-"early_btn": "¿Dudas? Escríbenos",
+"early_x": "Revivo acaba de salir, así que todavía no hay opiniones en esta página, y no vamos a inventarlas. ¿Ya lo probaste? Deja tu opinión sincera. Buena o mala, la publicamos tal como la escribes.",
+"early_btn": "Escribir una opinión",
 "g_t": "Recupera tu espacio, paso a paso.",
 "g_x": "Si Revivo no ayuda a tu Mac, escríbenos dentro de los {days} días posteriores a la compra y te devolvemos todo. Un correo, sin formularios.",
 "g_short": "{days} días para arrepentirte. Reembolso completo.",
@@ -473,7 +474,8 @@ window.T = {
 "a10": "Sí. Tu licencia no caduca ni se renueva. Todas las actualizaciones 1.x están incluidas sin coste extra.",
 "p_life_t": "Una licencia de pago único en otras apps",
 "p_life_us": "{price} · {macs} Macs",
-"p_life_n": "Precios normales de pago único para 1 Mac en la tienda oficial de cada app, consultados el 16 de diciembre de 2026 (Sensei cubre hasta 3 Macs). En ofertas pueden ser más bajos."
+"p_life_n": "Precios normales de pago único para 1 Mac en la tienda oficial de cada app, consultados el 16 de diciembre de 2026 (Sensei cubre hasta 3 Macs). En ofertas pueden ser más bajos.",
+"rv_more": "Escribir una opinión"
 },
 "pt": {
 "nav_how": "O que faz",
@@ -546,8 +548,8 @@ window.T = {
 "rv_k": "De quem já usa",
 "rv_t": "O que eles recuperaram.",
 "early_t": "Você chegou cedo.",
-"early_x": "O Revivo acabou de ser lançado, então ainda não há avaliações nesta página, e não vamos inventar nenhuma. Se você testar, conte quantos gigas recuperou. As melhores histórias vão aparecer aqui, com sua permissão.",
-"early_btn": "Dúvidas? Fale com a gente",
+"early_x": "O Revivo acabou de ser lançado, então ainda não há avaliações nesta página, e não vamos inventar nenhuma. Já testou? Deixe sua opinião sincera. Boa ou ruim, publicamos do jeito que você escreveu.",
+"early_btn": "Escrever uma avaliação",
 "g_t": "Recupere seu espaço, passo a passo.",
 "g_x": "Se o Revivo não ajudar seu Mac, escreva para nós em até {days} dias após a compra e devolvemos tudo. Um e-mail, sem formulários.",
 "g_short": "{days} dias para mudar de ideia. Reembolso total.",
@@ -710,7 +712,8 @@ window.T = {
 "a10": "Sim. Sua licença não expira nem é renovada. Todas as atualizações 1.x estão incluídas sem custo extra.",
 "p_life_t": "Uma licença de pagamento único em outros apps",
 "p_life_us": "{price} · {macs} Macs",
-"p_life_n": "Preços normais de pagamento único para 1 Mac na loja oficial de cada app, consultados em 16 de dezembro de 2026 (o Sensei cobre até 3 Macs). Em promoções podem ser menores."
+"p_life_n": "Preços normais de pagamento único para 1 Mac na loja oficial de cada app, consultados em 16 de dezembro de 2026 (o Sensei cobre até 3 Macs). Em promoções podem ser menores.",
+"rv_more": "Escrever uma avaliação"
 },
 "fr": {
 "nav_how": "Ce qu’il fait",
@@ -783,8 +786,8 @@ window.T = {
 "rv_k": "De ceux qui l’utilisent",
 "rv_t": "Ce qu’ils ont récupéré.",
 "early_t": "Vous êtes en avance.",
-"early_x": "Revivo vient de sortir, il n’y a donc pas encore d’avis sur cette page, et nous n’allons pas en inventer. Si vous l’essayez, dites-nous combien de gigas vous avez récupérés. Les meilleures histoires apparaîtront ici, avec votre accord.",
-"early_btn": "Une question ? Écrivez-nous",
+"early_x": "Revivo vient de sortir, il n’y a donc pas encore d’avis sur cette page, et nous n’allons pas en inventer. Vous l’avez essayé ? Laissez votre avis sincère. Bon ou mauvais, nous le publions tel que vous l’avez écrit.",
+"early_btn": "Donner mon avis",
 "g_t": "Récupérez votre espace, étape par étape.",
 "g_x": "Si Revivo n’aide pas votre Mac, écrivez-nous dans les {days} jours suivant l’achat et nous vous remboursons intégralement. Un e-mail, sans formulaire.",
 "g_short": "{days} jours pour changer d’avis. Remboursement intégral.",
@@ -947,7 +950,8 @@ window.T = {
 "a10": "Oui. Votre licence n’expire jamais et ne se renouvelle pas. Toutes les mises à jour 1.x sont incluses sans frais.",
 "p_life_t": "Une licence à vie ailleurs",
 "p_life_us": "{price} · {macs} Mac",
-"p_life_n": "Prix normaux en achat unique pour 1 Mac sur la boutique officielle de chaque app, relevés le 16 décembre 2026 (Sensei couvre jusqu’à 3 Mac). Les promotions peuvent être moins chères."
+"p_life_n": "Prix normaux en achat unique pour 1 Mac sur la boutique officielle de chaque app, relevés le 16 décembre 2026 (Sensei couvre jusqu’à 3 Mac). Les promotions peuvent être moins chères.",
+"rv_more": "Donner mon avis"
 },
 "de": {
 "nav_how": "Funktionen",
@@ -1020,8 +1024,8 @@ window.T = {
 "rv_k": "Von Leuten, die es nutzen",
 "rv_t": "Was sie zurückbekommen haben.",
 "early_t": "Du bist früh dran.",
-"early_x": "Revivo ist gerade erst erschienen, deshalb gibt es hier noch keine Bewertungen, und wir erfinden auch keine. Wenn du es ausprobierst, sag uns, wie viele Gigabyte du zurückbekommen hast. Die besten Geschichten landen hier, mit deiner Erlaubnis.",
-"early_btn": "Fragen? Schreib uns",
+"early_x": "Revivo ist gerade erst erschienen, deshalb gibt es hier noch keine Bewertungen, und wir erfinden auch keine. Schon ausprobiert? Hinterlass deine ehrliche Meinung. Ob gut oder schlecht: Wir veröffentlichen sie so, wie du sie schreibst.",
+"early_btn": "Bewertung schreiben",
 "g_t": "Hol dir deinen Speicher zurück – Schritt für Schritt.",
 "g_x": "Wenn Revivo deinem Mac nicht hilft, schreib uns innerhalb von {days} Tagen nach dem Kauf und du bekommst dein Geld vollständig zurück. Eine E-Mail, keine Formulare.",
 "g_short": "{days} Tage Bedenkzeit. Volle Erstattung.",
@@ -1184,7 +1188,8 @@ window.T = {
 "a10": "Ja. Deine Lizenz läuft nie ab und verlängert sich nicht. Alle 1.x-Updates sind ohne Aufpreis enthalten.",
 "p_life_t": "Eine Einmal-Lizenz bei anderen",
 "p_life_us": "{price} · {macs} Macs",
-"p_life_n": "Reguläre Einmalpreise für 1 Mac im offiziellen Store der jeweiligen App, Stand 16. Dezember 2026 (Sensei gilt für bis zu 3 Macs). Im Angebot kann es günstiger sein."
+"p_life_n": "Reguläre Einmalpreise für 1 Mac im offiziellen Store der jeweiligen App, Stand 16. Dezember 2026 (Sensei gilt für bis zu 3 Macs). Im Angebot kann es günstiger sein.",
+"rv_more": "Bewertung schreiben"
 },
 "it": {
 "nav_how": "Cosa fa",
@@ -1257,8 +1262,8 @@ window.T = {
 "rv_k": "Da chi lo usa",
 "rv_t": "Quello che hanno recuperato.",
 "early_t": "Sei arrivato presto.",
-"early_x": "Revivo è appena uscito, quindi su questa pagina non ci sono ancora recensioni, e non ne inventeremo. Se lo provi, dicci quanti giga hai recuperato. Le storie migliori finiranno qui, con il tuo permesso.",
-"early_btn": "Domande? Scrivici",
+"early_x": "Revivo è appena uscito, quindi su questa pagina non ci sono ancora recensioni, e non ne inventeremo. L’hai provato? Lascia la tua opinione sincera. Positiva o negativa, la pubblichiamo così come la scrivi.",
+"early_btn": "Scrivi una recensione",
 "g_t": "Recupera il tuo spazio, passo dopo passo.",
 "g_x": "Se Revivo non aiuta il tuo Mac, scrivici entro {days} giorni dall’acquisto e ti rimborsiamo tutto. Una e-mail, nessun modulo.",
 "g_short": "{days} giorni per ripensarci. Rimborso completo.",
@@ -1421,7 +1426,8 @@ window.T = {
 "a10": "Sì. La tua licenza non scade e non si rinnova. Tutti gli aggiornamenti 1.x sono inclusi senza costi extra.",
 "p_life_t": "Una licenza a vita altrove",
 "p_life_us": "{price} · {macs} Mac",
-"p_life_n": "Prezzi normali di acquisto unico per 1 Mac sullo store ufficiale di ogni app, verificati il 16 dicembre 2026 (Sensei copre fino a 3 Mac). In offerta possono essere più bassi."
+"p_life_n": "Prezzi normali di acquisto unico per 1 Mac sullo store ufficiale di ogni app, verificati il 16 dicembre 2026 (Sensei copre fino a 3 Mac). In offerta possono essere più bassi.",
+"rv_more": "Scrivi una recensione"
 },
 "ja": {
 "nav_how": "できること",
@@ -1494,8 +1500,8 @@ window.T = {
 "rv_k": "使っている人の声",
 "rv_t": "取り戻した容量。",
 "early_t": "あなたは早い方です。",
-"early_x": "Revivoは発売されたばかりなので、このページにはまだレビューがありません。作り話を載せることもしません。試したら、何GB取り戻せたか教えてください。許可をいただいたうえで、良いエピソードをここに掲載します。",
-"early_btn": "質問はこちらへ",
+"early_x": "Revivoは発売されたばかりなので、このページにはまだレビューがありません。作り話を載せることもしません。試してみたら、率直なご感想をお寄せください。良い評価も悪い評価も、書いていただいたまま掲載します。",
+"early_btn": "レビューを書く",
 "g_t": "容量を、一歩ずつ取り戻す。",
 "g_x": "RevivoがあなたのMacの役に立たなかったら、購入から{days}日以内にメールをください。全額返金します。メール1通だけで、フォームは不要です。",
 "g_short": "{days}日間、気が変わっても大丈夫。全額返金。",
@@ -1658,7 +1664,8 @@ window.T = {
 "a10": "はい。ライセンスに期限はなく、自動更新もありません。1.xのアップデートはすべて追加料金なしで含まれます。",
 "p_life_t": "他社の買い切りライセンス",
 "p_life_us": "{price} · Mac {macs}台",
-"p_life_n": "各アプリ公式ストアでのMac 1台分の通常の買い切り価格（2026年12月16日確認。SenseiはMac 3台まで）。セール時はより安い場合があります。"
+"p_life_n": "各アプリ公式ストアでのMac 1台分の通常の買い切り価格（2026年12月16日確認。SenseiはMac 3台まで）。セール時はより安い場合があります。",
+"rv_more": "レビューを書く"
 }
 };
 window.i18n = (function () {

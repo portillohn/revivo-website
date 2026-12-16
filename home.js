@@ -6,7 +6,8 @@ function reviews() {
   const list = (REVIVO.reviews || []).filter(r => r && r.text);
   $('hasreviews').hidden = !list.length;
   document.querySelector('#early .box:not(.solid)').hidden = !!list.length;
-  $('rvlist').innerHTML = list.map(r => `<div class="rv"><q>${esc(r.text)}</q><div class="who"><span><b>${esc(r.name || '')}</b>${esc(r.mac || '')}</span>${r.gb ? `<span class="gb">+${esc(r.gb)} GB</span>` : ''}</div></div>`).join('');
+  const stars = n => `<div class="rvstars" aria-label="${n}/5">${'★'.repeat(n)}<i>${'★'.repeat(5 - n)}</i></div>`;
+  $('rvlist').innerHTML = list.map(r => `<div class="rv">${r.rating ? stars(Math.max(1, Math.min(5, r.rating | 0))) : ''}<q>${esc(r.text)}</q><div class="who"><span><b>${esc(r.name || '')}</b>${esc((r.mac || '').replace(/^\s*·\s*/, ''))}</span>${r.gb ? `<span class="gb">+${esc(r.gb)} GB</span>` : ''}</div></div>`).join('');
 }
 function render() {
   i18n.apply();
@@ -19,7 +20,6 @@ function render() {
   const f = REVIVO.founder || {};
   $('story').hidden = !(f.before && f.after);
   $('gbfrom').textContent = f.before; $('gbto').textContent = f.after;
-  $('tellus').href = `mailto:${REVIVO.supportEmail}?subject=${encodeURIComponent(i18n.t('fb_subj'))}`;
 }
 // precios y lema: se encogen lo justo para no salirse de su tarjeta en ningún idioma
 function fit() {

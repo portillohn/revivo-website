@@ -71,8 +71,8 @@ window.T = {
 "rv_k": "Von Leuten, die es nutzen",
 "rv_t": "Was sie zurückbekommen haben.",
 "early_t": "Du bist früh dran.",
-"early_x": "Revivo ist gerade erst erschienen, deshalb gibt es hier noch keine Bewertungen, und wir erfinden auch keine. Wenn du es ausprobierst, sag uns, wie viele Gigabyte du zurückbekommen hast. Die besten Geschichten landen hier, mit deiner Erlaubnis.",
-"early_btn": "Fragen? Schreib uns",
+"early_x": "Revivo ist gerade erst erschienen, deshalb gibt es hier noch keine Bewertungen, und wir erfinden auch keine. Schon ausprobiert? Hinterlass deine ehrliche Meinung. Ob gut oder schlecht: Wir veröffentlichen sie so, wie du sie schreibst.",
+"early_btn": "Bewertung schreiben",
 "g_t": "Hol dir deinen Speicher zurück – Schritt für Schritt.",
 "g_x": "Wenn Revivo deinem Mac nicht hilft, schreib uns innerhalb von {days} Tagen nach dem Kauf und du bekommst dein Geld vollständig zurück. Eine E-Mail, keine Formulare.",
 "g_short": "{days} Tage Bedenkzeit. Volle Erstattung.",
@@ -235,7 +235,8 @@ window.T = {
 "a10": "Ja. Deine Lizenz läuft nie ab und verlängert sich nicht. Alle 1.x-Updates sind ohne Aufpreis enthalten.",
 "p_life_t": "Eine Einmal-Lizenz bei anderen",
 "p_life_us": "{price} · {macs} Macs",
-"p_life_n": "Reguläre Einmalpreise für 1 Mac im offiziellen Store der jeweiligen App, Stand 16. Dezember 2026 (Sensei gilt für bis zu 3 Macs). Im Angebot kann es günstiger sein."
+"p_life_n": "Reguläre Einmalpreise für 1 Mac im offiziellen Store der jeweiligen App, Stand 16. Dezember 2026 (Sensei gilt für bis zu 3 Macs). Im Angebot kann es günstiger sein.",
+"rv_more": "Bewertung schreiben"
 }
 };
 window.i18n = (function () {
