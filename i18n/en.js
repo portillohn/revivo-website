@@ -10,12 +10,12 @@ window.T = {
 "badge": "Pay once, keep it",
 "h1a": "Your Mac isn’t old.",
 "h1b": "It’s full.",
-"lead": "Most slow Macs are just full: caches, forgotten apps, huge files and a “System Data” bar that never stops growing. Revivo finds all of it and clears it in one click.",
+"lead": "Most slow Macs are just full: caches, forgotten apps, huge files and a “System Data” bar that never stops growing. Revivo finds it, shows you what’s safe to remove, and clears the recommended items in one click.",
 "cta": "Get Revivo for {price}",
 "was": "Regular price {regular}",
 "cta_note": "Free scan · No account · macOS {macos}+ · Intel and Apple Silicon",
 "sticker": "once, not every year",
-"ticker": "Browser caches · Xcode leftovers · Old iPhone backups · Forgotten installers · iOS simulators · Android emulators · Docker disk · App logs · Duplicate files · Leftovers of deleted apps · Time Machine local snapshots · node_modules · The Trash",
+"ticker": "Browser caches · Xcode leftovers · Old iPhone backups · Forgotten installers · iOS simulators · Android emulators · Docker disk · App logs · Duplicate files · Leftovers of apps you remove · Time Machine local snapshots · node_modules · The Trash",
 "sd_k": "The gray bar",
 "sd_t": "Where did all my space go?",
 "sd_x": "macOS puts everything it can’t name into “System Data”. It grows quietly, and there’s no button to clean it. Revivo opens it up and shows you, item by item, what’s inside and what’s safe to remove.",
@@ -226,7 +226,9 @@ window.T = {
 "al8": "Menu bar",
 "al8x": "Your free space and score always in sight, one click away.",
 "al9": "Low-space alerts",
-"al9x": "A heads-up before your disk fills, plus an optional weekly scan. It never deletes on its own."
+"al9x": "A heads-up before your disk fills, plus an optional weekly scan. It never deletes on its own.",
+"guar_t": "{days}-day money-back guarantee",
+"hero_alt": "Revivo’s scan results showing how many gigabytes your Mac can get back"
 }
 };
 window.i18n = (function () {

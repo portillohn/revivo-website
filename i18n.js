@@ -11,12 +11,12 @@ window.T = {
 "badge": "Pay once, keep it",
 "h1a": "Your Mac isn’t old.",
 "h1b": "It’s full.",
-"lead": "Most slow Macs are just full: caches, forgotten apps, huge files and a “System Data” bar that never stops growing. Revivo finds all of it and clears it in one click.",
+"lead": "Most slow Macs are just full: caches, forgotten apps, huge files and a “System Data” bar that never stops growing. Revivo finds it, shows you what’s safe to remove, and clears the recommended items in one click.",
 "cta": "Get Revivo for {price}",
 "was": "Regular price {regular}",
 "cta_note": "Free scan · No account · macOS {macos}+ · Intel and Apple Silicon",
 "sticker": "once, not every year",
-"ticker": "Browser caches · Xcode leftovers · Old iPhone backups · Forgotten installers · iOS simulators · Android emulators · Docker disk · App logs · Duplicate files · Leftovers of deleted apps · Time Machine local snapshots · node_modules · The Trash",
+"ticker": "Browser caches · Xcode leftovers · Old iPhone backups · Forgotten installers · iOS simulators · Android emulators · Docker disk · App logs · Duplicate files · Leftovers of apps you remove · Time Machine local snapshots · node_modules · The Trash",
 "sd_k": "The gray bar",
 "sd_t": "Where did all my space go?",
 "sd_x": "macOS puts everything it can’t name into “System Data”. It grows quietly, and there’s no button to clean it. Revivo opens it up and shows you, item by item, what’s inside and what’s safe to remove.",
@@ -227,7 +227,9 @@ window.T = {
 "al8": "Menu bar",
 "al8x": "Your free space and score always in sight, one click away.",
 "al9": "Low-space alerts",
-"al9x": "A heads-up before your disk fills, plus an optional weekly scan. It never deletes on its own."
+"al9x": "A heads-up before your disk fills, plus an optional weekly scan. It never deletes on its own.",
+"guar_t": "{days}-day money-back guarantee",
+"hero_alt": "Revivo’s scan results showing how many gigabytes your Mac can get back"
 },
 "es": {
 "nav_how": "Qué hace",
@@ -239,12 +241,12 @@ window.T = {
 "badge": "Pagas una vez y es tuyo",
 "h1a": "Tu Mac no está vieja.",
 "h1b": "Está llena.",
-"lead": "Casi todas las Mac lentas están llenas: cachés, apps olvidadas, archivos enormes y una barra de «Datos del sistema» que no deja de crecer. Revivo lo encuentra todo y lo limpia con un clic.",
+"lead": "Casi todas las Mac lentas están llenas: cachés, apps olvidadas, archivos enormes y una barra de «Datos del sistema» que no deja de crecer. Revivo lo encuentra, te enseña qué se puede borrar sin riesgo y limpia lo recomendado con un clic.",
 "cta": "Consigue Revivo por {price}",
 "was": "Precio normal {regular}",
 "cta_note": "Análisis gratis · Sin cuenta · macOS {macos}+ · Intel y Apple Silicon",
 "sticker": "una vez, no cada año",
-"ticker": "Cachés del navegador · Restos de Xcode · Copias viejas del iPhone · Instaladores olvidados · Simuladores de iOS · Emuladores de Android · Disco de Docker · Registros de apps · Archivos duplicados · Restos de apps borradas · Instantáneas locales de Time Machine · node_modules · La Papelera",
+"ticker": "Cachés del navegador · Restos de Xcode · Copias viejas del iPhone · Instaladores olvidados · Simuladores de iOS · Emuladores de Android · Disco de Docker · Registros de apps · Archivos duplicados · Restos de las apps que desinstalas · Instantáneas locales de Time Machine · node_modules · La Papelera",
 "sd_k": "La barra gris",
 "sd_t": "¿Dónde se fue todo mi espacio?",
 "sd_x": "macOS mete en «Datos del sistema» todo lo que no sabe nombrar. Crece sin avisar y no hay ningún botón para limpiarlo. Revivo lo abre y te muestra, uno por uno, qué hay dentro y qué se puede borrar sin riesgo.",
@@ -455,7 +457,9 @@ window.T = {
 "al8": "Barra de menús",
 "al8x": "Tu espacio libre y tu puntuación siempre a la vista, a un clic.",
 "al9": "Avisos de poco espacio",
-"al9x": "Un aviso antes de que se llene el disco y un análisis semanal opcional. Nunca borra solo."
+"al9x": "Un aviso antes de que se llene el disco y un análisis semanal opcional. Nunca borra solo.",
+"guar_t": "Garantía de devolución de {days} días",
+"hero_alt": "Resultados del escaneo de Revivo con los gigas que puede recuperar tu Mac"
 },
 "pt": {
 "nav_how": "O que faz",
@@ -467,12 +471,12 @@ window.T = {
 "badge": "Pague uma vez, é seu",
 "h1a": "Seu Mac não está velho.",
 "h1b": "Está cheio.",
-"lead": "A maioria dos Macs lentos está apenas cheia: caches, apps esquecidos, arquivos enormes e uma barra de “Dados do Sistema” que não para de crescer. O Revivo encontra tudo e limpa com um clique.",
+"lead": "A maioria dos Macs lentos está apenas cheia: caches, apps esquecidos, arquivos enormes e uma barra de “Dados do Sistema” que não para de crescer. O Revivo encontra, mostra o que dá para apagar com segurança e limpa o recomendado com um clique.",
 "cta": "Garanta o Revivo por {price}",
 "was": "Preço normal {regular}",
 "cta_note": "Análise grátis · Sem conta · macOS {macos}+ · Intel e Apple Silicon",
 "sticker": "uma vez, não todo ano",
-"ticker": "Caches do navegador · Restos do Xcode · Backups antigos do iPhone · Instaladores esquecidos · Simuladores de iOS · Emuladores Android · Disco do Docker · Logs de apps · Arquivos duplicados · Restos de apps apagados · Instantâneos locais do Time Machine · node_modules · O Lixo",
+"ticker": "Caches do navegador · Restos do Xcode · Backups antigos do iPhone · Instaladores esquecidos · Simuladores de iOS · Emuladores Android · Disco do Docker · Logs de apps · Arquivos duplicados · Restos dos apps que você remove · Instantâneos locais do Time Machine · node_modules · O Lixo",
 "sd_k": "A barra cinza",
 "sd_t": "Para onde foi todo o meu espaço?",
 "sd_x": "O macOS coloca em “Dados do Sistema” tudo o que não sabe nomear. Cresce em silêncio e não existe botão para limpar. O Revivo abre essa barra e mostra, item por item, o que tem dentro e o que pode sair com segurança.",
@@ -683,7 +687,9 @@ window.T = {
 "al8": "Barra de menus",
 "al8x": "O seu espaço livre e pontuação sempre à vista, a um clique.",
 "al9": "Avisos de pouco espaço",
-"al9x": "Um aviso antes de o disco encher e uma análise semanal opcional. Nunca apaga sozinho."
+"al9x": "Um aviso antes de o disco encher e uma análise semanal opcional. Nunca apaga sozinho.",
+"guar_t": "Garantia de reembolso de {days} dias",
+"hero_alt": "Resultado do escaneamento do Revivo com os gigas que seu Mac pode recuperar"
 },
 "fr": {
 "nav_how": "Ce qu’il fait",
@@ -695,12 +701,12 @@ window.T = {
 "badge": "Payez une fois, gardez-le",
 "h1a": "Votre Mac n’est pas vieux.",
 "h1b": "Il est plein.",
-"lead": "La plupart des Mac lents sont simplement pleins : caches, apps oubliées, fichiers énormes et une barre « Données système » qui ne cesse de grossir. Revivo trouve tout et le nettoie en un clic.",
+"lead": "La plupart des Mac lents sont simplement pleins : caches, apps oubliées, fichiers énormes et une barre « Données système » qui ne cesse de grossir. Revivo le trouve, vous montre ce qui peut être supprimé sans risque et nettoie l’essentiel recommandé en un clic.",
 "cta": "Obtenir Revivo pour {price}",
 "was": "Prix normal {regular}",
 "cta_note": "Analyse gratuite · Sans compte · macOS {macos}+ · Intel et Apple Silicon",
 "sticker": "une fois, pas chaque année",
-"ticker": "Caches du navigateur · Restes de Xcode · Vieilles sauvegardes d’iPhone · Installateurs oubliés · Simulateurs iOS · Émulateurs Android · Disque Docker · Journaux d’apps · Fichiers en double · Restes d’apps supprimées · Instantanés locaux Time Machine · node_modules · La Corbeille",
+"ticker": "Caches du navigateur · Restes de Xcode · Vieilles sauvegardes d’iPhone · Installateurs oubliés · Simulateurs iOS · Émulateurs Android · Disque Docker · Journaux d’apps · Fichiers en double · Restes des apps que vous désinstallez · Instantanés locaux Time Machine · node_modules · La Corbeille",
 "sd_k": "La barre grise",
 "sd_t": "Où est passé tout mon espace ?",
 "sd_x": "macOS range dans « Données système » tout ce qu’il ne sait pas nommer. Ça grossit en silence, et aucun bouton ne permet de le nettoyer. Revivo l’ouvre et vous montre, élément par élément, ce qu’il contient et ce qui peut partir sans risque.",
@@ -911,7 +917,9 @@ window.T = {
 "al8": "Barre des menus",
 "al8x": "Votre espace libre et votre score toujours en vue, à un clic.",
 "al9": "Alertes d’espace",
-"al9x": "Une alerte avant que le disque soit plein, et une analyse hebdo en option. Jamais de suppression seul."
+"al9x": "Une alerte avant que le disque soit plein, et une analyse hebdo en option. Jamais de suppression seul.",
+"guar_t": "Satisfait ou remboursé pendant {days} jours",
+"hero_alt": "Résultats de l’analyse Revivo avec les gigaoctets que votre Mac peut récupérer"
 },
 "de": {
 "nav_how": "Funktionen",
@@ -923,12 +931,12 @@ window.T = {
 "badge": "Einmal zahlen, für immer behalten",
 "h1a": "Dein Mac ist nicht alt.",
 "h1b": "Er ist voll.",
-"lead": "Die meisten langsamen Macs sind einfach voll: Caches, vergessene Apps, riesige Dateien und ein Balken „Systemdaten“, der immer weiter wächst. Revivo findet alles und räumt es mit einem Klick auf.",
+"lead": "Die meisten langsamen Macs sind einfach voll: Caches, vergessene Apps, riesige Dateien und ein Balken „Systemdaten“, der immer weiter wächst. Revivo findet es, zeigt dir, was sicher weg kann, und räumt das Empfohlene mit einem Klick auf.",
 "cta": "Revivo für {price} holen",
 "was": "Normalpreis {regular}",
 "cta_note": "Kostenlose Analyse · Kein Konto · macOS {macos}+ · Intel und Apple Silicon",
 "sticker": "einmal, nicht jedes Jahr",
-"ticker": "Browser-Caches · Xcode-Reste · Alte iPhone-Backups · Vergessene Installer · iOS-Simulatoren · Android-Emulatoren · Docker-Image · App-Protokolle · Doppelte Dateien · Reste gelöschter Apps · Lokale Time-Machine-Snapshots · node_modules · Der Papierkorb",
+"ticker": "Browser-Caches · Xcode-Reste · Alte iPhone-Backups · Vergessene Installer · iOS-Simulatoren · Android-Emulatoren · Docker-Image · App-Protokolle · Doppelte Dateien · Reste der Apps, die du entfernst · Lokale Time-Machine-Snapshots · node_modules · Der Papierkorb",
 "sd_k": "Der graue Balken",
 "sd_t": "Wo ist mein Speicherplatz hin?",
 "sd_x": "macOS steckt alles, was es nicht benennen kann, in „Systemdaten“. Das wächst unbemerkt, und es gibt keinen Knopf zum Aufräumen. Revivo öffnet den Balken und zeigt dir Stück für Stück, was drin ist und was sicher weg kann.",
@@ -1139,7 +1147,9 @@ window.T = {
 "al8": "Menüleiste",
 "al8x": "Freier Speicher und Score immer im Blick, einen Klick entfernt.",
 "al9": "Speicher-Warnungen",
-"al9x": "Eine Warnung, bevor die Platte voll ist, plus optionaler Wochen-Scan. Löscht nie von selbst."
+"al9x": "Eine Warnung, bevor die Platte voll ist, plus optionaler Wochen-Scan. Löscht nie von selbst.",
+"guar_t": "{days} Tage Geld-zurück-Garantie",
+"hero_alt": "Revivos Scan-Ergebnis mit den Gigabytes, die dein Mac zurückbekommen kann"
 },
 "it": {
 "nav_how": "Cosa fa",
@@ -1151,12 +1161,12 @@ window.T = {
 "badge": "Paghi una volta, è tuo",
 "h1a": "Il tuo Mac non è vecchio.",
 "h1b": "È pieno.",
-"lead": "La maggior parte dei Mac lenti è solo piena: cache, app dimenticate, file enormi e una barra “Dati di sistema” che non smette di crescere. Revivo trova tutto e lo pulisce con un clic.",
+"lead": "La maggior parte dei Mac lenti è solo piena: cache, app dimenticate, file enormi e una barra “Dati di sistema” che non smette di crescere. Revivo lo trova, ti mostra cosa si può eliminare senza rischi e pulisce quello consigliato con un clic.",
 "cta": "Prendi Revivo a {price}",
 "was": "Prezzo normale {regular}",
 "cta_note": "Analisi gratuita · Nessun account · macOS {macos}+ · Intel e Apple Silicon",
 "sticker": "una volta, non ogni anno",
-"ticker": "Cache del browser · Residui di Xcode · Vecchi backup dell’iPhone · Installer dimenticati · Simulatori iOS · Emulatori Android · Disco di Docker · Log delle app · File duplicati · Residui di app eliminate · Istantanee locali di Time Machine · node_modules · Il Cestino",
+"ticker": "Cache del browser · Residui di Xcode · Vecchi backup dell’iPhone · Installer dimenticati · Simulatori iOS · Emulatori Android · Disco di Docker · Log delle app · File duplicati · Residui delle app che disinstalli · Istantanee locali di Time Machine · node_modules · Il Cestino",
 "sd_k": "La barra grigia",
 "sd_t": "Dov’è finito tutto il mio spazio?",
 "sd_x": "macOS mette in “Dati di sistema” tutto ciò che non sa come chiamare. Cresce in silenzio e non c’è nessun pulsante per pulirlo. Revivo lo apre e ti mostra, voce per voce, cosa c’è dentro e cosa puoi eliminare senza rischi.",
@@ -1367,7 +1377,9 @@ window.T = {
 "al8": "Barra dei menu",
 "al8x": "Spazio libero e punteggio sempre in vista, a un clic.",
 "al9": "Avvisi di poco spazio",
-"al9x": "Un avviso prima che il disco si riempia e un’analisi settimanale opzionale. Non elimina mai da solo."
+"al9x": "Un avviso prima che il disco si riempia e un’analisi settimanale opzionale. Non elimina mai da solo.",
+"guar_t": "Garanzia di rimborso di {days} giorni",
+"hero_alt": "Risultati della scansione di Revivo con i giga che il tuo Mac può recuperare"
 },
 "ja": {
 "nav_how": "できること",
@@ -1379,12 +1391,12 @@ window.T = {
 "badge": "1回払いで、ずっと使える",
 "h1a": "Macが古いのではなく、",
 "h1b": "いっぱいなだけ。",
-"lead": "動作が重いMacの多くは、ただ容量がいっぱいなだけです。キャッシュ、使っていないアプリ、巨大なファイル、そして増え続ける「システムデータ」。Revivoはそれらをすべて見つけ、ワンクリックで片づけます。",
+"lead": "動作が重いMacの多くは、ただ容量がいっぱいなだけです。キャッシュ、使っていないアプリ、巨大なファイル、そして増え続ける「システムデータ」。Revivoはそれらを見つけ、安全に削除できるものを示し、おすすめの項目をワンクリックで片づけます。",
 "cta": "Revivoを{price}で入手",
 "was": "通常価格 {regular}",
 "cta_note": "スキャン無料 · アカウント不要 · macOS {macos}以降 · IntelとApple Silicon対応",
 "sticker": "1回だけ。毎年ではありません",
-"ticker": "ブラウザのキャッシュ · Xcodeの残り · 古いiPhoneバックアップ · 忘れていたインストーラ · iOSシミュレータ · Androidエミュレータ · Dockerのディスク · アプリのログ · 重複ファイル · 削除したアプリの残り · Time Machineのローカルスナップショット · node_modules · ゴミ箱",
+"ticker": "ブラウザのキャッシュ · Xcodeの残り · 古いiPhoneバックアップ · 忘れていたインストーラ · iOSシミュレータ · Androidエミュレータ · Dockerのディスク · アプリのログ · 重複ファイル · アンインストールするアプリの残り · Time Machineのローカルスナップショット · node_modules · ゴミ箱",
 "sd_k": "あのグレーのバー",
 "sd_t": "容量はどこに消えたの？",
 "sd_x": "macOSは、分類できないものをすべて「システムデータ」に入れます。知らないうちに増え続け、削除するボタンもありません。Revivoはその中身を開いて、何が入っていて何を安全に消せるのかを1つずつ見せます。",
@@ -1595,7 +1607,9 @@ window.T = {
 "al8": "メニューバー",
 "al8x": "空き容量とスコアをいつでもワンクリックで確認。",
 "al9": "容量不足の通知",
-"al9x": "ディスクがいっぱいになる前にお知らせ。週1回のスキャンも選べます。自分から削除することはありません。"
+"al9x": "ディスクがいっぱいになる前にお知らせ。週1回のスキャンも選べます。自分から削除することはありません。",
+"guar_t": "{days}日間の返金保証",
+"hero_alt": "Macで取り戻せる容量を示すRevivoのスキャン結果"
 }
 };
 window.i18n = (function () {

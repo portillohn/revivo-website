@@ -10,12 +10,12 @@ window.T = {
 "badge": "Einmal zahlen, für immer behalten",
 "h1a": "Dein Mac ist nicht alt.",
 "h1b": "Er ist voll.",
-"lead": "Die meisten langsamen Macs sind einfach voll: Caches, vergessene Apps, riesige Dateien und ein Balken „Systemdaten“, der immer weiter wächst. Revivo findet alles und räumt es mit einem Klick auf.",
+"lead": "Die meisten langsamen Macs sind einfach voll: Caches, vergessene Apps, riesige Dateien und ein Balken „Systemdaten“, der immer weiter wächst. Revivo findet es, zeigt dir, was sicher weg kann, und räumt das Empfohlene mit einem Klick auf.",
 "cta": "Revivo für {price} holen",
 "was": "Normalpreis {regular}",
 "cta_note": "Kostenlose Analyse · Kein Konto · macOS {macos}+ · Intel und Apple Silicon",
 "sticker": "einmal, nicht jedes Jahr",
-"ticker": "Browser-Caches · Xcode-Reste · Alte iPhone-Backups · Vergessene Installer · iOS-Simulatoren · Android-Emulatoren · Docker-Image · App-Protokolle · Doppelte Dateien · Reste gelöschter Apps · Lokale Time-Machine-Snapshots · node_modules · Der Papierkorb",
+"ticker": "Browser-Caches · Xcode-Reste · Alte iPhone-Backups · Vergessene Installer · iOS-Simulatoren · Android-Emulatoren · Docker-Image · App-Protokolle · Doppelte Dateien · Reste der Apps, die du entfernst · Lokale Time-Machine-Snapshots · node_modules · Der Papierkorb",
 "sd_k": "Der graue Balken",
 "sd_t": "Wo ist mein Speicherplatz hin?",
 "sd_x": "macOS steckt alles, was es nicht benennen kann, in „Systemdaten“. Das wächst unbemerkt, und es gibt keinen Knopf zum Aufräumen. Revivo öffnet den Balken und zeigt dir Stück für Stück, was drin ist und was sicher weg kann.",
@@ -226,7 +226,9 @@ window.T = {
 "al8": "Menüleiste",
 "al8x": "Freier Speicher und Score immer im Blick, einen Klick entfernt.",
 "al9": "Speicher-Warnungen",
-"al9x": "Eine Warnung, bevor die Platte voll ist, plus optionaler Wochen-Scan. Löscht nie von selbst."
+"al9x": "Eine Warnung, bevor die Platte voll ist, plus optionaler Wochen-Scan. Löscht nie von selbst.",
+"guar_t": "{days} Tage Geld-zurück-Garantie",
+"hero_alt": "Revivos Scan-Ergebnis mit den Gigabytes, die dein Mac zurückbekommen kann"
 }
 };
 window.i18n = (function () {

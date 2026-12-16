@@ -10,12 +10,12 @@ window.T = {
 "badge": "Paghi una volta, è tuo",
 "h1a": "Il tuo Mac non è vecchio.",
 "h1b": "È pieno.",
-"lead": "La maggior parte dei Mac lenti è solo piena: cache, app dimenticate, file enormi e una barra “Dati di sistema” che non smette di crescere. Revivo trova tutto e lo pulisce con un clic.",
+"lead": "La maggior parte dei Mac lenti è solo piena: cache, app dimenticate, file enormi e una barra “Dati di sistema” che non smette di crescere. Revivo lo trova, ti mostra cosa si può eliminare senza rischi e pulisce quello consigliato con un clic.",
 "cta": "Prendi Revivo a {price}",
 "was": "Prezzo normale {regular}",
 "cta_note": "Analisi gratuita · Nessun account · macOS {macos}+ · Intel e Apple Silicon",
 "sticker": "una volta, non ogni anno",
-"ticker": "Cache del browser · Residui di Xcode · Vecchi backup dell’iPhone · Installer dimenticati · Simulatori iOS · Emulatori Android · Disco di Docker · Log delle app · File duplicati · Residui di app eliminate · Istantanee locali di Time Machine · node_modules · Il Cestino",
+"ticker": "Cache del browser · Residui di Xcode · Vecchi backup dell’iPhone · Installer dimenticati · Simulatori iOS · Emulatori Android · Disco di Docker · Log delle app · File duplicati · Residui delle app che disinstalli · Istantanee locali di Time Machine · node_modules · Il Cestino",
 "sd_k": "La barra grigia",
 "sd_t": "Dov’è finito tutto il mio spazio?",
 "sd_x": "macOS mette in “Dati di sistema” tutto ciò che non sa come chiamare. Cresce in silenzio e non c’è nessun pulsante per pulirlo. Revivo lo apre e ti mostra, voce per voce, cosa c’è dentro e cosa puoi eliminare senza rischi.",
@@ -226,7 +226,9 @@ window.T = {
 "al8": "Barra dei menu",
 "al8x": "Spazio libero e punteggio sempre in vista, a un clic.",
 "al9": "Avvisi di poco spazio",
-"al9x": "Un avviso prima che il disco si riempia e un’analisi settimanale opzionale. Non elimina mai da solo."
+"al9x": "Un avviso prima che il disco si riempia e un’analisi settimanale opzionale. Non elimina mai da solo.",
+"guar_t": "Garanzia di rimborso di {days} giorni",
+"hero_alt": "Risultati della scansione di Revivo con i giga che il tuo Mac può recuperare"
 }
 };
 window.i18n = (function () {

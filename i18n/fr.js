@@ -10,12 +10,12 @@ window.T = {
 "badge": "Payez une fois, gardez-le",
 "h1a": "Votre Mac n’est pas vieux.",
 "h1b": "Il est plein.",
-"lead": "La plupart des Mac lents sont simplement pleins : caches, apps oubliées, fichiers énormes et une barre « Données système » qui ne cesse de grossir. Revivo trouve tout et le nettoie en un clic.",
+"lead": "La plupart des Mac lents sont simplement pleins : caches, apps oubliées, fichiers énormes et une barre « Données système » qui ne cesse de grossir. Revivo le trouve, vous montre ce qui peut être supprimé sans risque et nettoie l’essentiel recommandé en un clic.",
 "cta": "Obtenir Revivo pour {price}",
 "was": "Prix normal {regular}",
 "cta_note": "Analyse gratuite · Sans compte · macOS {macos}+ · Intel et Apple Silicon",
 "sticker": "une fois, pas chaque année",
-"ticker": "Caches du navigateur · Restes de Xcode · Vieilles sauvegardes d’iPhone · Installateurs oubliés · Simulateurs iOS · Émulateurs Android · Disque Docker · Journaux d’apps · Fichiers en double · Restes d’apps supprimées · Instantanés locaux Time Machine · node_modules · La Corbeille",
+"ticker": "Caches du navigateur · Restes de Xcode · Vieilles sauvegardes d’iPhone · Installateurs oubliés · Simulateurs iOS · Émulateurs Android · Disque Docker · Journaux d’apps · Fichiers en double · Restes des apps que vous désinstallez · Instantanés locaux Time Machine · node_modules · La Corbeille",
 "sd_k": "La barre grise",
 "sd_t": "Où est passé tout mon espace ?",
 "sd_x": "macOS range dans « Données système » tout ce qu’il ne sait pas nommer. Ça grossit en silence, et aucun bouton ne permet de le nettoyer. Revivo l’ouvre et vous montre, élément par élément, ce qu’il contient et ce qui peut partir sans risque.",
@@ -226,7 +226,9 @@ window.T = {
 "al8": "Barre des menus",
 "al8x": "Votre espace libre et votre score toujours en vue, à un clic.",
 "al9": "Alertes d’espace",
-"al9x": "Une alerte avant que le disque soit plein, et une analyse hebdo en option. Jamais de suppression seul."
+"al9x": "Une alerte avant que le disque soit plein, et une analyse hebdo en option. Jamais de suppression seul.",
+"guar_t": "Satisfait ou remboursé pendant {days} jours",
+"hero_alt": "Résultats de l’analyse Revivo avec les gigaoctets que votre Mac peut récupérer"
 }
 };
 window.i18n = (function () {
