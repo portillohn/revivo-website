@@ -236,7 +236,9 @@ window.T = {
 "p_life_t": "Uma licença de pagamento único em outros apps",
 "p_life_us": "{price} · {macs} Macs",
 "p_life_n": "Preços normais de pagamento único para 1 Mac na loja oficial de cada app, consultados em 16 de dezembro de 2026 (o Sensei cobre até 3 Macs). Em promoções podem ser menores.",
-"rv_more": "Escrever uma avaliação"
+"rv_more": "Escrever uma avaliação",
+"q_cta_t": "Sem tempo?",
+"q_cta_x": "A análise grátis do Revivo mostra numa só lista tudo o que dá para apagar com segurança antes de atualizar."
 }
 };
 window.i18n = (function () {

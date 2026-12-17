@@ -80,3 +80,19 @@ if ('IntersectionObserver' in window) {
   }), { threshold: 0.35 });
   autoV.forEach(v => io.observe(v)); bars.forEach(b => io.observe(b));
 } else bars.forEach(b => b.classList.add('in'));
+
+// Barra fija de descarga en las guías: aparece al bajar y se esconde cuando ya se ve otro botón de descarga.
+(() => {
+  const bar = document.querySelector('#stickybar[data-guide]');
+  if (!bar || !('IntersectionObserver' in window)) return;
+  const seen = new Set();
+  const upd = () => {
+    const show = !seen.size && scrollY > 600;
+    bar.classList.toggle('on', show);
+    bar.setAttribute('aria-hidden', show ? 'false' : 'true');
+    bar.querySelector('a').tabIndex = show ? 0 : -1;
+  };
+  const obs = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)); upd(); });
+  document.querySelectorAll('.qcta, .gcta, footer').forEach(w => obs.observe(w));
+  addEventListener('scroll', upd, { passive: true });
+})();

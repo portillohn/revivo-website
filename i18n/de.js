@@ -236,7 +236,9 @@ window.T = {
 "p_life_t": "Eine Einmal-Lizenz bei anderen",
 "p_life_us": "{price} · {macs} Macs",
 "p_life_n": "Reguläre Einmalpreise für 1 Mac im offiziellen Store der jeweiligen App, Stand 16. Dezember 2026 (Sensei gilt für bis zu 3 Macs). Im Angebot kann es günstiger sein.",
-"rv_more": "Bewertung schreiben"
+"rv_more": "Bewertung schreiben",
+"q_cta_t": "Keine Zeit?",
+"q_cta_x": "Der kostenlose Scan von Revivo zeigt dir an einem Ort alles, was du vor dem Update gefahrlos löschen kannst."
 }
 };
 window.i18n = (function () {

@@ -236,7 +236,9 @@ window.T = {
 "p_life_t": "A pay-once license elsewhere",
 "p_life_us": "{price} · {macs} Macs",
 "p_life_n": "Regular one-time prices for 1 Mac on each official store, checked December 16, 2026 (Sensei covers up to 3 Macs). Sales can be lower.",
-"rv_more": "Write a review"
+"rv_more": "Write a review",
+"q_cta_t": "Short on time?",
+"q_cta_x": "Revivo’s free scan lists everything that’s safe to delete before the update, in one place."
 }
 };
 window.i18n = (function () {

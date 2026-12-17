@@ -236,7 +236,9 @@ window.T = {
 "p_life_t": "Una licencia de pago único en otras apps",
 "p_life_us": "{price} · {macs} Macs",
 "p_life_n": "Precios normales de pago único para 1 Mac en la tienda oficial de cada app, consultados el 16 de diciembre de 2026 (Sensei cubre hasta 3 Macs). En ofertas pueden ser más bajos.",
-"rv_more": "Escribir una opinión"
+"rv_more": "Escribir una opinión",
+"q_cta_t": "¿Tienes prisa?",
+"q_cta_x": "El escaneo gratis de Revivo te muestra en una sola lista todo lo que puedes borrar sin riesgo antes de actualizar."
 }
 };
 window.i18n = (function () {

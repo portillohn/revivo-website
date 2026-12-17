@@ -237,7 +237,9 @@ window.T = {
 "p_life_t": "A pay-once license elsewhere",
 "p_life_us": "{price} · {macs} Macs",
 "p_life_n": "Regular one-time prices for 1 Mac on each official store, checked December 16, 2026 (Sensei covers up to 3 Macs). Sales can be lower.",
-"rv_more": "Write a review"
+"rv_more": "Write a review",
+"q_cta_t": "Short on time?",
+"q_cta_x": "Revivo’s free scan lists everything that’s safe to delete before the update, in one place."
 },
 "es": {
 "nav_how": "Qué hace",
@@ -475,7 +477,9 @@ window.T = {
 "p_life_t": "Una licencia de pago único en otras apps",
 "p_life_us": "{price} · {macs} Macs",
 "p_life_n": "Precios normales de pago único para 1 Mac en la tienda oficial de cada app, consultados el 16 de diciembre de 2026 (Sensei cubre hasta 3 Macs). En ofertas pueden ser más bajos.",
-"rv_more": "Escribir una opinión"
+"rv_more": "Escribir una opinión",
+"q_cta_t": "¿Tienes prisa?",
+"q_cta_x": "El escaneo gratis de Revivo te muestra en una sola lista todo lo que puedes borrar sin riesgo antes de actualizar."
 },
 "pt": {
 "nav_how": "O que faz",
@@ -713,7 +717,9 @@ window.T = {
 "p_life_t": "Uma licença de pagamento único em outros apps",
 "p_life_us": "{price} · {macs} Macs",
 "p_life_n": "Preços normais de pagamento único para 1 Mac na loja oficial de cada app, consultados em 16 de dezembro de 2026 (o Sensei cobre até 3 Macs). Em promoções podem ser menores.",
-"rv_more": "Escrever uma avaliação"
+"rv_more": "Escrever uma avaliação",
+"q_cta_t": "Sem tempo?",
+"q_cta_x": "A análise grátis do Revivo mostra numa só lista tudo o que dá para apagar com segurança antes de atualizar."
 },
 "fr": {
 "nav_how": "Ce qu’il fait",
@@ -951,7 +957,9 @@ window.T = {
 "p_life_t": "Une licence à vie ailleurs",
 "p_life_us": "{price} · {macs} Mac",
 "p_life_n": "Prix normaux en achat unique pour 1 Mac sur la boutique officielle de chaque app, relevés le 16 décembre 2026 (Sensei couvre jusqu’à 3 Mac). Les promotions peuvent être moins chères.",
-"rv_more": "Donner mon avis"
+"rv_more": "Donner mon avis",
+"q_cta_t": "Pressé ?",
+"q_cta_x": "L’analyse gratuite de Revivo liste au même endroit tout ce que vous pouvez supprimer sans risque avant la mise à jour."
 },
 "de": {
 "nav_how": "Funktionen",
@@ -1189,7 +1197,9 @@ window.T = {
 "p_life_t": "Eine Einmal-Lizenz bei anderen",
 "p_life_us": "{price} · {macs} Macs",
 "p_life_n": "Reguläre Einmalpreise für 1 Mac im offiziellen Store der jeweiligen App, Stand 16. Dezember 2026 (Sensei gilt für bis zu 3 Macs). Im Angebot kann es günstiger sein.",
-"rv_more": "Bewertung schreiben"
+"rv_more": "Bewertung schreiben",
+"q_cta_t": "Keine Zeit?",
+"q_cta_x": "Der kostenlose Scan von Revivo zeigt dir an einem Ort alles, was du vor dem Update gefahrlos löschen kannst."
 },
 "it": {
 "nav_how": "Cosa fa",
@@ -1427,7 +1437,9 @@ window.T = {
 "p_life_t": "Una licenza a vita altrove",
 "p_life_us": "{price} · {macs} Mac",
 "p_life_n": "Prezzi normali di acquisto unico per 1 Mac sullo store ufficiale di ogni app, verificati il 16 dicembre 2026 (Sensei copre fino a 3 Mac). In offerta possono essere più bassi.",
-"rv_more": "Scrivi una recensione"
+"rv_more": "Scrivi una recensione",
+"q_cta_t": "Hai fretta?",
+"q_cta_x": "La scansione gratuita di Revivo elenca in un unico posto tutto ciò che puoi eliminare in sicurezza prima dell’aggiornamento."
 },
 "ja": {
 "nav_how": "できること",
@@ -1665,7 +1677,9 @@ window.T = {
 "p_life_t": "他社の買い切りライセンス",
 "p_life_us": "{price} · Mac {macs}台",
 "p_life_n": "各アプリ公式ストアでのMac 1台分の通常の買い切り価格（2026年12月16日確認。SenseiはMac 3台まで）。セール時はより安い場合があります。",
-"rv_more": "レビューを書く"
+"rv_more": "レビューを書く",
+"q_cta_t": "急いでいますか？",
+"q_cta_x": "Revivoの無料スキャンなら、アップデート前に消しても安全なものを1つのリストにまとめて表示します。"
 }
 };
 window.i18n = (function () {

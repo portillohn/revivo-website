@@ -236,7 +236,9 @@ window.T = {
 "p_life_t": "Une licence à vie ailleurs",
 "p_life_us": "{price} · {macs} Mac",
 "p_life_n": "Prix normaux en achat unique pour 1 Mac sur la boutique officielle de chaque app, relevés le 16 décembre 2026 (Sensei couvre jusqu’à 3 Mac). Les promotions peuvent être moins chères.",
-"rv_more": "Donner mon avis"
+"rv_more": "Donner mon avis",
+"q_cta_t": "Pressé ?",
+"q_cta_x": "L’analyse gratuite de Revivo liste au même endroit tout ce que vous pouvez supprimer sans risque avant la mise à jour."
 }
 };
 window.i18n = (function () {
